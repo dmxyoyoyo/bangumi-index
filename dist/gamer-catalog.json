@@ -4,7 +4,7 @@
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 69,
     "records": 1924,
-    "lastSuccessfulRefresh": "2026-11-28T05:27:49.744Z",
+    "lastSuccessfulRefresh": "2026-11-28T19:33:25.871Z",
     "titleNote": "主标题优先精确匹配的 Bangumi 中文名，其余使用动画疯官方译名并转换为简体；下方保留官方繁体名，日文原名来自巴哈姆特 ACG 资料或 Bangumi 精确匹配，保留原文写法并支持检索。非日本作品展示其原文名称；资料不足时显示日文原名待核实。"
   },
   "items": [
@@ -111,7 +111,7 @@
       "nameSource": "动画疯官方译名（简体转换）",
       "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114203",
       "date": "2026/10",
-      "episodes": 7,
+      "episodes": 8,
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114203"
@@ -800,60 +800,6 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "機甲",
-          "科幻"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114207,
-      "title": "至高之力",
-      "officialTitle": "至高之力",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000150486.JPG",
-      "japaneseTitle": "バーテックスフォース",
-      "originalTitle": "バーテックスフォース",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/636512",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114207",
-      "date": "2026/10",
-      "episodes": 8,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114207"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "冒險",
-          "魔法",
-          "奇幻"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114210,
-      "title": "用【循环利息】强制收回借出的魔力",
-      "officialTitle": "用【循環利息】強制收回借出的魔力",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000148164.JPG",
-      "japaneseTitle": "貸した魔力は【リボ払い】で強制徴収",
-      "originalTitle": "貸した魔力は【リボ払い】で強制徴収",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/606716",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/606716",
-      "date": "2026/10",
-      "episodes": 8,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114210"
-    },
-    {
-      "classification": {
-        "attributes": [
           "溫馨",
           "悠閒"
         ],
@@ -880,6 +826,60 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114219"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "機甲",
+          "科幻"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114207,
+      "title": "至高之力",
+      "officialTitle": "至高之力",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000150486.JPG",
+      "japaneseTitle": "バーテックスフォース",
+      "originalTitle": "バーテックスフォース",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/636512",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114207",
+      "date": "2026/10",
+      "episodes": 9,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114207"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "冒險",
+          "魔法",
+          "奇幻"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114210,
+      "title": "用【循环利息】强制收回借出的魔力",
+      "officialTitle": "用【循環利息】強制收回借出的魔力",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000148164.JPG",
+      "japaneseTitle": "貸した魔力は【リボ払い】で強制徴収",
+      "originalTitle": "貸した魔力は【リボ払い】で強制徴収",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/606716",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/606716",
+      "date": "2026/10",
+      "episodes": 9,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114210"
     },
     {
       "classification": {
@@ -931,7 +931,7 @@
       "nameSource": "动画疯官方译名（简体转换）",
       "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114208",
       "date": "2026/10",
-      "episodes": 9,
+      "episodes": 10,
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114208"
@@ -967,33 +967,6 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "冒險",
-          "奇幻"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114206,
-      "title": "黑色五叶草 Season 2",
-      "officialTitle": "黑色五葉草 Season 2",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/46/0000146146.JPG",
-      "japaneseTitle": "ブラッククローバー 2nd Season",
-      "originalTitle": "ブラッククローバー 2nd Season",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146146",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114206",
-      "date": "2026/10",
-      "episodes": 8,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114206"
-    },
-    {
-      "classification": {
-        "attributes": [
           "冒險",
           "奇幻",
           "戰爭"
@@ -1023,6 +996,33 @@
         "attributes": [
           "動作",
           "冒險",
+          "奇幻"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114206,
+      "title": "黑色五叶草 Season 2",
+      "officialTitle": "黑色五葉草 Season 2",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/46/0000146146.JPG",
+      "japaneseTitle": "ブラッククローバー 2nd Season",
+      "originalTitle": "ブラッククローバー 2nd Season",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146146",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114206",
+      "date": "2026/10",
+      "episodes": 9,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114206"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "冒險",
           "魔法",
           "奇幻"
         ],
@@ -1041,7 +1041,7 @@
       "nameSource": "Bangumi",
       "nameSourceUrl": "https://bgm.tv/subject/542007",
       "date": "2026/10",
-      "episodes": 9,
+      "episodes": 10,
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114205"
@@ -3649,34 +3649,6 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "超能力",
-          "科幻",
-          "音樂"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114030,
-      "title": "GHOST CONCERT : 失落之歌",
-      "officialTitle": "GHOST CONCERT : 失落之歌",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/25/0000150025.JPG",
-      "japaneseTitle": "ゴーストコンサート : missing Songs",
-      "originalTitle": "ゴーストコンサート : missing Songs",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/600675",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114030",
-      "date": "2026/04",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114030"
-    },
-    {
-      "classification": {
-        "attributes": [
           "校園",
           "青春",
           "勵志",
@@ -3702,6 +3674,34 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114047"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "超能力",
+          "科幻",
+          "音樂"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114030,
+      "title": "GHOST CONCERT : 失落之歌",
+      "officialTitle": "GHOST CONCERT : 失落之歌",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/25/0000150025.JPG",
+      "japaneseTitle": "ゴーストコンサート : missing Songs",
+      "originalTitle": "ゴーストコンサート : missing Songs",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/600675",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114030",
+      "date": "2026/04",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114030"
     },
     {
       "classification": {
@@ -7008,7 +7008,7 @@
       "nameSource": "动画疯官方译名（简体转换）",
       "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113895",
       "date": "2025/09",
-      "episodes": 21,
+      "episodes": 22,
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113895"
@@ -23824,6 +23824,32 @@
     {
       "classification": {
         "attributes": [
+          "異世界",
+          "奇幻"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113094,
+      "title": "异世界药局",
+      "officialTitle": "異世界藥局",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/96/0000118696.JPG",
+      "japaneseTitle": "異世界薬局",
+      "originalTitle": "異世界薬局",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=118696",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/342200",
+      "date": "2022/07",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113094"
+    },
+    {
+      "classification": {
+        "attributes": [
           "動作",
           "冒險",
           "奇幻",
@@ -23849,32 +23875,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113091"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "異世界",
-          "奇幻"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113094,
-      "title": "异世界药局",
-      "officialTitle": "異世界藥局",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/96/0000118696.JPG",
-      "japaneseTitle": "異世界薬局",
-      "originalTitle": "異世界薬局",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=118696",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/342200",
-      "date": "2022/07",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113094"
     },
     {
       "classification": {
@@ -26434,6 +26434,33 @@
     {
       "classification": {
         "attributes": [
+          "動作",
+          "科幻",
+          "運動"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 112964,
+      "title": "第九部落",
+      "officialTitle": "TRIBE NINE",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/25/0000119925.JPG",
+      "japaneseTitle": "トライブナイン",
+      "originalTitle": "トライブナイン",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/351251",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/351251",
+      "date": "2022/01",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112964"
+    },
+    {
+      "classification": {
+        "attributes": [
           "懸疑",
           "靈異神怪"
         ],
@@ -26458,33 +26485,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=112976"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "動作",
-          "科幻",
-          "運動"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 112964,
-      "title": "第九部落",
-      "officialTitle": "TRIBE NINE",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/25/0000119925.JPG",
-      "japaneseTitle": "トライブナイン",
-      "originalTitle": "トライブナイン",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/351251",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/351251",
-      "date": "2022/01",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112964"
     },
     {
       "classification": {
@@ -29449,34 +29449,6 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "魔法",
-          "校園",
-          "GL"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 112667,
-      "title": "蔚蓝反射 澪",
-      "officialTitle": "BLUE REFLECTION : 澪",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/50/0000115850.JPG",
-      "japaneseTitle": "BLUE REFLECTION RAY / 澪",
-      "originalTitle": "BLUE REFLECTION RAY / 澪",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=115850",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/328032",
-      "date": "2021/04",
-      "episodes": 24,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112667"
-    },
-    {
-      "classification": {
-        "attributes": [
           "冒險",
           "異世界",
           "魔法",
@@ -29501,6 +29473,34 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=112669"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "魔法",
+          "校園",
+          "GL"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 112667,
+      "title": "蔚蓝反射 澪",
+      "officialTitle": "BLUE REFLECTION : 澪",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/50/0000115850.JPG",
+      "japaneseTitle": "BLUE REFLECTION RAY / 澪",
+      "originalTitle": "BLUE REFLECTION RAY / 澪",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=115850",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/328032",
+      "date": "2021/04",
+      "episodes": 24,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112667"
     },
     {
       "classification": {
@@ -35996,6 +35996,34 @@
     {
       "classification": {
         "attributes": [
+          "冒險",
+          "奇幻",
+          "血腥暴力",
+          "黑暗"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 94032,
+      "title": "哥布林杀手",
+      "officialTitle": "哥布林殺手",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/32/0000094032.JPG",
+      "japaneseTitle": "ゴブリンスレイヤー",
+      "originalTitle": "ゴブリンスレイヤー",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/238006",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/238006",
+      "date": "2018/10",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=94032"
+    },
+    {
+      "classification": {
+        "attributes": [
           "動作",
           "冒險",
           "異世界",
@@ -36023,34 +36051,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=112438"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "冒險",
-          "奇幻",
-          "血腥暴力",
-          "黑暗"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 94032,
-      "title": "哥布林杀手",
-      "officialTitle": "哥布林殺手",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/32/0000094032.JPG",
-      "japaneseTitle": "ゴブリンスレイヤー",
-      "originalTitle": "ゴブリンスレイヤー",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/238006",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/238006",
-      "date": "2018/10",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=94032"
     },
     {
       "classification": {
@@ -41643,7 +41643,7 @@
       "id": 77880,
       "title": "头文字D Legend3 -梦现-",
       "officialTitle": "頭文字 D Legend3 -夢現-",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/80/0000077880.JPG?v=1795662775",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/80/0000077880.JPG",
       "japaneseTitle": "頭文字 D Legend3 -夢現-",
       "originalTitle": "頭文字 D Legend3 -夢現-",
       "originalStatus": "japanese",
@@ -42507,6 +42507,37 @@
       "classification": {
         "attributes": [
           "動作",
+          "特攝"
+        ],
+        "types": [
+          "電影",
+          "真人演出"
+        ],
+        "audiences": [
+          "闔家觀賞"
+        ]
+      },
+      "contentType": "non-animation",
+      "id": 102036,
+      "title": "手里剑战队忍忍者 THE MOVIE 恐龙殿下的惊天忍法帖！",
+      "officialTitle": "手裏劍戰隊忍忍者 THE MOVIE 恐龍殿下的驚天忍法帖！",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/36/0000102036.JPG",
+      "japaneseTitle": "手裏剣戦隊ニンニンジャー THE MOVIE 恐竜殿さまアッパレ忍法帖！",
+      "originalTitle": "手裏剣戦隊ニンニンジャー THE MOVIE 恐竜殿さまアッパレ忍法帖！",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://shop.toei-video.co.jp/products/bstd21086",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=102036",
+      "date": "2015/08",
+      "episodes": 1,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=102036"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
           "科幻",
           "特攝"
         ],
@@ -42534,37 +42565,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=79364"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "動作",
-          "特攝"
-        ],
-        "types": [
-          "電影",
-          "真人演出"
-        ],
-        "audiences": [
-          "闔家觀賞"
-        ]
-      },
-      "contentType": "non-animation",
-      "id": 102036,
-      "title": "手里剑战队忍忍者 THE MOVIE 恐龙殿下的惊天忍法帖！",
-      "officialTitle": "手裏劍戰隊忍忍者 THE MOVIE 恐龍殿下的驚天忍法帖！",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/36/0000102036.JPG",
-      "japaneseTitle": "手裏剣戦隊ニンニンジャー THE MOVIE 恐竜殿さまアッパレ忍法帖！",
-      "originalTitle": "手裏剣戦隊ニンニンジャー THE MOVIE 恐竜殿さまアッパレ忍法帖！",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://shop.toei-video.co.jp/products/bstd21086",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=102036",
-      "date": "2015/08",
-      "episodes": 1,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=102036"
     },
     {
       "classification": {
@@ -49432,35 +49432,6 @@
     {
       "classification": {
         "attributes": [
-          "超能力",
-          "機甲",
-          "科幻",
-          "戰爭",
-          "黑暗"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 112823,
-      "title": "Code Geass 反叛的鲁路修R2",
-      "officialTitle": "Code Geass 反叛的魯路修 R2",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/93/0000015993.JPG",
-      "japaneseTitle": "コードギアス 反逆のルルーシュR2",
-      "originalTitle": "コードギアス 反逆のルルーシュR2",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/8",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/8",
-      "date": "2008/04",
-      "episodes": 25,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112823"
-    },
-    {
-      "classification": {
-        "attributes": [
           "喜劇",
           "職場"
         ],
@@ -49487,6 +49458,35 @@
       "bilingual": true,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=112987"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "超能力",
+          "機甲",
+          "科幻",
+          "戰爭",
+          "黑暗"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 112823,
+      "title": "Code Geass 反叛的鲁路修R2",
+      "officialTitle": "Code Geass 反叛的魯路修 R2",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/93/0000015993.JPG",
+      "japaneseTitle": "コードギアス 反逆のルルーシュR2",
+      "originalTitle": "コードギアス 反逆のルルーシュR2",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/8",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/8",
+      "date": "2008/04",
+      "episodes": 25,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112823"
     },
     {
       "classification": {

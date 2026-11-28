@@ -1,41 +1,54 @@
 {
-  "checkedAt": "2026-11-28",
+  "checkedAt": "2026-11-29",
   "range": [
+    382581,
+    383081
+  ],
+  "backfillRange": [
     382080,
     382580
   ],
-  "backfillRange": [
-    381579,
-    382079
-  ],
-  "backfillNext": 382080,
+  "backfillNext": 382581,
   "validCandidates": 7223,
-  "added": 1,
-  "missing": 2514,
-  "forwardNext": 382581,
+  "added": 0,
+  "missing": 1167,
+  "forwardNext": 383082,
   "indexCandidates": 5,
   "requestBudget": 4000,
   "backfillLimit": 2000,
-  "recheckQueued": 0,
+  "recheckQueued": 1124,
   "refreshStatus": "updated",
   "refreshWarning": null,
-  "lastAttemptAt": "2026-11-28",
-  "publicationRange": [
-    370426,
-    371650
-  ],
+  "lastAttemptAt": "2026-11-29",
+  "publicationRange": null,
   "contentReview": {
-    "day": "2026-11-28",
-    "total": 2237,
-    "attempted": 2237,
-    "verified": 2235,
-    "changes": [],
+    "day": "2026-11-29",
+    "total": 2238,
+    "attempted": 1173,
+    "verified": 1171,
+    "changes": [
+      {
+        "id": 362663,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 323883,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 323879,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 323878,
+        "episodes": 1,
+        "previews": 0
+      }
+    ],
     "warning": null
   },
-  "dubRanges": [
-    [
-      369151,
-      370175
-    ]
-  ]
+  "dubRanges": []
 }
