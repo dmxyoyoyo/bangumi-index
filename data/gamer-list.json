@@ -4,7 +4,7 @@
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 69,
     "records": 1924,
-    "lastSuccessfulRefresh": "2026-11-28T19:33:25.871Z"
+    "lastSuccessfulRefresh": "2026-11-29T04:06:11.612Z"
   },
   "items": [
     {
@@ -540,25 +540,6 @@
       "score": 4.8
     },
     {
-      "acgSn": 153870,
-      "animeSn": 114219,
-      "videoSn": 51826,
-      "title": "小狸貓和小狐狸",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000153870.JPG",
-      "dateInfo": "年份：2026/10",
-      "totalEpisode": 8,
-      "popular": 45543,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
       "acgSn": 150486,
       "animeSn": 114207,
       "videoSn": 51779,
@@ -597,23 +578,23 @@
       "score": 3.8
     },
     {
-      "acgSn": 148138,
-      "animeSn": 114211,
-      "videoSn": 51790,
-      "title": "大叔喜歡可愛小玩意",
+      "acgSn": 153870,
+      "animeSn": 114219,
+      "videoSn": 51826,
+      "title": "小狸貓和小狐狸",
       "favorite": false,
       "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000148138.JPG",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000153870.JPG",
       "dateInfo": "年份：2026/10",
-      "totalEpisode": 8,
-      "popular": 85733,
+      "totalEpisode": 9,
+      "popular": 45543,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.8
+      "score": 4.9
     },
     {
       "acgSn": 135738,
@@ -633,6 +614,25 @@
         "newArrival": false
       },
       "score": 4.9
+    },
+    {
+      "acgSn": 148138,
+      "animeSn": 114211,
+      "videoSn": 51790,
+      "title": "大叔喜歡可愛小玩意",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000148138.JPG",
+      "dateInfo": "年份：2026/10",
+      "totalEpisode": 8,
+      "popular": 85733,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
     },
     {
       "acgSn": 149012,
@@ -2459,25 +2459,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 139432,
-      "animeSn": 114047,
-      "videoSn": 48442,
-      "title": "鑽石王牌 act2 第二季",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/32/0000139432.JPG",
-      "dateInfo": "年份：2026/04",
-      "totalEpisode": 20,
-      "popular": 619745,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 150025,
       "animeSn": 114030,
       "videoSn": 48451,
@@ -2495,6 +2476,25 @@
         "newArrival": false
       },
       "score": 3.3
+    },
+    {
+      "acgSn": 139432,
+      "animeSn": 114047,
+      "videoSn": 48442,
+      "title": "鑽石王牌 act2 第二季",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/32/0000139432.JPG",
+      "dateInfo": "年份：2026/04",
+      "totalEpisode": 20,
+      "popular": 619745,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
     },
     {
       "acgSn": 146264,
@@ -16044,25 +16044,6 @@
       "score": 4.5
     },
     {
-      "acgSn": 118696,
-      "animeSn": 113094,
-      "videoSn": 30296,
-      "title": "異世界藥局",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/96/0000118696.JPG",
-      "dateInfo": "年份：2022/07",
-      "totalEpisode": 12,
-      "popular": 2530918,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 125323,
       "animeSn": 113091,
       "videoSn": 30232,
@@ -16080,6 +16061,25 @@
         "newArrival": false
       },
       "score": 4.9
+    },
+    {
+      "acgSn": 118696,
+      "animeSn": 113094,
+      "videoSn": 30296,
+      "title": "異世界藥局",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/96/0000118696.JPG",
+      "dateInfo": "年份：2022/07",
+      "totalEpisode": 12,
+      "popular": 2530918,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
     },
     {
       "acgSn": 123694,
@@ -17564,25 +17564,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 120370,
-      "animeSn": 113055,
-      "videoSn": 29629,
-      "title": "魔法水果籃 -前奏曲-",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000120370.JPG",
-      "dateInfo": "年份：2022/02",
-      "totalEpisode": 1,
-      "popular": 111028,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
       "acgSn": 119597,
       "animeSn": 113166,
       "videoSn": 32165,
@@ -17600,6 +17581,25 @@
         "newArrival": false
       },
       "score": 4.7
+    },
+    {
+      "acgSn": 120370,
+      "animeSn": 113055,
+      "videoSn": 29629,
+      "title": "魔法水果籃 -前奏曲-",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000120370.JPG",
+      "dateInfo": "年份：2022/02",
+      "totalEpisode": 1,
+      "popular": 111028,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
     },
     {
       "acgSn": 122748,
@@ -22599,25 +22599,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 106365,
-      "animeSn": 106365,
-      "videoSn": 14503,
-      "title": "貓娘樂園",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/65/0000106365.JPG",
-      "dateInfo": "年份：2020/01",
-      "totalEpisode": 12,
-      "popular": 1107106,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
       "acgSn": 108889,
       "animeSn": 108889,
       "videoSn": 14530,
@@ -22635,6 +22616,25 @@
         "newArrival": false
       },
       "score": 4.8
+    },
+    {
+      "acgSn": 106365,
+      "animeSn": 106365,
+      "videoSn": 14503,
+      "title": "貓娘樂園",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/65/0000106365.JPG",
+      "dateInfo": "年份：2020/01",
+      "totalEpisode": 12,
+      "popular": 1107106,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
     },
     {
       "acgSn": 104523,
@@ -24214,25 +24214,6 @@
       "score": 4.8
     },
     {
-      "acgSn": 94032,
-      "animeSn": 94032,
-      "videoSn": 10852,
-      "title": "哥布林殺手",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/32/0000094032.JPG",
-      "dateInfo": "年份：2018/10",
-      "totalEpisode": 13,
-      "popular": 6645332,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 94804,
       "animeSn": 112438,
       "videoSn": 17334,
@@ -24243,6 +24224,25 @@
       "dateInfo": "年份：2018/10",
       "totalEpisode": 1,
       "popular": 290634,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
+    },
+    {
+      "acgSn": 94032,
+      "animeSn": 94032,
+      "videoSn": 10852,
+      "title": "哥布林殺手",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/32/0000094032.JPG",
+      "dateInfo": "年份：2018/10",
+      "totalEpisode": 13,
+      "popular": 6645332,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
@@ -28489,25 +28489,6 @@
       "score": 4.6
     },
     {
-      "acgSn": 73324,
-      "animeSn": 73324,
-      "videoSn": 15943,
-      "title": "魯邦三世 PART4",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000073324.JPG",
-      "dateInfo": "年份：2015/10",
-      "totalEpisode": 26,
-      "popular": 186066,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
       "acgSn": 77058,
       "animeSn": 77058,
       "videoSn": 7232,
@@ -28525,6 +28506,25 @@
         "newArrival": false
       },
       "score": 4.6
+    },
+    {
+      "acgSn": 73324,
+      "animeSn": 73324,
+      "videoSn": 15943,
+      "title": "魯邦三世 PART4",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000073324.JPG",
+      "dateInfo": "年份：2015/10",
+      "totalEpisode": 26,
+      "popular": 186066,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
     },
     {
       "acgSn": 75439,
@@ -28584,25 +28584,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 102036,
-      "animeSn": 102036,
-      "videoSn": 11040,
-      "title": "手裏劍戰隊忍忍者 THE MOVIE 恐龍殿下的驚天忍法帖！",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/36/0000102036.JPG",
-      "dateInfo": "年份：2015/08",
-      "totalEpisode": 1,
-      "popular": 6131,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 0
-    },
-    {
       "acgSn": 79364,
       "animeSn": 79364,
       "videoSn": 8272,
@@ -28620,6 +28601,25 @@
         "newArrival": false
       },
       "score": 4.5
+    },
+    {
+      "acgSn": 102036,
+      "animeSn": 102036,
+      "videoSn": 11040,
+      "title": "手裏劍戰隊忍忍者 THE MOVIE 恐龍殿下的驚天忍法帖！",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/36/0000102036.JPG",
+      "dateInfo": "年份：2015/08",
+      "totalEpisode": 1,
+      "popular": 6131,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 0
     },
     {
       "acgSn": 74493,
@@ -28989,7 +28989,7 @@
       "title": "頭文字 D Legend2 -鬥走-",
       "favorite": false,
       "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/10/0000072410.JPG?v=1795662703",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/10/0000072410.JPG",
       "dateInfo": "年份：2015/05",
       "totalEpisode": 1,
       "popular": 44307,
