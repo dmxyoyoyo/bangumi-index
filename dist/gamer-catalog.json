@@ -3,8 +3,8 @@
     "source": "https://api.gamer.com.tw/anime/v1/anime_list.php",
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 69,
-    "records": 1926,
-    "lastSuccessfulRefresh": "2026-12-03T14:04:53.062Z",
+    "records": 1925,
+    "lastSuccessfulRefresh": "2026-12-03T17:21:58.339Z",
     "titleNote": "主标题优先精确匹配的 Bangumi 中文名，其余使用动画疯官方译名并转换为简体；下方保留官方繁体名，日文原名来自巴哈姆特 ACG 资料或 Bangumi 精确匹配，保留原文写法并支持检索。非日本作品展示其原文名称；资料不足时显示日文原名待核实。"
   },
   "items": [
@@ -167,7 +167,7 @@
       "nameSource": "动画疯官方译名（简体转换）",
       "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114227",
       "date": "2026/10",
-      "episodes": 8,
+      "episodes": 9,
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114227"
@@ -193,7 +193,7 @@
       "nameSource": "动画疯官方译名（简体转换）",
       "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114197",
       "date": "2026/10",
-      "episodes": 8,
+      "episodes": 9,
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114197"
@@ -1068,7 +1068,7 @@
       "nameSource": "动画疯官方译名（简体转换）",
       "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114198",
       "date": "2026/10",
-      "episodes": 9,
+      "episodes": 10,
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114198"
@@ -1846,8 +1846,8 @@
           "冒險",
           "異世界",
           "喜劇",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -2534,7 +2534,7 @@
       "nameSource": "Bangumi",
       "nameSourceUrl": "https://bgm.tv/subject/511177",
       "date": "2026/07",
-      "episodes": 22,
+      "episodes": 23,
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114118"
@@ -2796,8 +2796,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -3446,8 +3446,8 @@
         "attributes": [
           "異世界",
           "魔法",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -3708,8 +3708,8 @@
         "attributes": [
           "喜劇",
           "溫馨",
-          "料理",
           "悠閒",
+          "料理",
           "靈異神怪"
         ],
         "types": [],
@@ -4218,34 +4218,6 @@
       "classification": {
         "attributes": [
           "奇幻",
-          "冒險",
-          "異世界",
-          "超能力"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114046,
-      "title": "在异世界获得超强能力的我，在现实世界照样无敌～等级提升改变人生命运～ TVSP",
-      "officialTitle": "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～ TVSP",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000136024.JPG",
-      "japaneseTitle": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ TVSP",
-      "originalTitle": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ TVSP",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=136024",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114046",
-      "date": "2026/03",
-      "episodes": 1,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114046"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "奇幻",
           "超能力",
           "溫馨",
           "感人"
@@ -4269,6 +4241,34 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114043"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "奇幻",
+          "冒險",
+          "異世界",
+          "超能力"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114046,
+      "title": "在异世界获得超强能力的我，在现实世界照样无敌～等级提升改变人生命运～ TVSP",
+      "officialTitle": "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～ TVSP",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000136024.JPG",
+      "japaneseTitle": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ TVSP",
+      "originalTitle": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ TVSP",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=136024",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114046",
+      "date": "2026/03",
+      "episodes": 1,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114046"
     },
     {
       "classification": {
@@ -6394,6 +6394,35 @@
     {
       "classification": {
         "attributes": [
+          "奇幻",
+          "冒險",
+          "異世界",
+          "魔法",
+          "戀愛"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113889,
+      "title": "婚戒物语 第二季",
+      "officialTitle": "婚戒物語 第二季",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/99/0000138499.JPG",
+      "japaneseTitle": "結婚指輪物語 第2期",
+      "originalTitle": "結婚指輪物語 第2期",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=138499",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/486311",
+      "date": "2025/10",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113889"
+    },
+    {
+      "classification": {
+        "attributes": [
           "動作",
           "超能力",
           "校園",
@@ -6448,35 +6477,6 @@
       "bilingual": true,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113899"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "奇幻",
-          "冒險",
-          "異世界",
-          "魔法",
-          "戀愛"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113889,
-      "title": "婚戒物语 第二季",
-      "officialTitle": "婚戒物語 第二季",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/99/0000138499.JPG",
-      "japaneseTitle": "結婚指輪物語 第2期",
-      "originalTitle": "結婚指輪物語 第2期",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=138499",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/486311",
-      "date": "2025/10",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113889"
     },
     {
       "classification": {
@@ -6620,8 +6620,8 @@
     {
       "classification": {
         "attributes": [
-          "料理",
           "悠閒",
+          "料理",
           "職場"
         ],
         "types": [],
@@ -7496,8 +7496,8 @@
     {
       "classification": {
         "attributes": [
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -7775,8 +7775,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -8021,6 +8021,33 @@
     {
       "classification": {
         "attributes": [
+          "動作",
+          "職場",
+          "懸疑"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113845,
+      "title": "杀手旅店",
+      "officialTitle": "殺手旅店",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/94/0000142294.JPG",
+      "japaneseTitle": "ホテル・インヒューマンズ",
+      "originalTitle": "ホテル・インヒューマンズ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/523426",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113845",
+      "date": "2025/07",
+      "episodes": 22,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113845"
+    },
+    {
+      "classification": {
+        "attributes": [
           "喜劇",
           "推理",
           "懸疑",
@@ -8045,33 +8072,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113842"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "動作",
-          "職場",
-          "懸疑"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113845,
-      "title": "杀手旅店",
-      "officialTitle": "殺手旅店",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/94/0000142294.JPG",
-      "japaneseTitle": "ホテル・インヒューマンズ",
-      "originalTitle": "ホテル・インヒューマンズ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/523426",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113845",
-      "date": "2025/07",
-      "episodes": 22,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113845"
     },
     {
       "classification": {
@@ -9092,8 +9092,8 @@
           "校園",
           "青春",
           "溫馨",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -10557,8 +10557,8 @@
           "異世界",
           "喜劇",
           "戀愛",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -15130,8 +15130,8 @@
           "科幻",
           "喜劇",
           "戀愛",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -15184,8 +15184,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": [
@@ -15521,32 +15521,6 @@
     {
       "classification": {
         "attributes": [
-          "運動",
-          "競技"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113476,
-      "title": "卡片战斗!! 先导者 Divinez",
-      "officialTitle": "卡片戰鬥!! 先導者 Divinez",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000136407.JPG",
-      "japaneseTitle": "カードファイト!! ヴァンガード DivineZ",
-      "originalTitle": "カードファイト!! ヴァンガード DivineZ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/440878",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113476",
-      "date": "2024/01",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113476"
-    },
-    {
-      "classification": {
-        "attributes": [
           "喜劇",
           "溫馨",
           "悠閒",
@@ -15571,6 +15545,32 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113456"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "運動",
+          "競技"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113476,
+      "title": "卡片战斗!! 先导者 Divinez",
+      "officialTitle": "卡片戰鬥!! 先導者 Divinez",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000136407.JPG",
+      "japaneseTitle": "カードファイト!! ヴァンガード DivineZ",
+      "originalTitle": "カードファイト!! ヴァンガード DivineZ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/440878",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113476",
+      "date": "2024/01",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113476"
     },
     {
       "classification": {
@@ -17899,6 +17899,33 @@
     {
       "classification": {
         "attributes": [
+          "超能力",
+          "喜劇",
+          "職場"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113359,
+      "title": "SHY 腼腆英雄",
+      "officialTitle": "SHY 靦腆英雄",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/29/0000127829.JPG",
+      "japaneseTitle": "シャイ",
+      "originalTitle": "シャイ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=127829",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113359",
+      "date": "2023/10",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113359"
+    },
+    {
+      "classification": {
+        "attributes": [
           "競技",
           "音樂"
         ],
@@ -17973,33 +18000,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113392"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "超能力",
-          "喜劇",
-          "職場"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113359,
-      "title": "SHY 腼腆英雄",
-      "officialTitle": "SHY 靦腆英雄",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/29/0000127829.JPG",
-      "japaneseTitle": "シャイ",
-      "originalTitle": "シャイ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=127829",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113359",
-      "date": "2023/10",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113359"
     },
     {
       "classification": {
@@ -19326,6 +19326,32 @@
       "classification": {
         "attributes": [
           "奇幻",
+          "冒險"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113292,
+      "title": "莱莎的炼金工房 ～常暗女王与秘密藏身处～ The Animation",
+      "officialTitle": "萊莎的鍊金工房 ～常闇女王與秘密藏身處～ The Animation",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/60/0000131060.JPG",
+      "japaneseTitle": "ライザのアトリエ ～常闇の女王と秘密の隠れ家～",
+      "originalTitle": "ライザのアトリエ ～常闇の女王と秘密の隠れ家～",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=131060",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113292",
+      "date": "2023/07",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113292"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "奇幻",
           "超能力",
           "靈異神怪"
         ],
@@ -19348,32 +19374,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113291"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "奇幻",
-          "冒險"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113292,
-      "title": "莱莎的炼金工房 ～常暗女王与秘密藏身处～ The Animation",
-      "officialTitle": "萊莎的鍊金工房 ～常闇女王與秘密藏身處～ The Animation",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/60/0000131060.JPG",
-      "japaneseTitle": "ライザのアトリエ ～常闇の女王と秘密の隠れ家～",
-      "originalTitle": "ライザのアトリエ ～常闇の女王と秘密の隠れ家～",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=131060",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113292",
-      "date": "2023/07",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113292"
     },
     {
       "classification": {
@@ -22079,8 +22079,8 @@
         "attributes": [
           "異世界",
           "魔法",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -24752,8 +24752,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [
           "電影"
@@ -25710,8 +25710,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "料理",
           "悠閒",
+          "料理",
           "親情",
           "職場"
         ],
@@ -27336,35 +27336,6 @@
     {
       "classification": {
         "attributes": [
-          "戀愛",
-          "音樂",
-          "BL"
-        ],
-        "types": [
-          "電影"
-        ],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113062,
-      "title": "GIVEN 被赠与的未来 剧场版：反面的存在",
-      "officialTitle": "GIVEN 被贈與的未來 劇場版：反面的存在",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000120753.JPG",
-      "japaneseTitle": "ギヴン うらがわの存在",
-      "originalTitle": "ギヴン うらがわの存在",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=120753",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113062",
-      "date": "2021/12",
-      "episodes": 1,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113062"
-    },
-    {
-      "classification": {
-        "attributes": [
           "奇幻",
           "戀愛",
           "歷史"
@@ -27648,33 +27619,6 @@
     {
       "classification": {
         "attributes": [
-          "奇幻",
-          "冒險",
-          "魔法"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 112852,
-      "title": "世界尽头的圣骑士",
-      "officialTitle": "世界盡頭的聖騎士",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000117264.JPG",
-      "japaneseTitle": "最果てのパラディン",
-      "originalTitle": "最果てのパラディン",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/333442",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/333442",
-      "date": "2021/10",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112852"
-    },
-    {
-      "classification": {
-        "attributes": [
           "戀愛",
           "BL"
         ],
@@ -27699,6 +27643,33 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113042"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "奇幻",
+          "冒險",
+          "魔法"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 112852,
+      "title": "世界尽头的圣骑士",
+      "officialTitle": "世界盡頭的聖騎士",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000117264.JPG",
+      "japaneseTitle": "最果てのパラディン",
+      "originalTitle": "最果てのパラディン",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/333442",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/333442",
+      "date": "2021/10",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112852"
     },
     {
       "classification": {
@@ -28256,35 +28227,6 @@
     {
       "classification": {
         "attributes": [
-          "溫馨",
-          "悠閒",
-          "靈異神怪"
-        ],
-        "types": [
-          "電影"
-        ],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113177,
-      "title": "海岬的迷途之家",
-      "officialTitle": "海岬的迷途之家",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/74/0000114474.JPG",
-      "japaneseTitle": "岬のマヨイガ",
-      "originalTitle": "岬のマヨイガ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/318542",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113177",
-      "date": "2021/08",
-      "episodes": 1,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113177"
-    },
-    {
-      "classification": {
-        "attributes": [
           "動作",
           "科幻",
           "特攝"
@@ -28314,6 +28256,35 @@
       "bilingual": true,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113278"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "溫馨",
+          "悠閒",
+          "靈異神怪"
+        ],
+        "types": [
+          "電影"
+        ],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113177,
+      "title": "海岬的迷途之家",
+      "officialTitle": "海岬的迷途之家",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/74/0000114474.JPG",
+      "japaneseTitle": "岬のマヨイガ",
+      "originalTitle": "岬のマヨイガ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/318542",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113177",
+      "date": "2021/08",
+      "episodes": 1,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113177"
     },
     {
       "classification": {
@@ -30778,8 +30749,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": [
@@ -37981,8 +37952,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": [

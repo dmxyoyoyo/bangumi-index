@@ -3,8 +3,8 @@
     "source": "https://api.gamer.com.tw/anime/v1/anime_list.php",
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 69,
-    "records": 1926,
-    "lastSuccessfulRefresh": "2026-12-03T14:04:53.062Z"
+    "records": 1925,
+    "lastSuccessfulRefresh": "2026-12-03T17:21:58.339Z"
   },
   "items": [
     {
@@ -111,7 +111,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000148486.JPG",
       "dateInfo": "年份：2026/10",
-      "totalEpisode": 8,
+      "totalEpisode": 9,
       "popular": 76836,
       "highlightTag": {
         "bilingual": false,
@@ -130,7 +130,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000151823.JPG",
       "dateInfo": "年份：2026/10",
-      "totalEpisode": 8,
+      "totalEpisode": 9,
       "popular": 180482,
       "highlightTag": {
         "bilingual": false,
@@ -214,7 +214,7 @@
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.9
+      "score": 4.8
     },
     {
       "acgSn": 125975,
@@ -719,7 +719,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/77/0000151577.JPG",
       "dateInfo": "年份：2026/10",
-      "totalEpisode": 9,
+      "totalEpisode": 10,
       "popular": 57229,
       "highlightTag": {
         "bilingual": false,
@@ -1707,7 +1707,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141262.JPG",
       "dateInfo": "年份：2026/07",
-      "totalEpisode": 22,
+      "totalEpisode": 23,
       "popular": 2106690,
       "highlightTag": {
         "bilingual": false,
@@ -2839,25 +2839,6 @@
       "score": 4.8
     },
     {
-      "acgSn": 136024,
-      "animeSn": 114046,
-      "videoSn": 48329,
-      "title": "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～ TVSP",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000136024.JPG",
-      "dateInfo": "年份：2026/03",
-      "totalEpisode": 1,
-      "popular": 178230,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.3
-    },
-    {
       "acgSn": 144718,
       "animeSn": 114043,
       "videoSn": 48326,
@@ -2875,6 +2856,25 @@
         "newArrival": false
       },
       "score": 4.7
+    },
+    {
+      "acgSn": 136024,
+      "animeSn": 114046,
+      "videoSn": 48329,
+      "title": "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～ TVSP",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000136024.JPG",
+      "dateInfo": "年份：2026/03",
+      "totalEpisode": 1,
+      "popular": 178230,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.3
     },
     {
       "acgSn": 147124,
@@ -4302,6 +4302,25 @@
       "score": 4.7
     },
     {
+      "acgSn": 138499,
+      "animeSn": 113889,
+      "videoSn": 45595,
+      "title": "婚戒物語 第二季",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/99/0000138499.JPG",
+      "dateInfo": "年份：2025/10",
+      "totalEpisode": 13,
+      "popular": 297263,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.6
+    },
+    {
       "acgSn": 143057,
       "animeSn": 113886,
       "videoSn": 45530,
@@ -4338,25 +4357,6 @@
         "newArrival": false
       },
       "score": 5
-    },
-    {
-      "acgSn": 138499,
-      "animeSn": 113889,
-      "videoSn": 45595,
-      "title": "婚戒物語 第二季",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/99/0000138499.JPG",
-      "dateInfo": "年份：2025/10",
-      "totalEpisode": 13,
-      "popular": 297263,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.6
     },
     {
       "acgSn": 142537,
@@ -5404,25 +5404,6 @@
       "score": 5
     },
     {
-      "acgSn": 142434,
-      "animeSn": 113842,
-      "videoSn": 44028,
-      "title": "出入禁止的鼴鼠",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/34/0000142434.JPG",
-      "dateInfo": "年份：2025/07",
-      "totalEpisode": 12,
-      "popular": 336615,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
       "acgSn": 142294,
       "animeSn": 113845,
       "videoSn": 44034,
@@ -5440,6 +5421,25 @@
         "newArrival": false
       },
       "score": 4.5
+    },
+    {
+      "acgSn": 142434,
+      "animeSn": 113842,
+      "videoSn": 44028,
+      "title": "出入禁止的鼴鼠",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/34/0000142434.JPG",
+      "dateInfo": "年份：2025/07",
+      "totalEpisode": 12,
+      "popular": 336615,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
     },
     {
       "acgSn": 140226,
@@ -10420,25 +10420,6 @@
       "score": 4.4
     },
     {
-      "acgSn": 136407,
-      "animeSn": 113476,
-      "videoSn": 36960,
-      "title": "卡片戰鬥!! 先導者 Divinez",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000136407.JPG",
-      "dateInfo": "年份：2024/01",
-      "totalEpisode": 13,
-      "popular": 59537,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.2
-    },
-    {
       "acgSn": 133290,
       "animeSn": 113456,
       "videoSn": 36957,
@@ -10456,6 +10437,25 @@
         "newArrival": false
       },
       "score": 4.8
+    },
+    {
+      "acgSn": 136407,
+      "animeSn": 113476,
+      "videoSn": 36960,
+      "title": "卡片戰鬥!! 先導者 Divinez",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000136407.JPG",
+      "dateInfo": "年份：2024/01",
+      "totalEpisode": 13,
+      "popular": 59537,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.2
     },
     {
       "acgSn": 128539,
@@ -12016,6 +12016,25 @@
       "score": 4.8
     },
     {
+      "acgSn": 127829,
+      "animeSn": 113359,
+      "videoSn": 35362,
+      "title": "SHY 靦腆英雄",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/29/0000127829.JPG",
+      "dateInfo": "年份：2023/10",
+      "totalEpisode": 12,
+      "popular": 289738,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.7
+    },
+    {
       "acgSn": 128479,
       "animeSn": 113393,
       "videoSn": 35395,
@@ -12071,25 +12090,6 @@
         "newArrival": false
       },
       "score": 3.7
-    },
-    {
-      "acgSn": 127829,
-      "animeSn": 113359,
-      "videoSn": 35362,
-      "title": "SHY 靦腆英雄",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/29/0000127829.JPG",
-      "dateInfo": "年份：2023/10",
-      "totalEpisode": 12,
-      "popular": 289738,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.7
     },
     {
       "acgSn": 129279,
@@ -12985,25 +12985,6 @@
       "score": 5
     },
     {
-      "acgSn": 128227,
-      "animeSn": 113291,
-      "videoSn": 34050,
-      "title": "AYAKA  -綾島奇譚-",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/27/0000128227.JPG",
-      "dateInfo": "年份：2023/07",
-      "totalEpisode": 12,
-      "popular": 177995,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.5
-    },
-    {
       "acgSn": 131060,
       "animeSn": 113292,
       "videoSn": 34049,
@@ -13021,6 +13002,25 @@
         "newArrival": false
       },
       "score": 4.8
+    },
+    {
+      "acgSn": 128227,
+      "animeSn": 113291,
+      "videoSn": 34050,
+      "title": "AYAKA  -綾島奇譚-",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/27/0000128227.JPG",
+      "dateInfo": "年份：2023/07",
+      "totalEpisode": 12,
+      "popular": 177995,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.5
     },
     {
       "acgSn": 129175,
@@ -18400,25 +18400,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 120753,
-      "animeSn": 113062,
-      "videoSn": 29888,
-      "title": "GIVEN 被贈與的未來 劇場版：反面的存在",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000120753.JPG",
-      "dateInfo": "年份：2021/12",
-      "totalEpisode": 1,
-      "popular": 61011,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
       "acgSn": 118479,
       "animeSn": 112909,
       "videoSn": 26482,
@@ -18609,25 +18590,6 @@
       "score": 5
     },
     {
-      "acgSn": 117264,
-      "animeSn": 112852,
-      "videoSn": 25559,
-      "title": "世界盡頭的聖騎士",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000117264.JPG",
-      "dateInfo": "年份：2021/10",
-      "totalEpisode": 12,
-      "popular": 1865531,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.3
-    },
-    {
       "acgSn": 117066,
       "animeSn": 113042,
       "videoSn": 29076,
@@ -18645,6 +18607,25 @@
         "newArrival": false
       },
       "score": 4.8
+    },
+    {
+      "acgSn": 117264,
+      "animeSn": 112852,
+      "videoSn": 25559,
+      "title": "世界盡頭的聖騎士",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000117264.JPG",
+      "dateInfo": "年份：2021/10",
+      "totalEpisode": 12,
+      "popular": 1865531,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.3
     },
     {
       "acgSn": 116661,
@@ -19027,25 +19008,6 @@
       "score": 4.8
     },
     {
-      "acgSn": 114474,
-      "animeSn": 113177,
-      "videoSn": 32291,
-      "title": "海岬的迷途之家",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/74/0000114474.JPG",
-      "dateInfo": "年份：2021/08",
-      "totalEpisode": 1,
-      "popular": 13247,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.6
-    },
-    {
       "acgSn": 133285,
       "animeSn": 113278,
       "videoSn": 33942,
@@ -19058,6 +19020,25 @@
       "popular": 15702,
       "highlightTag": {
         "bilingual": true,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.6
+    },
+    {
+      "acgSn": 114474,
+      "animeSn": 113177,
+      "videoSn": 32291,
+      "title": "海岬的迷途之家",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/74/0000114474.JPG",
+      "dateInfo": "年份：2021/08",
+      "totalEpisode": 1,
+      "popular": 13247,
+      "highlightTag": {
+        "bilingual": false,
         "edition": "",
         "vipTime": "",
         "newArrival": false
