@@ -3,8 +3,8 @@
     "source": "https://api.gamer.com.tw/anime/v1/anime_list.php",
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 69,
-    "records": 1925,
-    "lastSuccessfulRefresh": "2026-12-04T05:14:28.985Z"
+    "records": 1929,
+    "lastSuccessfulRefresh": "2026-12-04T11:49:14.705Z"
   },
   "items": [
     {
@@ -11251,7 +11251,7 @@
         "bilingual": false,
         "edition": "",
         "vipTime": "",
-        "newArrival": true
+        "newArrival": false
       },
       "score": 4.2
     },
@@ -17431,25 +17431,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 129683,
-      "animeSn": 113445,
-      "videoSn": 36873,
-      "title": "婚戒物語",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/83/0000129683.JPG",
-      "dateInfo": "年份：2024/01",
-      "totalEpisode": 12,
-      "popular": 1688,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.5
-    },
-    {
       "acgSn": 142242,
       "animeSn": 113718,
       "videoSn": 41647,
@@ -17467,6 +17448,25 @@
         "newArrival": false
       },
       "score": 4.9
+    },
+    {
+      "acgSn": 129683,
+      "animeSn": 113445,
+      "videoSn": 36873,
+      "title": "婚戒物語",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/83/0000129683.JPG",
+      "dateInfo": "年份：2024/01",
+      "totalEpisode": 12,
+      "popular": 1688,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.5
     },
     {
       "acgSn": 56380,
@@ -24195,25 +24195,6 @@
       "score": 4.7
     },
     {
-      "acgSn": 119198,
-      "animeSn": 113184,
-      "videoSn": 32327,
-      "title": "不相信人類的冒險者們好像要去拯救世界",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/98/0000119198.JPG",
-      "dateInfo": "年份：2023/01",
-      "totalEpisode": 12,
-      "popular": 651,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.1
-    },
-    {
       "acgSn": 104281,
       "animeSn": 104281,
       "videoSn": 15161,
@@ -24231,6 +24212,25 @@
         "newArrival": false
       },
       "score": 4.6
+    },
+    {
+      "acgSn": 119198,
+      "animeSn": 113184,
+      "videoSn": 32327,
+      "title": "不相信人類的冒險者們好像要去拯救世界",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/98/0000119198.JPG",
+      "dateInfo": "年份：2023/01",
+      "totalEpisode": 12,
+      "popular": 651,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.1
     },
     {
       "acgSn": 115873,
@@ -28362,7 +28362,7 @@
       "title": "記憶花園",
       "favorite": false,
       "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/77/0000125077.JPG?v=1796110754",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/77/0000125077.JPG",
       "dateInfo": "年份：2024/08",
       "totalEpisode": 1,
       "popular": 336,
@@ -31871,25 +31871,6 @@
       "score": 3.8
     },
     {
-      "acgSn": 149343,
-      "animeSn": 113990,
-      "videoSn": 47337,
-      "title": "老虎來了",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000149343.JPG",
-      "dateInfo": "年份：2024/07",
-      "totalEpisode": 8,
-      "popular": 147,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 130982,
       "animeSn": 113583,
       "videoSn": 38894,
@@ -31907,6 +31888,25 @@
         "newArrival": false
       },
       "score": 4.6
+    },
+    {
+      "acgSn": 149343,
+      "animeSn": 113990,
+      "videoSn": 47337,
+      "title": "老虎來了",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000149343.JPG",
+      "dateInfo": "年份：2024/07",
+      "totalEpisode": 8,
+      "popular": 147,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
     },
     {
       "acgSn": 119425,
@@ -32954,25 +32954,6 @@
       "score": 3.8
     },
     {
-      "acgSn": 86700,
-      "animeSn": 112714,
-      "videoSn": 23100,
-      "title": "劇場版 歌之☆王子殿下♪真愛 KINGDOM",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/00/0000086700.JPG",
-      "dateInfo": "年份：2019/06",
-      "totalEpisode": 1,
-      "popular": 105,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
       "acgSn": 134706,
       "animeSn": 113326,
       "videoSn": 34644,
@@ -32990,6 +32971,25 @@
         "newArrival": false
       },
       "score": 4.4
+    },
+    {
+      "acgSn": 86700,
+      "animeSn": 112714,
+      "videoSn": 23100,
+      "title": "劇場版 歌之☆王子殿下♪真愛 KINGDOM",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/00/0000086700.JPG",
+      "dateInfo": "年份：2019/06",
+      "totalEpisode": 1,
+      "popular": 105,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
     },
     {
       "acgSn": 134389,
@@ -34550,25 +34550,6 @@
       "score": 1.8
     },
     {
-      "acgSn": 142077,
-      "animeSn": 113681,
-      "videoSn": 40709,
-      "title": "那年夏天，想見妳",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/77/0000142077.JPG",
-      "dateInfo": "年份：2023/06",
-      "totalEpisode": 1,
-      "popular": 58,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 3.4
-    },
-    {
       "acgSn": 134056,
       "animeSn": 113312,
       "videoSn": 34231,
@@ -34586,6 +34567,25 @@
         "newArrival": false
       },
       "score": 4.8
+    },
+    {
+      "acgSn": 142077,
+      "animeSn": 113681,
+      "videoSn": 40709,
+      "title": "那年夏天，想見妳",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/77/0000142077.JPG",
+      "dateInfo": "年份：2023/06",
+      "totalEpisode": 1,
+      "popular": 58,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 3.4
     },
     {
       "acgSn": 123546,
@@ -36581,6 +36581,82 @@
         "newArrival": false
       },
       "score": 0
+    },
+    {
+      "acgSn": 19935,
+      "animeSn": 112793,
+      "videoSn": 24214,
+      "title": "棄寶之島：遙與魔法鏡",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/35/0000019935.JPG",
+      "dateInfo": "年份：2009/08",
+      "totalEpisode": 1,
+      "popular": 0,
+      "highlightTag": {
+        "bilingual": true,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": true
+      },
+      "score": 4.6
+    },
+    {
+      "acgSn": 155759,
+      "animeSn": 114258,
+      "videoSn": 53246,
+      "title": "歡迎光臨遊之家！ from YU-HACHi",
+      "favorite": false,
+      "flag": 1,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000155759.JPG",
+      "dateInfo": "年份：2026/10",
+      "totalEpisode": 9,
+      "popular": 0,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": true
+      },
+      "score": 0
+    },
+    {
+      "acgSn": 155748,
+      "animeSn": 114257,
+      "videoSn": 53113,
+      "title": "KERORO 軍曹 第五季",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/48/0000155748.JPG",
+      "dateInfo": "年份：2008/04",
+      "totalEpisode": 51,
+      "popular": 0,
+      "highlightTag": {
+        "bilingual": true,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": true
+      },
+      "score": 0
+    },
+    {
+      "acgSn": 19972,
+      "animeSn": 19972,
+      "videoSn": 11857,
+      "title": "人狼",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/72/0000019972.JPG",
+      "dateInfo": "年份：2000/06",
+      "totalEpisode": 1,
+      "popular": 0,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": true
+      },
+      "score": 4.8
     }
   ]
 }

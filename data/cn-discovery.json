@@ -1,18 +1,18 @@
 {
   "checkedAt": "2026-12-04",
   "range": [
+    386589,
+    387089
+  ],
+  "backfillRange": [
     386088,
     386588
   ],
-  "backfillRange": [
-    385587,
-    386087
-  ],
-  "backfillNext": 386088,
+  "backfillNext": 386589,
   "validCandidates": 7223,
   "added": 0,
-  "missing": 1010,
-  "forwardNext": 386589,
+  "missing": 1006,
+  "forwardNext": 387090,
   "indexCandidates": 5,
   "requestBudget": 4000,
   "backfillLimit": 2000,
@@ -25,14 +25,8 @@
     "day": "2026-12-04",
     "total": 2238,
     "attempted": 2238,
-    "verified": 2233,
-    "changes": [
-      {
-        "id": 324723,
-        "episodes": 1,
-        "previews": 0
-      }
-    ],
+    "verified": 2237,
+    "changes": [],
     "warning": null
   },
   "dubRanges": []

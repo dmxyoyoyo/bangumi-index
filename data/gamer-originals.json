@@ -177,6 +177,21 @@
     "bangumiId": 8987,
     "checkedAt": "2026-10-06"
   },
+  "19972": {
+    "acgId": 19972,
+    "title": "人狼",
+    "candidateOriginalTitle": "人狼 JIN-ROH",
+    "englishTitle": "Jin-Roh: The Wolf Brigade",
+    "japaneseTitle": "人狼 JIN-ROH",
+    "originalTitle": "人狼 JIN-ROH",
+    "originalStatus": "japanese",
+    "premiereRegion": "不明",
+    "source": "Bangumi 精确原名与巴哈姆特资料核对",
+    "sourceUrl": "https://bgm.tv/subject/844",
+    "acgEvidenceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=19972",
+    "bangumiId": 844,
+    "checkedAt": "2026-12-04"
+  },
   "20024": {
     "acgId": 20024,
     "japaneseTitle": "スチームボーイ",
@@ -6944,6 +6959,19 @@
     "source": "巴哈姆特 ACG 作品资料",
     "sourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=20950",
     "checkedAt": "2026-10-06"
+  },
+  "112793": {
+    "acgId": 19935,
+    "title": "棄寶之島：遙與魔法鏡",
+    "candidateOriginalTitle": "ホッタラケの島：遙と魔法の鏡",
+    "englishTitle": "",
+    "japaneseTitle": "ホッタラケの島：遙と魔法の鏡",
+    "originalTitle": "ホッタラケの島：遙と魔法の鏡",
+    "originalStatus": "japanese",
+    "premiereRegion": "不明",
+    "source": "巴哈姆特 ACG 作品资料",
+    "sourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=19935",
+    "checkedAt": "2026-12-04"
   },
   "112794": {
     "acgId": 118968,
@@ -20683,5 +20711,31 @@
     "source": "巴哈姆特 ACG 作品资料",
     "sourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=426",
     "checkedAt": "2026-12-02"
+  },
+  "114257": {
+    "acgId": 155748,
+    "title": "KERORO 軍曹 第五季",
+    "candidateOriginalTitle": "ケロロ軍曹",
+    "englishTitle": "Keroro Gunso（Sgt. Frog）",
+    "japaneseTitle": "ケロロ軍曹",
+    "originalTitle": "ケロロ軍曹",
+    "originalStatus": "japanese",
+    "premiereRegion": "日本",
+    "source": "巴哈姆特 ACG 作品资料",
+    "sourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=155748",
+    "checkedAt": "2026-12-04"
+  },
+  "114258": {
+    "acgId": 155759,
+    "title": "歡迎光臨遊之家！ from YU-HACHi",
+    "candidateOriginalTitle": "ゆうさんち！from 遊ハち",
+    "englishTitle": "",
+    "japaneseTitle": "ゆうさんち！from 遊ハち",
+    "originalTitle": "ゆうさんち！from 遊ハち",
+    "originalStatus": "japanese",
+    "premiereRegion": "日本",
+    "source": "巴哈姆特 ACG 作品资料",
+    "sourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=155759",
+    "checkedAt": "2026-12-04"
   }
 }
