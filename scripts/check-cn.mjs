@@ -49,6 +49,23 @@ const dubDiscovery=await collectChinese({
 assert.equal(dubDiscovery.cache[368111]?.firstEpisode,7972032,'A recently premiered dub must be found behind both numeric cursors without a user link');
 assert.equal(dubDiscovery.discovery.publicationRange,null,'The dub must be discoverable after it has already aired');
 assert(dubRequests.length<=4000,'The dub recheck stays within the normal candidate budget');
+const lateDubId=381208,lateDubRequests=[];
+const delayedDubScan={
+ catalog:{items:[newDub]},metadata:{2453958:{title:newDub.title,type:1,airDate:'Nov 25, 2026'}},
+ day:'2026-11-26',pause:async()=>{},request:async value=>{
+  const url=new URL(value);
+  if(url.pathname.endsWith('/index/result'))return {code:0,data:{list:[],has_next:0}};
+  const id=Number(url.searchParams.get('season_id'));lateDubRequests.push(id);
+  return id===lateDubId?{code:0,result:{season_id:id,title:newDub.title,type:1,publish:{is_started:1,pub_time:'2026-11-25 21:00:00'},episodes:[{id:8390563}]}}:{code:-404};
+ }
+};
+const beforeLateDub=await collectChinese({...delayedDubScan,cache:{},discovery:{forwardNext:387090,backfillNext:386589,dubRecheck:{oldest:375090,next:381808}}});
+assert(!lateDubRequests.includes(lateDubId));
+assert.deepEqual(beforeLateDub.discovery.dubRecheck,{oldest:375090,next:lateDubId});
+lateDubRequests.length=0;
+const afterLateDub=await collectChinese({...delayedDubScan,cache:beforeLateDub.cache,discovery:beforeLateDub.discovery});
+assert.equal(afterLateDub.cache[lateDubId]?.firstEpisode,8390563,'Revisit older missing IDs even without a nearby dub anchor or a manual link');
+assert(lateDubRequests.length<=4000&&lateDubRequests.length===new Set(lateDubRequests).size);
 const previewTime=Date.parse('2026-10-10T10:00:00+08:00'),asset='0123456789abcdef0123456789abcdef';
 const intlPreview={intlId:90,title:'New Original Anime',release:{status:'upcoming'}},previewId=370626;
 const previewScan=await collectChinese({
