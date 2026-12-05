@@ -1,7 +1,7 @@
 {
   "meta": {
     "checkedAt": "2026-12-05",
-    "checked": 60,
+    "checked": 2,
     "partial": true,
     "rateLimited": false,
     "pending": 33
@@ -2153,12 +2153,12 @@
       "seasonId": 43904
     },
     "ss:43906": {
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-05",
       "status": "verified",
       "seasonId": 43906
     },
     "ss:43905": {
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-05",
       "status": "verified",
       "seasonId": 43905
     },
@@ -15255,7 +15255,7 @@
       "indexShow": "已完结, 全13话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43906",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-05",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -15298,7 +15298,7 @@
       "indexShow": "已完结, 全1话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43905",
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-05",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [

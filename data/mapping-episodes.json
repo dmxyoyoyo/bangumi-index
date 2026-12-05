@@ -59542,7 +59542,7 @@
     },
     "2431959": {
       "available": true,
-      "mainCount": 10,
+      "mainCount": 11,
       "extraCount": 1,
       "firstPublishedAt": 1791032400000,
       "mainEpisodeIds": [
@@ -59555,7 +59555,8 @@
         31509093,
         31509218,
         31509311,
-        31509450
+        31509450,
+        31509502
       ],
       "checkedAt": "2026-12-05",
       "contentAttemptAt": "2026-12-05",
@@ -60008,12 +60009,13 @@
     },
     "2453804": {
       "available": true,
-      "mainCount": 2,
+      "mainCount": 3,
       "extraCount": 0,
       "firstPublishedAt": 1795266000000,
       "mainEpisodeIds": [
         32602599,
-        32602656
+        32602656,
+        32602736
       ],
       "checkedAt": "2026-12-05",
       "contentAttemptAt": "2026-12-05",
@@ -60885,6 +60887,13 @@
       "extraCount": 1,
       "firstPublishedAt": null,
       "checkedAt": "2026-11-23"
+    },
+    "381208": {
+      "available": true,
+      "mainCount": 3,
+      "extraCount": 0,
+      "firstPublishedAt": 1796389200000,
+      "checkedAt": "2026-12-05"
     }
   },
   "intlContentReview": {
@@ -60892,7 +60901,18 @@
     "total": 2249,
     "attempted": 2249,
     "verified": 2246,
-    "changes": [],
+    "changes": [
+      {
+        "id": 2431959,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 2453804,
+        "episodes": 1,
+        "previews": 0
+      }
+    ],
     "warning": null
   }
 }

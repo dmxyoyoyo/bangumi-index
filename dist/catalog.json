@@ -33,7 +33,7 @@
           "complete": true
         }
       ],
-      "uniqueIds": 370,
+      "uniqueIds": 371,
       "sitemapIds": 5087,
       "lateIds": 0,
       "metadataChecked": 4929,
@@ -42,13 +42,13 @@
     },
     "titleNote": "中文标题优先使用官方简体中文与 Bangumi 名称；简繁转换仅用于中文标题，日文原名保留来源写法。拉丁字母品牌名称可能保留官方名称。",
     "diagnosis": {
-      "confirmed": 2238,
-      "not-found": 4,
+      "confirmed": 2239,
+      "not-found": 3,
       "candidate-unavailable": 2,
       "domestic-edition": 5
     },
-    "lastSuccessfulRefresh": "2026-12-05T05:04:53.578Z",
-    "lastRefreshAttempt": "2026-12-05T05:04:53.578Z",
+    "lastSuccessfulRefresh": "2026-12-05T14:41:30.663Z",
+    "lastRefreshAttempt": "2026-12-05T14:41:30.663Z",
     "refreshStatus": "updated",
     "cachedSources": []
   },
@@ -190343,7 +190343,7 @@
     },
     {
       "intlId": 2471756,
-      "cnId": null,
+      "cnId": 381208,
       "title": "冰剑的魔术师将要统一世界 第二季（泰语配音版）",
       "regions": [
         "TH"
@@ -190390,10 +190390,19 @@
         "quarter": "autumn"
       },
       "mappingStatus": {
-        "code": "not-found",
-        "reason": "已检查的中国版候选中没有标题与完整简介均一致的条目；可能尚未同步、未覆盖对应 ID，或两端简介不同。",
+        "code": "confirmed",
+        "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-05",
-        "candidateIds": []
+        "candidateIds": [
+          381208
+        ]
+      },
+      "mappingEvidence": {
+        "method": "Official title with complete synopsis or matching episode count and exact publication time; ambiguous editions checked using episode sections, season/SP labels and platform dates",
+        "checkedAt": "2026-12-05",
+        "checkedCandidateCount": 7304,
+        "cnApi": "https://api.bilibili.com/pgc/view/web/season?season_id=381208",
+        "intlApi": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=2471756"
       }
     }
   ]

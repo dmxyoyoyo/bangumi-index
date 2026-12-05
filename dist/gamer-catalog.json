@@ -4,7 +4,7 @@
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 69,
     "records": 1929,
-    "lastSuccessfulRefresh": "2026-12-05T04:56:46.775Z",
+    "lastSuccessfulRefresh": "2026-12-05T14:37:15.579Z",
     "titleNote": "主标题优先精确匹配的 Bangumi 中文名，其余使用动画疯官方译名并转换为简体；下方保留官方繁体名，日文原名来自巴哈姆特 ACG 资料或 Bangumi 精确匹配，保留原文写法并支持检索。非日本作品展示其原文名称；资料不足时显示日文原名待核实。"
   },
   "items": [
@@ -111,7 +111,7 @@
       "nameSource": "动画疯官方译名（简体转换）",
       "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114203",
       "date": "2026/10",
-      "episodes": 8,
+      "episodes": 9,
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114203"
@@ -604,33 +604,6 @@
     {
       "classification": {
         "attributes": [
-          "校園",
-          "喜劇",
-          "青春"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114209,
-      "title": "学生会也有洞！",
-      "officialTitle": "學生會也有洞！",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144986.JPG",
-      "japaneseTitle": "生徒会にも穴はある！",
-      "originalTitle": "生徒会にも穴はある！",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/554779",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/554779",
-      "date": "2026/10",
-      "episodes": 8,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114209"
-    },
-    {
-      "classification": {
-        "attributes": [
           "冒險",
           "異世界",
           "奇幻",
@@ -711,6 +684,33 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114180"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "校園",
+          "喜劇",
+          "青春"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114209,
+      "title": "学生会也有洞！",
+      "officialTitle": "學生會也有洞！",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144986.JPG",
+      "japaneseTitle": "生徒会にも穴はある！",
+      "originalTitle": "生徒会にも穴はある！",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/554779",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/554779",
+      "date": "2026/10",
+      "episodes": 8,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114209"
     },
     {
       "classification": {
@@ -995,33 +995,6 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "冒險",
-          "奇幻"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114206,
-      "title": "黑色五叶草 Season 2",
-      "officialTitle": "黑色五葉草 Season 2",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/46/0000146146.JPG",
-      "japaneseTitle": "ブラッククローバー 2nd Season",
-      "originalTitle": "ブラッククローバー 2nd Season",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146146",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114206",
-      "date": "2026/10",
-      "episodes": 9,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114206"
-    },
-    {
-      "classification": {
-        "attributes": [
           "冒險",
           "奇幻",
           "戰爭"
@@ -1051,6 +1024,33 @@
         "attributes": [
           "動作",
           "冒險",
+          "奇幻"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114206,
+      "title": "黑色五叶草 Season 2",
+      "officialTitle": "黑色五葉草 Season 2",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/46/0000146146.JPG",
+      "japaneseTitle": "ブラッククローバー 2nd Season",
+      "originalTitle": "ブラッククローバー 2nd Season",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146146",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114206",
+      "date": "2026/10",
+      "episodes": 9,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114206"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "冒險",
           "魔法",
           "奇幻"
         ],
@@ -1069,7 +1069,7 @@
       "nameSource": "Bangumi",
       "nameSourceUrl": "https://bgm.tv/subject/542007",
       "date": "2026/10",
-      "episodes": 10,
+      "episodes": 11,
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114205"
@@ -3019,8 +3019,8 @@
       "classification": {
         "attributes": [
           "料理",
-          "推理",
-          "職場"
+          "職場",
+          "推理"
         ],
         "types": [],
         "audiences": []
@@ -4967,8 +4967,8 @@
           "奇幻",
           "戀愛",
           "溫馨",
-          "推理",
-          "職場"
+          "職場",
+          "推理"
         ],
         "types": [],
         "audiences": []
@@ -6422,34 +6422,6 @@
     {
       "classification": {
         "attributes": [
-          "奇幻",
-          "推理",
-          "懸疑",
-          "靈異神怪"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113884,
-      "title": "娑婆气",
-      "officialTitle": "娑婆氣",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/37/0000142537.JPG",
-      "japaneseTitle": "しゃばけ",
-      "originalTitle": "しゃばけ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=142537",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113884",
-      "date": "2025/10",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113884"
-    },
-    {
-      "classification": {
-        "attributes": [
           "動作",
           "超能力",
           "校園",
@@ -6504,6 +6476,34 @@
       "bilingual": true,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113899"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "奇幻",
+          "推理",
+          "懸疑",
+          "靈異神怪"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113884,
+      "title": "娑婆气",
+      "officialTitle": "娑婆氣",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/37/0000142537.JPG",
+      "japaneseTitle": "しゃばけ",
+      "originalTitle": "しゃばけ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=142537",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113884",
+      "date": "2025/10",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113884"
     },
     {
       "classification": {
@@ -7098,7 +7098,7 @@
       "nameSource": "动画疯官方译名（简体转换）",
       "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113895",
       "date": "2025/09",
-      "episodes": 22,
+      "episodes": 23,
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113895"
@@ -11170,8 +11170,8 @@
     {
       "classification": {
         "attributes": [
-          "推理",
           "職場",
+          "推理",
           "懸疑"
         ],
         "types": [],
@@ -24667,6 +24667,33 @@
     {
       "classification": {
         "attributes": [
+          "喜劇",
+          "偶像",
+          "音樂"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113081,
+      "title": "神渣☆爱豆",
+      "officialTitle": "神渣☆偶像",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/76/0000120776.JPG",
+      "japaneseTitle": "神クズ☆アイドル",
+      "originalTitle": "神クズ☆アイドル",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/359985",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/359985",
+      "date": "2022/07",
+      "episodes": 10,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113081"
+    },
+    {
+      "classification": {
+        "attributes": [
           "校園",
           "青春",
           "勵志",
@@ -24694,33 +24721,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113548"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "喜劇",
-          "偶像",
-          "音樂"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113081,
-      "title": "神渣☆爱豆",
-      "officialTitle": "神渣☆偶像",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/76/0000120776.JPG",
-      "japaneseTitle": "神クズ☆アイドル",
-      "originalTitle": "神クズ☆アイドル",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/359985",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/359985",
-      "date": "2022/07",
-      "episodes": 10,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113081"
     },
     {
       "classification": {
@@ -26582,33 +26582,6 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "科幻",
-          "運動"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 112964,
-      "title": "第九部落",
-      "officialTitle": "TRIBE NINE",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/25/0000119925.JPG",
-      "japaneseTitle": "トライブナイン",
-      "originalTitle": "トライブナイン",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/351251",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/351251",
-      "date": "2022/01",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112964"
-    },
-    {
-      "classification": {
-        "attributes": [
           "懸疑",
           "靈異神怪"
         ],
@@ -26633,6 +26606,33 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=112976"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "科幻",
+          "運動"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 112964,
+      "title": "第九部落",
+      "officialTitle": "TRIBE NINE",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/25/0000119925.JPG",
+      "japaneseTitle": "トライブナイン",
+      "originalTitle": "トライブナイン",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/351251",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/351251",
+      "date": "2022/01",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112964"
     },
     {
       "classification": {
@@ -27050,6 +27050,32 @@
     {
       "classification": {
         "attributes": [
+          "科幻",
+          "懸疑"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 112959,
+      "title": "东京 24 区",
+      "officialTitle": "東京 24 區",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/51/0000120351.JPG",
+      "japaneseTitle": "東京 24 区",
+      "originalTitle": "東京 24 区",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=120351",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=112959",
+      "date": "2022/01",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112959"
+    },
+    {
+      "classification": {
+        "attributes": [
           "動作",
           "冒險",
           "靈異神怪"
@@ -27073,32 +27099,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=112975"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "科幻",
-          "懸疑"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 112959,
-      "title": "东京 24 区",
-      "officialTitle": "東京 24 區",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/51/0000120351.JPG",
-      "japaneseTitle": "東京 24 区",
-      "originalTitle": "東京 24 区",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=120351",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=112959",
-      "date": "2022/01",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112959"
     },
     {
       "classification": {
@@ -27643,33 +27643,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=112854"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "冒險",
-          "魔法",
-          "奇幻"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 112852,
-      "title": "世界尽头的圣骑士",
-      "officialTitle": "世界盡頭的聖騎士",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000117264.JPG",
-      "japaneseTitle": "最果てのパラディン",
-      "originalTitle": "最果てのパラディン",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/333442",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/333442",
-      "date": "2021/10",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112852"
     },
     {
       "classification": {
@@ -33752,8 +33725,8 @@
     {
       "classification": {
         "attributes": [
-          "推理",
-          "職場"
+          "職場",
+          "推理"
         ],
         "types": [],
         "audiences": []
@@ -36148,8 +36121,8 @@
     {
       "classification": {
         "attributes": [
-          "推理",
           "職場",
+          "推理",
           "懸疑"
         ],
         "types": [],
@@ -41573,8 +41546,8 @@
     {
       "classification": {
         "attributes": [
-          "推理",
           "職場",
+          "推理",
           "懸疑"
         ],
         "types": [],
@@ -49215,33 +49188,6 @@
     {
       "classification": {
         "attributes": [
-          "校園",
-          "喜劇",
-          "戀愛"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 112903,
-      "title": "神薙",
-      "officialTitle": "神薙",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/37/0000017937.JPG",
-      "japaneseTitle": "かんなぎ",
-      "originalTitle": "かんなぎ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=17937",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=112903",
-      "date": "2008/10",
-      "episodes": 14,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112903"
-    },
-    {
-      "classification": {
-        "attributes": [
           "魔法",
           "奇幻",
           "勵志"
@@ -49267,6 +49213,33 @@
       "bilingual": true,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114163"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "校園",
+          "喜劇",
+          "戀愛"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 112903,
+      "title": "神薙",
+      "officialTitle": "神薙",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/37/0000017937.JPG",
+      "japaneseTitle": "かんなぎ",
+      "originalTitle": "かんなぎ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=17937",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=112903",
+      "date": "2008/10",
+      "episodes": 14,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112903"
     },
     {
       "classification": {
@@ -51894,8 +51867,8 @@
       "classification": {
         "attributes": [
           "戀愛",
-          "推理",
-          "職場"
+          "職場",
+          "推理"
         ],
         "types": [
           "電影"
@@ -54819,6 +54792,33 @@
       "bilingual": true,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114003"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "冒險",
+          "魔法",
+          "奇幻"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 112852,
+      "title": "世界尽头的圣骑士",
+      "officialTitle": "世界盡頭的聖騎士",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000117264.JPG",
+      "japaneseTitle": "最果てのパラディン",
+      "originalTitle": "最果てのパラディン",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/333442",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/333442",
+      "date": "2021/10",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112852"
     }
   ]
 }
