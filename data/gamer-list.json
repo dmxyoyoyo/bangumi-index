@@ -4,7 +4,7 @@
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 69,
     "records": 1929,
-    "lastSuccessfulRefresh": "2026-12-04T11:49:14.705Z"
+    "lastSuccessfulRefresh": "2026-12-05T02:08:48.966Z"
   },
   "items": [
     {
@@ -377,7 +377,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/41/0000149241.JPG",
       "dateInfo": "年份：2026/10",
-      "totalEpisode": 8,
+      "totalEpisode": 9,
       "popular": 192481,
       "highlightTag": {
         "bilingual": false,
@@ -423,7 +423,7 @@
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.8
+      "score": 4.9
     },
     {
       "acgSn": 155241,
@@ -529,7 +529,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/16/0000143816.JPG",
       "dateInfo": "年份：2026/10",
-      "totalEpisode": 8,
+      "totalEpisode": 9,
       "popular": 142060,
       "highlightTag": {
         "bilingual": false,
@@ -548,7 +548,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000148591.JPG",
       "dateInfo": "年份：2026/07",
-      "totalEpisode": 22,
+      "totalEpisode": 23,
       "popular": 125324,
       "highlightTag": {
         "bilingual": false,
@@ -871,7 +871,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/97/0000150697.JPG",
       "dateInfo": "年份：2026/10",
-      "totalEpisode": 11,
+      "totalEpisode": 12,
       "popular": 69636,
       "highlightTag": {
         "bilingual": false,
@@ -1536,7 +1536,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/12/0000149012.JPG",
       "dateInfo": "年份：2026/10",
-      "totalEpisode": 9,
+      "totalEpisode": 10,
       "popular": 41192,
       "highlightTag": {
         "bilingual": false,
@@ -3474,7 +3474,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/89/0000141989.JPG",
       "dateInfo": "年份：2026/04",
-      "totalEpisode": 34,
+      "totalEpisode": 35,
       "popular": 20177,
       "highlightTag": {
         "bilingual": false,
@@ -7597,7 +7597,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150959.JPG",
       "dateInfo": "年份：2026/07",
-      "totalEpisode": 22,
+      "totalEpisode": 23,
       "popular": 7596,
       "highlightTag": {
         "bilingual": false,
@@ -7624,7 +7624,7 @@
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.5
+      "score": 4.6
     },
     {
       "acgSn": 146056,
@@ -15265,25 +15265,6 @@
       "score": 5
     },
     {
-      "acgSn": 127622,
-      "animeSn": 113205,
-      "videoSn": 32331,
-      "title": "小智是女孩啦！",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/22/0000127622.JPG",
-      "dateInfo": "年份：2023/01",
-      "totalEpisode": 13,
-      "popular": 2232,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
       "acgSn": 102280,
       "animeSn": 102280,
       "videoSn": 12114,
@@ -15301,6 +15282,25 @@
         "newArrival": false
       },
       "score": 4.8
+    },
+    {
+      "acgSn": 127622,
+      "animeSn": 113205,
+      "videoSn": 32331,
+      "title": "小智是女孩啦！",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/22/0000127622.JPG",
+      "dateInfo": "年份：2023/01",
+      "totalEpisode": 13,
+      "popular": 2232,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
     },
     {
       "acgSn": 104797,
@@ -18096,25 +18096,6 @@
       "score": 4.8
     },
     {
-      "acgSn": 136340,
-      "animeSn": 113742,
-      "videoSn": 42831,
-      "title": "劇場總集篇 孤獨搖滾！Re:",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/40/0000136340.JPG",
-      "dateInfo": "年份：2024/06",
-      "totalEpisode": 1,
-      "popular": 1539,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 5
-    },
-    {
       "acgSn": 144289,
       "animeSn": 113945,
       "videoSn": 47068,
@@ -18132,6 +18113,25 @@
         "newArrival": false
       },
       "score": 3
+    },
+    {
+      "acgSn": 136340,
+      "animeSn": 113742,
+      "videoSn": 42831,
+      "title": "劇場總集篇 孤獨搖滾！Re:",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/40/0000136340.JPG",
+      "dateInfo": "年份：2024/06",
+      "totalEpisode": 1,
+      "popular": 1539,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 5
     },
     {
       "acgSn": 114959,
@@ -31871,25 +31871,6 @@
       "score": 3.8
     },
     {
-      "acgSn": 130982,
-      "animeSn": 113583,
-      "videoSn": 38894,
-      "title": "金肉人 完美超人始祖篇",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/82/0000130982.JPG",
-      "dateInfo": "年份：2024/07",
-      "totalEpisode": 12,
-      "popular": 147,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.6
-    },
-    {
       "acgSn": 149343,
       "animeSn": 113990,
       "videoSn": 47337,
@@ -31907,6 +31888,25 @@
         "newArrival": false
       },
       "score": 4.8
+    },
+    {
+      "acgSn": 130982,
+      "animeSn": 113583,
+      "videoSn": 38894,
+      "title": "金肉人 完美超人始祖篇",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/82/0000130982.JPG",
+      "dateInfo": "年份：2024/07",
+      "totalEpisode": 12,
+      "popular": 147,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.6
     },
     {
       "acgSn": 119425,
@@ -32954,25 +32954,6 @@
       "score": 3.8
     },
     {
-      "acgSn": 134706,
-      "animeSn": 113326,
-      "videoSn": 34644,
-      "title": "鬼滅之宴（遊郭篇）",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/06/0000134706.JPG",
-      "dateInfo": "年份：2022/04",
-      "totalEpisode": 1,
-      "popular": 105,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.4
-    },
-    {
       "acgSn": 86700,
       "animeSn": 112714,
       "videoSn": 23100,
@@ -32990,6 +32971,25 @@
         "newArrival": false
       },
       "score": 4.9
+    },
+    {
+      "acgSn": 134706,
+      "animeSn": 113326,
+      "videoSn": 34644,
+      "title": "鬼滅之宴（遊郭篇）",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/06/0000134706.JPG",
+      "dateInfo": "年份：2022/04",
+      "totalEpisode": 1,
+      "popular": 105,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.4
     },
     {
       "acgSn": 134389,
@@ -34854,25 +34854,6 @@
       "score": 3.5
     },
     {
-      "acgSn": 137349,
-      "animeSn": 113731,
-      "videoSn": 41968,
-      "title": "海豚男孩",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/49/0000137349.JPG",
-      "dateInfo": "年份：2022/04",
-      "totalEpisode": 1,
-      "popular": 50,
-      "highlightTag": {
-        "bilingual": true,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 3.4
-    },
-    {
       "acgSn": 93283,
       "animeSn": 113352,
       "videoSn": 35205,
@@ -34890,6 +34871,25 @@
         "newArrival": false
       },
       "score": 4.5
+    },
+    {
+      "acgSn": 137349,
+      "animeSn": 113731,
+      "videoSn": 41968,
+      "title": "海豚男孩",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/49/0000137349.JPG",
+      "dateInfo": "年份：2022/04",
+      "totalEpisode": 1,
+      "popular": 50,
+      "highlightTag": {
+        "bilingual": true,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 3.4
     },
     {
       "acgSn": 82759,

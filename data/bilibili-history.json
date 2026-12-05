@@ -193614,6 +193614,21 @@
       "sourceUrl": "https://api.bilibili.com/pgc/season/index/result",
       "checkedAt": "2026-10-29",
       "verification": "official-index-history"
+    },
+    {
+      "id": 373535,
+      "title": "疍家风云",
+      "cover": "https://i0.hdslb.com/bfs/bangumi/image/5f13a61aa4416e65839a6495ec85b7250ce268de.png",
+      "type": 2,
+      "sourceType": 4,
+      "mediaId": 538292525,
+      "indexShow": "2026年12月5日上映",
+      "firstEpisode": 8376731,
+      "isFinish": false,
+      "historical": true,
+      "sourceUrl": "https://api.bilibili.com/pgc/season/index/result",
+      "checkedAt": "2026-12-04",
+      "verification": "official-index-history"
     }
   ]
 }
