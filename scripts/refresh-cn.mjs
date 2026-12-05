@@ -37,12 +37,14 @@ export async function collectChinese({cache,discovery,catalog,metadata={},seeds=
   for(let candidate=Math.max(1,id-40);candidate<=id+40;candidate++)if(!cache[candidate])nearby.add(candidate);
  }
  const nearbyIds=[...nearby].slice(0,160);
- // A dub can premiere long after its Chinese season ID was allocated.
- const dubLanguages=new Set(catalog.items.filter(item=>{
+ // Newly listed or airing seasons can become public behind the numeric cursor.
+ const recentPending=catalog.items.filter(item=>{
   const official=metadata[item.intlId];
   const premiere=normalizePremiereDate(official?.airDate)||normalizePremiereDate(item.release?.date);
-  return !item.cnId&&item.intlId&&official?.available!==false&&Math.abs(age(premiere))<=21;
- }).map(item=>dub(metadata[item.intlId]?.title||item.seaTitle||item.title)).filter(Boolean));
+  return !item.cnId&&item.intlId&&official?.available!==false&&
+   (Math.abs(age(premiere))<=21||age(item.firstSeenAt)>=0&&age(item.firstSeenAt)<=30);
+ });
+ const dubLanguages=new Set(recentPending.map(item=>dub(metadata[item.intlId]?.title||item.seaTitle||item.title)).filter(Boolean));
  const dubAnchors=new Map();
  if(dubLanguages.size)for(const candidate of Object.values(cache)){
   const id=candidate.season_id,language=dub(candidate.title);
@@ -62,26 +64,32 @@ export async function collectChinese({cache,discovery,catalog,metadata={},seeds=
  const recent=publicationRange?Array.from({length:publicationRange[1]-publicationRange[0]+1},(_,i)=>publicationRange[0]+i):[];
  const frontier=Math.max(282999,...Object.values(cache).filter(x=>x.available!==false).map(x=>x.season_id),...bridge,...seedIds),start=Math.max(frontier-100,discovery.forwardNext||frontier-100),end=start+500;
  const forward=Array.from({length:501},(_,i)=>start+i),requiredLimit=candidateBudget-forward.length;
- const immediate=new Set([...seedIds,...indexed,...linkedIds,...pendingIds,...queue,...nearbyIds,...dubIds]);
- // A season can become public days after an earlier scan saw its ID as missing.
- let dubRecheck=dubLanguages.size?discovery.dubRecheck||null:null;
- let dubRecheckRange=null;
- const dubRecheckIds=[],dubRecheckLimit=Math.min(600,Math.max(0,requiredLimit-immediate.size));
- if(dubLanguages.size&&dubRecheckLimit&&start>272000){
-  const resume=dubRecheck&&dubRecheck.next>=dubRecheck.oldest&&dubRecheck.next<start;
-  const oldest=resume?dubRecheck.oldest:Math.max(272000,start-12000);
-  const newest=resume?dubRecheck.next:start-1;
-  let id=newest;
-  for(;id>=oldest&&dubRecheckIds.length<dubRecheckLimit;id--){
-   if(!immediate.has(id)&&(!cache[id]||cache[id].available===false))dubRecheckIds.push(id);
+ const immediate=new Set([...seedIds,...indexed,...linkedIds,...related,...pendingIds,...queue,...nearbyIds,...dubIds]);
+ // Start in the middle of the older range while the forward scan covers its recent end.
+ let recentRecheck=recentPending.length?discovery.recentRecheck||null:null;
+ const recentRecheckIds=[],recentRecheckLimit=Math.min(1200,Math.max(0,requiredLimit-immediate.size));
+ if(recentPending.length&&recentRecheckLimit&&start>272000){
+  const sweep=recentRecheck||{oldest:Math.max(272000,start-12000),newest:start-1,offset:0};
+  const midpoint=Math.floor((sweep.oldest+sweep.newest)/2);
+  const width=sweep.newest-sweep.oldest+1;
+  let offset=sweep.offset;
+  for(;offset<width&&recentRecheckIds.length<recentRecheckLimit;offset++){
+   const distance=Math.ceil(offset/2);
+   const id=midpoint+(offset%2?distance:-distance);
+   if(!immediate.has(id)&&(!cache[id]||cache[id].available===false))recentRecheckIds.push(id);
   }
-  dubRecheck=id>=oldest?{oldest,next:id}:null;
-  dubRecheckRange=[id+1,newest];
+  recentRecheck=offset<width?{...sweep,offset}:null;
  }
- const required=[...new Set([...immediate,...dubRecheckIds,...recent,...related])].slice(0,requiredLimit),base=new Set([...required,...forward]);
+ const required=[...new Set([...immediate,...recentRecheckIds,...recent])].slice(0,requiredLimit),base=new Set([...required,...forward]);
  const rechecks=known.filter(id=>!base.has(id)&&!tracked.has(id)&&(age(cache[id]?.checkedAt)>=7||cache[id]?.publish?.is_started===0&&age(cache[id]?.checkedAt)>=1)).sort((a,b)=>age(cache[b]?.checkedAt)-age(cache[a]?.checkedAt)).slice(0,Math.max(0,candidateBudget-base.size-501));
  const priority=[...new Set([...required,...rechecks,...forward])],backfillBudget=Math.min(2000,Math.max(0,candidateBudget-priority.length));
- const backfillStart=discovery.backfillNext&&discovery.backfillNext<start?discovery.backfillNext:283000,backfillEnd=Math.min(backfillStart+backfillBudget-1,start-1);
+ // Complete each historical pass against a fixed upper bound before starting over.
+ const previousBackfillEnd=Math.min(discovery.backfillThrough??start-1,start-1);
+ const previousBackfillNext=discovery.backfillNext??283000;
+ const restartBackfill=previousBackfillNext>previousBackfillEnd;
+ const backfillStart=restartBackfill?283000:previousBackfillNext;
+ const backfillThrough=restartBackfill?start-1:previousBackfillEnd;
+ const backfillEnd=Math.min(backfillStart+backfillBudget-1,backfillThrough);
  const ids=[...priority,...Array.from({length:Math.max(0,backfillEnd-backfillStart+1)},(_,i)=>backfillStart+i).filter(x=>!base.has(x)&&!rechecks.includes(x))],seen=new Set(ids);let cursor=0,done=0,added=0,missing=0,failure=null;
  async function worker(){while(!failure&&cursor<ids.length){const id=ids[cursor++];if(next[id]?.available!==false&&next[id]?.checkedAt===day&&next[id]?.richCheckedAt===day&&!pendingIds.has(id)&&!contentIds.has(id)){done++;continue;}
   try{const j=await request('https://api.bilibili.com/pgc/view/web/season?season_id='+id),s=j?.result;
@@ -107,7 +115,15 @@ export async function collectChinese({cache,discovery,catalog,metadata={},seeds=
   }catch(error){failure=error;}
  }}
  await Promise.all([worker(),worker()]);if(failure)throw failure;
- return {cache:next,discovery:{...discovery,refreshStatus:'updated',refreshWarning:null,lastAttemptAt:day,checkedAt:day,range:[start,end],forwardNext:end+1,publicationRange,dubRanges,dubRecheck,dubRecheckRange,dubRecheckChecked:dubRecheckIds.length,backfillRange:[backfillStart,backfillEnd],backfillNext:backfillEnd>=backfillStart?backfillEnd+1:backfillStart,validCandidates:Object.values(next).filter(x=>x.available!==false).length,requestBudget:candidateBudget,backfillLimit:2000,recheckQueued:rechecks.length,indexCandidates:indexed.length,added,missing,contentReview:contentReview(tracked,next,day,changes)}};
+ const updated={...discovery,refreshStatus:'updated',refreshWarning:null,lastAttemptAt:day,checkedAt:day,
+  range:[start,end],forwardNext:end+1,publicationRange,dubRanges,recentRecheck,recentRecheckChecked:recentRecheckIds.length,
+  backfillRange:[backfillStart,backfillEnd],backfillThrough,backfillNext:backfillEnd>=backfillStart?backfillEnd+1:backfillStart,
+  validCandidates:Object.values(next).filter(x=>x.available!==false).length,requestBudget:candidateBudget,backfillLimit:2000,
+  recheckQueued:rechecks.length,indexCandidates:indexed.length,added,missing,contentReview:contentReview(tracked,next,day,changes)};
+ delete updated.dubRecheck;
+ delete updated.dubRecheckRange;
+ delete updated.dubRecheckChecked;
+ return {cache:next,discovery:updated};
  }catch(error){
   if(!(error instanceof SourceError)||!Object.values(cache).some(x=>x.available!==false&&x.title&&Number.isSafeInteger(x.season_id)))throw error;
   console.warn('::warning::中国版 ID 补查未完成，保留原有核实结果和扫描进度，下次继续：'+error.message);
@@ -117,5 +133,5 @@ export async function collectChinese({cache,discovery,catalog,metadata={},seeds=
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){
  const result=await collectChinese({cache:await readJson('data/cn-metadata.json',{}),discovery:await readJson('data/cn-discovery.json',{}),catalog:await readJson('dist/catalog.json'),metadata:await readJson('data/intl-metadata.json',{}),seeds:await readJson('data/user-links.json',[]),links:await readJson('data/linked-candidates.json',{})});
  await writeJson('data/cn-metadata.json',result.cache);await writeJson('data/cn-discovery.json',result.discovery);
- console.log(JSON.stringify({phase:'chinese-candidates-complete',added:result.discovery.added,validCandidates:result.discovery.validCandidates,range:result.discovery.range,publicationRange:result.discovery.publicationRange,dubRanges:result.discovery.dubRanges,dubRecheckRange:result.discovery.dubRecheckRange,dubRecheckChecked:result.discovery.dubRecheckChecked}));
+ console.log(JSON.stringify({phase:'chinese-candidates-complete',added:result.discovery.added,validCandidates:result.discovery.validCandidates,range:result.discovery.range,publicationRange:result.discovery.publicationRange,dubRanges:result.discovery.dubRanges,recentRecheck:result.discovery.recentRecheck,recentRecheckChecked:result.discovery.recentRecheckChecked,backfillRange:result.discovery.backfillRange}));
 }
