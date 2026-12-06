@@ -33,11 +33,11 @@
           "complete": true
         }
       ],
-      "uniqueIds": 368,
+      "uniqueIds": 371,
       "sitemapIds": 5087,
       "lateIds": 0,
       "metadataChecked": 4929,
-      "unavailable": 2,
+      "unavailable": 1,
       "checkedAt": "2026-12-06"
     },
     "titleNote": "中文标题优先使用官方简体中文与 Bangumi 名称；简繁转换仅用于中文标题，日文原名保留来源写法。拉丁字母品牌名称可能保留官方名称。",
@@ -47,8 +47,8 @@
       "candidate-unavailable": 2,
       "domestic-edition": 5
     },
-    "lastSuccessfulRefresh": "2026-12-05T20:14:40.614Z",
-    "lastRefreshAttempt": "2026-12-05T20:14:40.614Z",
+    "lastSuccessfulRefresh": "2026-12-06T04:43:32.605Z",
+    "lastRefreshAttempt": "2026-12-06T04:43:32.605Z",
     "refreshStatus": "updated",
     "cachedSources": []
   },
