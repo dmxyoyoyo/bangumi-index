@@ -1,22 +1,22 @@
 {
   "checkedAt": "2026-12-07",
   "range": [
-    389595,
-    390095
+    390096,
+    390596
   ],
   "backfillRange": [
-    286033,
-    287230
+    287231,
+    289230
   ],
-  "backfillNext": 287231,
+  "backfillNext": 289231,
   "validCandidates": 7245,
   "added": 0,
-  "missing": 1879,
-  "forwardNext": 390096,
+  "missing": 2648,
+  "forwardNext": 390597,
   "indexCandidates": 5,
   "requestBudget": 4000,
   "backfillLimit": 2000,
-  "recheckQueued": 962,
+  "recheckQueued": 0,
   "refreshStatus": "updated",
   "refreshWarning": null,
   "lastAttemptAt": "2026-12-07",
@@ -24,11 +24,11 @@
   "contentReview": {
     "day": "2026-12-07",
     "total": 2239,
-    "attempted": 1174,
-    "verified": 1172,
+    "attempted": 2239,
+    "verified": 2237,
     "changes": [
       {
-        "id": 320235,
+        "id": 272784,
         "episodes": 1,
         "previews": 0
       }
