@@ -33,7 +33,7 @@
           "complete": true
         }
       ],
-      "uniqueIds": 371,
+      "uniqueIds": 370,
       "sitemapIds": 5109,
       "lateIds": 0,
       "metadataChecked": 4951,
@@ -47,8 +47,8 @@
       "candidate-unavailable": 2,
       "domestic-edition": 5
     },
-    "lastSuccessfulRefresh": "2026-12-08T23:28:48.557Z",
-    "lastRefreshAttempt": "2026-12-08T23:28:48.557Z",
+    "lastSuccessfulRefresh": "2026-12-09T08:26:14.992Z",
+    "lastRefreshAttempt": "2026-12-09T08:26:14.992Z",
     "refreshStatus": "updated",
     "cachedSources": []
   },
@@ -102908,7 +102908,7 @@
       "release": {
         "status": "aired",
         "confirmed": true,
-        "date": "2021-11-06",
+        "date": "2021-11-05",
         "source": "B站国际版",
         "evidenceUrl": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=1032494&s_locale=zh_CN",
         "checkedAt": "2026-12-09",
