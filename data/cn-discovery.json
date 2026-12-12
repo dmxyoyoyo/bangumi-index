@@ -1,39 +1,69 @@
 {
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-12",
   "range": [
-    392601,
-    393101
+    393102,
+    393602
   ],
   "backfillRange": [
-    296045,
-    297426
+    297427,
+    298928
   ],
-  "backfillNext": 297427,
-  "validCandidates": 7268,
-  "added": 1,
-  "missing": 2043,
-  "forwardNext": 393102,
+  "backfillNext": 298929,
+  "validCandidates": 7270,
+  "added": 2,
+  "missing": 2158,
+  "forwardNext": 393603,
   "indexCandidates": 5,
   "requestBudget": 4000,
   "backfillLimit": 2000,
-  "recheckQueued": 776,
+  "recheckQueued": 655,
   "refreshStatus": "updated",
   "refreshWarning": null,
-  "lastAttemptAt": "2026-12-11",
+  "lastAttemptAt": "2026-12-12",
   "publicationRange": null,
   "contentReview": {
-    "day": "2026-12-11",
+    "day": "2026-12-12",
     "total": 2239,
-    "attempted": 1176,
-    "verified": 1176,
+    "attempted": 1174,
+    "verified": 1171,
     "changes": [
       {
-        "id": 324723,
+        "id": 350617,
         "episodes": 1,
         "previews": 0
       },
       {
-        "id": 282343,
+        "id": 362634,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 381208,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 322690,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 323880,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 292531,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 292532,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 369663,
         "episodes": 1,
         "previews": 0
       }
