@@ -1,6 +1,18 @@
 import {getJson,today} from './shared.mjs';
 import {setTimeout as delay} from 'node:timers/promises';
 
+export async function collectTimelineSeeds({request=getJson}={}){
+ const response=await request('https://api.bilibili.com/pgc/web/timeline?types=1&before=5&after=1');
+ const days=response.result;
+ if(response.code!==0||!Array.isArray(days)||days.some(day=>!Array.isArray(day?.episodes)))throw new Error('官方番剧时间表未有效返回');
+ const ids=new Set();
+ for(const day of days)for(const episode of day.episodes){
+  const id=Number(episode?.season_id);
+  if((episode?.published===1||episode?.published===true)&&Number.isSafeInteger(id)&&id>0)ids.add(id);
+ }
+ return [...ids].map(id=>({id}));
+}
+
 export function seasonPage(response,target,sourceUrl,day=today()){
  const field=target.kind==='ep'?'ep_id':'season_id';let s,verification='official-season-page';
  if(typeof response==='string'){
@@ -12,7 +24,8 @@ export function seasonPage(response,target,sourceUrl,day=today()){
   s=response.result;sourceUrl=api.href;verification='official-simple-season';
  }
  if(!Number.isSafeInteger(s?.season_id)||s.season_id<=0||!s.title||![1,2,4].includes(Number(s.season_type))||target.kind==='ss'&&s.season_id!==target.id)return null;
- return {id:s.season_id,mediaId:Number(s.media_id)||null,title:s.title,cover:s.cover||'',type:Number(s.season_type),areas:s.areas||[],japaneseTitle:s.jp_title||'',date:s.publish?.release_date||s.publish?.pub_time?.slice(0,10)||'',indexShow:s.new_ep?.desc||'',historical:true,sourceUrl,checkedAt:day,verification,episodeIds:target.kind==='ep'?[target.id]:[],seasons:(s.seasons||[]).map(x=>({id:Number(x.season_id),title:x.season_title}))};
+ const releaseDate=s.publish?.release_date||'';
+ return {id:s.season_id,mediaId:Number(s.media_id)||null,title:s.title,cover:s.cover||'',type:Number(s.season_type),areas:s.areas||[],japaneseTitle:s.jp_title||'',date:releaseDate||s.publish?.pub_time?.slice(0,10)||'',...(releaseDate?{releaseDate}:{}),indexShow:s.new_ep?.desc||'',historical:true,sourceUrl,checkedAt:day,verification,episodeIds:target.kind==='ep'?[target.id]:[],seasons:(s.seasons||[]).map(x=>({id:Number(x.season_id),title:x.season_title}))};
 }
 async function getPage(url){
  const target=new URL(url).pathname.match(/^\/bangumi\/play\/(ep|ss)(\d+)$/),sourceUrl='https://api.bilibili.com/pgc/view/web/simple/season?'+(target[1]==='ep'?'ep_id=':'season_id=')+target[2],j=await getJson(sourceUrl);

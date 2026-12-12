@@ -10,8 +10,21 @@ export function fillBilibiliDates(items,{entries=[],chinese={},originals=[],subj
  function add(name,ref){const key=premiereName(name);if(!key||!ref.date)return;const found=byName.get(key)||new Map();found.set(ref.id,ref);byName.set(key,found);}
  for(const original of originals){const ref={id:original.subjectId||original.name,date:dateText(original.date),sourceUrl:original.subjectId?'https://bgm.tv/subject/'+original.subjectId:'https://github.com/bangumi-data/bangumi-data',japaneseOnly:true};for(const name of [original.name,...original.aliases||[]])add(name,ref);for(const id of original.mediaIds||[]){const found=byMedia.get(id)||[];found.push(ref);byMedia.set(id,found);}}
  for(const subject of subjects){const ref={id:subject.id,date:dateText(subject.date),sourceUrl:'https://bgm.tv/subject/'+subject.id};for(const name of [subject.name,subject.name_cn,...subject.aliases||[]])add(name,ref);}
- for(const item of items){const entry=sources.get(item.id),meta=chinese[item.id],official=Number(meta?.season_id)===item.id?dateText(meta.publish?.release_date||meta.publish?.pub_time):'',page=/^official-(?:simple-season|season-page)$/.test(entry?.verification||'')?dateText(entry.date):'';
-  let found=official?{date:official,sourceUrl:'https://api.bilibili.com/pgc/view/web/season?season_id='+item.id}:page?{date:page,sourceUrl:entry.sourceUrl}:item.originCategory==='japan'?mediaDate(byMedia.get(entry?.mediaId)):null;
+ for(const item of items){
+  const entry=sources.get(item.id),meta=chinese[item.id];
+  const publish=Number(meta?.season_id)===item.id?meta.publish:null;
+  const verifiedPage=/^official-(?:simple-season|season-page)$/.test(entry?.verification||'')?entry:null;
+  const seasonUrl='https://api.bilibili.com/pgc/view/web/season?season_id='+item.id;
+  const officialDates=[
+   [publish?.release_date,seasonUrl],[verifiedPage?.releaseDate,verifiedPage?.sourceUrl],
+   [publish?.pub_time,seasonUrl],[verifiedPage?.date,verifiedPage?.sourceUrl],
+  ];
+  let found=null;
+  for(const [value,sourceUrl] of officialDates){
+   const date=dateText(value);
+   if(date){found={date,sourceUrl};break;}
+  }
+  if(!found&&item.originCategory==='japan')found=mediaDate(byMedia.get(entry?.mediaId));
   const prior=saved[item.key];if(!found&&prior&&prior.title===item.officialTitle&&dateText(prior.date))found=prior;
   if(!found)for(const name of [item.officialTitle,item.japaneseTitle]){const candidates=byName.get(premiereName(name));if(candidates?.size===1){const candidate=[...candidates.values()][0];if(!candidate.japaneseOnly||item.originCategory==='japan'){found=candidate;break;}}}
   item.premiereDate=found?.date||'';item.premiereSourceUrl=found?.sourceUrl||'';item.classification=BilibiliCatalog.classifyPremiere(item.premiereDate);

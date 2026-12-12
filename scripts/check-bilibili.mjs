@@ -10,7 +10,7 @@ import {fillBilibiliDates} from './bilibili-dates.mjs';
 import {collectOrigins} from './bilibili-origins.mjs';
 import {articleLeads,collectArticleLeads,collectLinkedSeasons} from './bilibili-discovery.mjs';
 import {collectOfficialVideos,collectLegacyVideos} from './bilibili-videos.mjs';
-import {seasonPage,collectSeasonPages} from './bilibili-pages.mjs';
+import {seasonPage,collectSeasonPages,collectTimelineSeeds} from './bilibili-pages.mjs';
 import {candidatesFor,verifiedOriginalMapping} from './mapping.mjs';
 const require=createRequire(import.meta.url),Model=require('../dist/bilibili-catalog.js'),root=new URL('../',import.meta.url),read=async file=>JSON.parse(await fs.readFile(new URL(file,root),'utf8'));
 assert.equal(videoWorkTitle('【10月】日常系的异能战斗 07'),'日常系的异能战斗');assert.equal(videoWorkTitle('【合集】轻音少女 第二季'),'轻音少女 第二季');assert.equal(videoWorkTitle('银河英雄传说 1988'),'银河英雄传说 1988');assert.equal(regionalLabel('作品（僅限港澳台地區）'),'仅限港澳台地区');
@@ -89,6 +89,23 @@ const missingPage=await collectSeasonPages(pagePrevious,{items:{[video.bvid]:pgc
 const onePgc={items:{[video.bvid]:pgcVideos.items[video.bvid]}},withRelated=await collectSeasonPages(pagePrevious,onePgc,{pause,budget:1,request:async()=>({...simpleResponse,result:{...simpleResponse.result,seasons:[{season_id:99,season_title:'第二季'}]}})});assert.equal(withRelated.meta.pending,1);assert.equal(withRelated.items.length,1);
 const resumed=await collectSeasonPages(withRelated,onePgc,{pause,request:async url=>{assert(url.endsWith('ss99'),'Resume with the related season, not a recently verified episode');return {code:0,result:{season_id:99,season_type:1,title:'第二季'},sourceUrl:'https://api.bilibili.com/pgc/view/web/simple/season?season_id=99'};}});assert.equal(resumed.items.length,2);assert.equal(resumed.meta.partial,false);assert.equal(resumed.meta.checked,1);
 const skipIndexed=await collectSeasonPages(pagePrevious,{items:{}},{seeds:[{id:90},{id:91}],knownSeasonIds:[90],pause,request:async url=>{assert(url.endsWith('ss91'));return {code:0,result:{season_id:91,season_type:1,title:'遗漏季度'},sourceUrl:'https://api.bilibili.com/pgc/view/web/simple/season?season_id=91'};}});assert.equal(skipIndexed.meta.checked,1);assert.equal(skipIndexed.meta.pending,0);
+const timelineSeeds=await collectTimelineSeeds({request:async()=>({code:0,result:[{episodes:[
+ {season_id:380825,published:1},{season_id:380825,published:true},{season_id:92,published:0},
+ {season_id:0,published:1},{season_id:90,published:1},
+]}]})});
+assert.deepEqual(timelineSeeds,[{id:380825},{id:90}],'Only published and unique season IDs enter the supplementary queue');
+await assert.rejects(collectTimelineSeeds({request:async()=>({code:0,result:[{}]})}),/时间表/);
+const newPage=await collectSeasonPages(pagePrevious,{items:{}},{seeds:timelineSeeds,knownSeasonIds:[90],pause,request:async url=>{
+ assert(url.endsWith('ss380825'));
+ return {code:0,sourceUrl:'https://api.bilibili.com/pgc/view/web/simple/season?season_id=380825',result:{
+  season_id:380825,season_type:1,title:'常见副作用',areas:[{name:'美国'}],
+  publish:{release_date:'2025-02-02',pub_time:'2026-12-10 18:00:00'},
+ }};
+}});
+const fromTimeline=buildBilibili({directory:{meta:{},items:[]},extras:newPage,videos:{items:{}},subjects:{},
+ chinese:{380825:{season_id:380825,publish:{pub_time:'2026-12-10 18:00:00'}}}});
+assert.equal(fromTimeline.items[0].originCategory,'other');
+assert.equal(fromTimeline.items[0].premiereDate,'2025-02-02','An explicit first release date must take priority over the Bilibili upload date');
 const originalPreserved=await collectSeasonPages({items:[{...first,japaneseTitle:'東京喰種:re',japaneseTitleSource:'https://www.bilibili.com/bangumi/media/md78672/'}],checks:{}},onePgc,{pause,request:async()=>simpleResponse});assert.equal(originalPreserved.items[0].japaneseTitle,'東京喰種:re');assert(originalPreserved.items[0].japaneseTitleSource.endsWith('md78672/'));
 const separateSeasons=buildBilibili({directory:{meta:{},items:[{id:20,title:'NEW GAME!'},{id:21,title:'NEW GAME!!'}]},videos:{items:{[video.bvid]:{...video,title:'NEW GAME!!'}}},chinese:{},subjects:{}});assert.equal(separateSeasons.items[0].videos.length,0);assert.equal(separateSeasons.items[1].videos.length,1);
 const complete=await collectDirectory({pause,request:async url=>{const type=Number(new URL(url).searchParams.get('season_type'));return {code:0,data:{list:[fixture(type,type===1?2:4)],total:1,has_next:0}};}});assert.equal(complete.items.length,2,'Animated films returned by the official anime index are retained');
@@ -113,6 +130,9 @@ const native={season_id:5,title:'示例动画',type:4,areas:[{id:1,name:'中国�
 assert.equal(candidatesFor({originCategory:'china',title:'示例动画',seaTitle:'Example'},meta,{title:'示例动画',description:native.evaluate},[native]).length,1,'Production country and localized title do not establish playback edition');assert(verifiedOriginalMapping({originCategory:'china'},meta,native,{cnId:5,cnTitle:'示例动画',originalName:'示例动画'}),'An existing official work mapping must survive a production-country annotation');
 const sea=await read('dist/catalog.json'),catalog=await read('dist/bilibili-catalog.json'),byId=new Map(catalog.items.filter(x=>x.id).map(x=>[x.id,x]));assert.equal(sea.items.find(x=>x.intlId===2247268).title,'弹珠汽水瓶里的千岁同学');
 const archiveLeads=await read('data/bilibili-archive.json');assert.equal(new Set(archiveLeads.items.map(x=>x.id)).size,archiveLeads.items.length);assert(archiveLeads.items.every(x=>[1,4].includes(x.type)&&Number.isSafeInteger(x.id)&&x.id>0&&Number.isSafeInteger(x.mediaId)&&x.mediaId>0));
+const commonSideEffects=Model.filter(catalog.items,{query:'常见副作用',origin:'other'});
+assert.equal(commonSideEffects.length,1);assert.equal(commonSideEffects[0].url,'https://www.bilibili.com/bangumi/play/ss380825');
+assert.equal(commonSideEffects[0].premiereDate,'2025-02-02');assert.equal(commonSideEffects[0].japaneseTitle,'');
 assert.equal(Model.primaryTitle(byId.get(40668)),'更衣人偶坠入爱河（仅限港澳台地区）');assert.equal(Model.primaryTitle(byId.get(23863)),'东京喰种:re（仅限港澳台地区）');assert.equal(Model.primaryTitle(byId.get(25727)),'东京喰种:re 第二季（仅限港澳台地区）');assert(byId.get(37762)?.officialTitle.startsWith('無職轉生'));for(const id of [37762,37787,45838,162127])assert.equal(byId.get(id).url,'https://www.bilibili.com/bangumi/play/ss'+id);
 assert(catalog.items.every(x=>['japan','china','other'].includes(x.originCategory)&&x.originSource));assert.equal(['japan','china','other'].reduce((sum,origin)=>sum+Model.filter(catalog.items,{origin}).length,0),catalog.items.length);for(const origin of ['japan','china','other'])assert(Model.filter(catalog.items,{origin,region:'hmt'}).every(x=>x.originCategory===origin&&Model.isRegional(x)));
 for(const item of sea.items.filter(x=>x.mappingStatus.code==='domestic-edition')){assert.equal(item.cnId,null);assert(item.mappingStatus.excludedCnIds.every(id=>byId.has(id)),'Excluded Chinese editions remain in the Chinese platform catalog');}

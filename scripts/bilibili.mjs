@@ -9,7 +9,7 @@ import {collectHistory,getMediaPage} from './bilibili-history.mjs';
 import {collectOrigins} from './bilibili-origins.mjs';
 import {classifyOrigin} from './origin.mjs';
 import {collectArticleLeads,collectLinkedSeasons} from './bilibili-discovery.mjs';
-import {collectSeasonPages} from './bilibili-pages.mjs';
+import {collectSeasonPages,collectTimelineSeeds} from './bilibili-pages.mjs';
 import {regionalTitles} from './bilibili-titles.mjs';
 import {fillBilibiliOriginals} from './bilibili-originals.mjs';
 import {fillBilibiliDates} from './bilibili-dates.mjs';
@@ -58,7 +58,11 @@ export async function build({offline=false,skipChinese=false}={}){
   if(directory.meta.refreshStatus!=='cached'){
   try{discovery=await collectArticleLeads(discovery,await readJson('data/bilibili-discovery-sources.json',[]));if(discovery.meta.partial)console.warn('部分专栏未能刷新，沿用已保存的线索。');}catch{console.warn('专栏线索刷新失败，保留已确认记录。');}
   let limited=discovery.meta?.rateLimited;
-  if(!limited)try{pages=await collectSeasonPages(pages,videos,{seeds:[...seeds.filter(x=>Number.isSafeInteger(x.seasonId)).map(x=>({id:x.seasonId})),...linked.items.filter(x=>x.verification!=='official-season'),...discovery.seasons||[],...archive.items,...history.items.flatMap(x=>x.seasons||[])],knownSeasonIds:[...directory.items,...history.items].map(x=>x.id)});limited=pages.meta.rateLimited;if(pages.meta.partial)console.warn('部分旧入口仍待恢复番剧页，保留线索供下次继续。');}catch{console.warn('官方番剧网页暂未有效返回，保留上次已核验结果。');}
+  if(!limited){
+   let timeline=[];
+   try{timeline=await collectTimelineSeeds();}catch{console.warn('官方番剧时间表暂未返回，继续核查已有线索。');}
+   try{pages=await collectSeasonPages(pages,videos,{seeds:[...timeline,...seeds.filter(x=>Number.isSafeInteger(x.seasonId)).map(x=>({id:x.seasonId})),...linked.items.filter(x=>x.verification!=='official-season'),...discovery.seasons||[],...archive.items,...history.items.flatMap(x=>x.seasons||[])],knownSeasonIds:[...directory.items,...history.items].map(x=>x.id)});limited=pages.meta.rateLimited;if(pages.meta.partial)console.warn('部分番剧页仍待核查，保留线索供下次继续。');}catch{console.warn('官方番剧网页暂未有效返回，保留上次已核验结果。');}
+  }
   if(!limited)try{linked=await collectLinkedSeasons(linked,discovery.seasons||[],directory,{cards:discovery.cards||[]});limited=linked.meta.rateLimited;if(linked.meta.warning)console.warn(linked.meta.warning);}catch{console.warn('关联季度暂未核查完成，保留上次结果。');}
   if(!limited)try{videos=await collectLegacyVideos(videos,discovery.legacyVideos||[]);limited=videos.meta.legacyRateLimited;if(!limited)videos=await collectOfficialVideos(videos,[...seeds,...discovery.videos||[]]);limited=limited||videos.meta.rateLimited;if(videos.meta.warning)console.warn(videos.meta.warning);}catch{if(!Object.keys(videos.items).length)throw new Error('官方视频缓存缺失且接口未能读取');console.warn('官方账号合集暂未返回，保留上次已核验视频。');}
   if(!limited)try{history=await collectHistory(history,directory,{pageRequest:getMediaPage,knownItems:[...linked.items,...pages.items],extraSeeds:archive.items});limited=history.meta.rateLimited;if(history.meta.warning)console.warn(history.meta.warning);}catch{console.warn('历史与港澳台条目核查暂未完成，保留上次已核验记录，下次继续。');}
@@ -70,7 +74,8 @@ export async function build({offline=false,skipChinese=false}={}){
  const historyById=new Map(history.items.map(x=>[x.id,x]));
  const sea=await readJson('dist/catalog.json'),gamer=await readJson('dist/gamer-catalog.json');
  const originalReferences=[...sea.items.filter(x=>x.japaneseTitle).map(x=>({names:[x.title,x.officialTitle,...x.aliases||[]],japaneseTitle:x.japaneseTitle,sourceUrl:x.nameSourceUrl})),...gamer.items.filter(x=>x.japaneseTitle).map(x=>({names:[x.title,x.officialTitle],japaneseTitle:x.japaneseTitle,sourceUrl:x.originalSourceUrl}))];
- const catalog=buildBilibili({directory,videos,origins,chinese:await readJson('data/cn-metadata.json',{}),subjects:await readJson('data/bangumi-subjects.json',{}),countries:await readJson('data/bangumi-countries.json',{}),titleLinks:await readJson('data/bilibili-title-links.json',{}),originalReferences,originalOverrides:await readJson('data/bilibili-originals.json',{}),premieres:await readJson('data/bilibili-dates.json',{}),extras:{...history,items:[...pages.items.map(x=>{const inherited=historyById.get(x.id)||{};return {...inherited,...x,areas:x.areas?.length?x.areas:inherited.areas||[],japaneseTitle:x.japaneseTitle||inherited.japaneseTitle||'',aliases:[...inherited.aliases||[],...x.aliases||[]]};}),...history.items,...linked.items]},overrides:Object.fromEntries(seeds.map(x=>[x.bvid,x]))});
+ const verifiedArchive=archive.items.filter(item=>item.verification==='official-simple-season');
+ const catalog=buildBilibili({directory,videos,origins,chinese:await readJson('data/cn-metadata.json',{}),subjects:await readJson('data/bangumi-subjects.json',{}),countries:await readJson('data/bangumi-countries.json',{}),titleLinks:await readJson('data/bilibili-title-links.json',{}),originalReferences,originalOverrides:await readJson('data/bilibili-originals.json',{}),premieres:await readJson('data/bilibili-dates.json',{}),extras:{...history,items:[...pages.items.map(x=>{const inherited=historyById.get(x.id)||{};return {...inherited,...x,areas:x.areas?.length?x.areas:inherited.areas||[],japaneseTitle:x.japaneseTitle||inherited.japaneseTitle||'',aliases:[...inherited.aliases||[],...x.aliases||[]]};}),...history.items,...linked.items,...verifiedArchive]},overrides:Object.fromEntries(seeds.map(x=>[x.bvid,x]))});
  await writeJson('dist/bilibili-catalog.json',catalog);await fs.writeFile(new URL('dist/bilibili-data.js',root),'window.BILIBILI_CATALOG='+JSON.stringify(catalog).replace(/</g,'\\u003c')+';\n');
  await fs.writeFile(new URL('dist/home-data.js',root),'window.PLATFORM_COUNTS='+JSON.stringify({sea:sea.items.length,gamer:gamer.items.length,bilibili:catalog.items.length})+';\n');
  console.log(JSON.stringify({phase:'bilibili-complete',records:catalog.items.length,officialVideos:Object.keys(videos.items).length,regional:catalog.items.filter(x=>/[港澳台臺]/.test(x.region)).length}));

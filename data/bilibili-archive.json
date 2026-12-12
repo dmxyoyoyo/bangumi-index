@@ -2,7 +2,7 @@
   "meta": {
     "sourceUrl": "https://github.com/JasonKhew96/bangumi/blob/master/src/data/bilibili.json",
     "snapshotDate": "2025-01-03",
-    "scope": "仅为港澳台动画核查线索，不直接作为当前目录"
+    "scope": "港澳台历史动画线索和经官方季页核实的补录条目"
   },
   "items": [
     {
@@ -3966,6 +3966,29 @@
       "title": "悲喜漁生（僅限港澳台地區）",
       "type": 1,
       "sourceUrl": "https://github.com/JasonKhew96/bangumi/blob/master/src/data/bilibili.json"
+    },
+    {
+      "id": 380825,
+      "mediaId": 284715393,
+      "title": "常见副作用",
+      "cover": "https://i0.hdslb.com/bfs/bangumi/image/93bcff51db9bb8ea68bdb66a6c6a55396901a547.png",
+      "type": 1,
+      "areas": [
+        {
+          "id": 3,
+          "name": "美国"
+        }
+      ],
+      "japaneseTitle": "",
+      "date": "2025-02-02",
+      "releaseDate": "2025-02-02",
+      "indexShow": "已完结, 全10话",
+      "historical": true,
+      "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=380825",
+      "checkedAt": "2026-12-12",
+      "verification": "official-simple-season",
+      "episodeIds": [],
+      "seasons": []
     }
   ]
 }
