@@ -4,15 +4,15 @@
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 70,
     "records": 1933,
-    "lastSuccessfulRefresh": "2026-12-12T17:12:25.984Z",
+    "lastSuccessfulRefresh": "2026-12-13T03:37:49.714Z",
     "titleNote": "主标题优先精确匹配的 Bangumi 中文名，其余使用动画疯官方译名并转换为简体；下方保留官方繁体名，日文原名来自巴哈姆特 ACG 资料或 Bangumi 精确匹配，保留原文写法并支持检索。非日本作品展示其原文名称；资料不足时显示日文原名待核实。"
   },
   "items": [
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "競技"
         ],
         "types": [],
@@ -120,8 +120,8 @@
       "classification": {
         "attributes": [
           "校園",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -230,8 +230,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [],
         "audiences": []
@@ -316,8 +316,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "奇幻",
           "超能力",
+          "奇幻",
           "戀愛",
           "推理"
         ],
@@ -348,8 +348,8 @@
           "冒險",
           "異世界",
           "魔法",
-          "奇幻",
           "機甲",
+          "奇幻",
           "勵志"
         ],
         "types": [],
@@ -547,8 +547,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -660,6 +660,33 @@
     {
       "classification": {
         "attributes": [
+          "校園",
+          "喜劇",
+          "青春"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114209,
+      "title": "学生会也有洞！",
+      "officialTitle": "學生會也有洞！",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144986.JPG",
+      "japaneseTitle": "生徒会にも穴はある！",
+      "originalTitle": "生徒会にも穴はある！",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/554779",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/554779",
+      "date": "2026/10",
+      "episodes": 10,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114209"
+    },
+    {
+      "classification": {
+        "attributes": [
           "冒險",
           "異世界",
           "奇幻",
@@ -684,33 +711,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114216"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "喜劇",
-          "校園",
-          "青春"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114209,
-      "title": "学生会也有洞！",
-      "officialTitle": "學生會也有洞！",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144986.JPG",
-      "japaneseTitle": "生徒会にも穴はある！",
-      "originalTitle": "生徒会にも穴はある！",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/554779",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/554779",
-      "date": "2026/10",
-      "episodes": 10,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114209"
     },
     {
       "classification": {
@@ -772,31 +772,86 @@
     {
       "classification": {
         "attributes": [
-          "異世界",
-          "喜劇",
-          "戀愛"
+          "動作",
+          "科幻",
+          "機甲"
         ],
         "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114207,
+      "title": "至高之力",
+      "officialTitle": "至高之力",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000150486.JPG",
+      "japaneseTitle": "バーテックスフォース",
+      "originalTitle": "バーテックスフォース",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/636512",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114207",
+      "date": "2026/10",
+      "episodes": 11,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114207"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "冒險",
+          "魔法",
+          "奇幻"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114210,
+      "title": "用【循环利息】强制收回借出的魔力",
+      "officialTitle": "用【循環利息】強制收回借出的魔力",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000148164.JPG",
+      "japaneseTitle": "貸した魔力は【リボ払い】で強制徴収",
+      "originalTitle": "貸した魔力は【リボ払い】で強制徴収",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/606716",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/606716",
+      "date": "2026/10",
+      "episodes": 11,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114210"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "溫馨",
+          "悠閒"
+        ],
+        "types": [
+          "泡麵番"
+        ],
         "audiences": [
-          "付費會員"
+          "闔家觀賞"
         ]
       },
       "contentType": "animation",
-      "id": 114214,
-      "title": "极致软弱千金小姐，不小心答应了精明未婚夫的赌局",
-      "officialTitle": "極致軟弱千金小姐，不小心答應了精明未婚夫的賭局",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000147781.JPG",
-      "japaneseTitle": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
-      "originalTitle": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
+      "id": 114219,
+      "title": "小狸猫和小狐狸",
+      "officialTitle": "小狸貓和小狐狸",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000153870.JPG",
+      "japaneseTitle": "タヌキとキツネ",
+      "originalTitle": "タヌキとキツネ",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/596771",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153870",
       "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114214",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114219",
       "date": "2026/10",
-      "episodes": 10,
+      "episodes": 11,
       "bilingual": false,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114214"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114219"
     },
     {
       "classification": {
@@ -828,112 +883,31 @@
     {
       "classification": {
         "attributes": [
-          "冒險",
-          "魔法",
-          "奇幻"
+          "異世界",
+          "喜劇",
+          "戀愛"
         ],
         "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114210,
-      "title": "用【循环利息】强制收回借出的魔力",
-      "officialTitle": "用【循環利息】強制收回借出的魔力",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000148164.JPG",
-      "japaneseTitle": "貸した魔力は【リボ払い】で強制徴収",
-      "originalTitle": "貸した魔力は【リボ払い】で強制徴収",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/606716",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/606716",
-      "date": "2026/10",
-      "episodes": 10,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114210"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "悠閒",
-          "溫馨"
-        ],
-        "types": [
-          "泡麵番"
-        ],
         "audiences": [
-          "闔家觀賞"
+          "付費會員"
         ]
       },
       "contentType": "animation",
-      "id": 114219,
-      "title": "小狸猫和小狐狸",
-      "officialTitle": "小狸貓和小狐狸",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000153870.JPG",
-      "japaneseTitle": "タヌキとキツネ",
-      "originalTitle": "タヌキとキツネ",
+      "id": 114214,
+      "title": "极致软弱千金小姐，不小心答应了精明未婚夫的赌局",
+      "officialTitle": "極致軟弱千金小姐，不小心答應了精明未婚夫的賭局",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000147781.JPG",
+      "japaneseTitle": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
+      "originalTitle": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153870",
+      "originalSourceUrl": "https://bgm.tv/subject/596771",
       "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114219",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114214",
       "date": "2026/10",
       "episodes": 10,
       "bilingual": false,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114219"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "動作",
-          "機甲",
-          "科幻"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114207,
-      "title": "至高之力",
-      "officialTitle": "至高之力",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000150486.JPG",
-      "japaneseTitle": "バーテックスフォース",
-      "originalTitle": "バーテックスフォース",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/636512",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114207",
-      "date": "2026/10",
-      "episodes": 11,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114207"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "喜劇",
-          "悠閒"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114211,
-      "title": "大叔喜欢可爱小玩意",
-      "officialTitle": "大叔喜歡可愛小玩意",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000148138.JPG",
-      "japaneseTitle": "おじさんはカワイイものがお好き。",
-      "originalTitle": "おじさんはカワイイものがお好き。",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/605533",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114211",
-      "date": "2026/10",
-      "episodes": 10,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114211"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114214"
     },
     {
       "classification": {
@@ -963,6 +937,32 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114208"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "喜劇",
+          "悠閒"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114211,
+      "title": "大叔喜欢可爱小玩意",
+      "officialTitle": "大叔喜歡可愛小玩意",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000148138.JPG",
+      "japaneseTitle": "おじさんはカワイイものがお好き。",
+      "originalTitle": "おじさんはカワイイものがお好き。",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/605533",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114211",
+      "date": "2026/10",
+      "episodes": 10,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114211"
     },
     {
       "classification": {
@@ -1245,8 +1245,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "BL"
         ],
@@ -1360,8 +1360,8 @@
       "classification": {
         "attributes": [
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -1413,8 +1413,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -1639,8 +1639,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "悠閒",
           "運動"
@@ -1841,8 +1841,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
           "校園",
+          "喜劇",
           "悠閒"
         ],
         "types": [
@@ -1874,8 +1874,8 @@
           "異世界",
           "奇幻",
           "喜劇",
-          "悠閒",
-          "料理"
+          "料理",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -1981,8 +1981,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -2008,8 +2008,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -2234,8 +2234,8 @@
     {
       "classification": {
         "attributes": [
-          "奇幻",
           "超能力",
+          "奇幻",
           "校園",
           "懸疑"
         ],
@@ -2377,8 +2377,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -2458,8 +2458,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -2767,8 +2767,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -2797,8 +2797,8 @@
         "attributes": [
           "魔法",
           "奇幻",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -2823,9 +2823,9 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
+          "溫馨",
           "料理",
-          "溫馨"
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -2850,8 +2850,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "職場"
         ],
@@ -2880,8 +2880,8 @@
         "attributes": [
           "動作",
           "超能力",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "親情"
         ],
@@ -2909,8 +2909,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -2936,8 +2936,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -3046,8 +3046,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "悠閒",
           "溫馨",
+          "悠閒",
           "GL"
         ],
         "types": [],
@@ -3134,8 +3134,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -3303,8 +3303,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -3476,8 +3476,8 @@
         "attributes": [
           "異世界",
           "魔法",
-          "悠閒",
-          "料理"
+          "料理",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -3502,8 +3502,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -3532,8 +3532,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -3592,8 +3592,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -3762,9 +3762,9 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "料理",
           "溫馨",
+          "料理",
+          "悠閒",
           "靈異神怪"
         ],
         "types": [],
@@ -3792,8 +3792,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
+          "奇幻",
           "血腥暴力",
           "靈異神怪"
         ],
@@ -3849,8 +3849,8 @@
         "attributes": [
           "冒險",
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "音樂",
           "靈異神怪"
         ],
@@ -3965,8 +3965,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春",
           "感人"
@@ -4057,8 +4057,8 @@
           "動作",
           "冒險",
           "超能力",
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [],
         "audiences": []
@@ -4135,8 +4135,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春",
           "BL"
@@ -4247,8 +4247,8 @@
     {
       "classification": {
         "attributes": [
-          "奇幻",
           "超能力",
+          "奇幻",
           "溫馨",
           "感人"
         ],
@@ -4277,8 +4277,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "奇幻",
-          "超能力"
+          "超能力",
+          "奇幻"
         ],
         "types": [],
         "audiences": []
@@ -4452,8 +4452,8 @@
         "attributes": [
           "奇幻",
           "喜劇",
-          "料理",
-          "溫馨"
+          "溫馨",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -4561,8 +4561,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -4735,8 +4735,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "勵志",
           "溫馨"
@@ -4792,8 +4792,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "偶像"
         ],
@@ -4880,8 +4880,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
+          "奇幻",
           "校園",
           "血腥暴力",
           "靈異神怪"
@@ -5024,8 +5024,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
+          "奇幻",
           "喜劇"
         ],
         "types": [],
@@ -5252,8 +5252,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -5395,8 +5395,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -5506,8 +5506,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -5647,8 +5647,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -5789,8 +5789,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -5820,8 +5820,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -5846,8 +5846,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "溫馨"
         ],
         "types": [],
@@ -5956,8 +5956,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -6011,8 +6011,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -6178,8 +6178,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -6287,8 +6287,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -6650,8 +6650,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
           "料理",
+          "悠閒",
           "職場"
         ],
         "types": [],
@@ -6705,8 +6705,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -6905,8 +6905,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "料理",
           "溫馨",
+          "料理",
           "靈異神怪"
         ],
         "types": [],
@@ -6961,8 +6961,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春",
           "溫馨"
@@ -7356,8 +7356,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -7526,8 +7526,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "料理"
+          "料理",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -7775,8 +7775,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "悠閒",
           "運動"
@@ -7805,8 +7805,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "悠閒",
-          "料理"
+          "料理",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -7833,8 +7833,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
+          "奇幻",
           "黑暗"
         ],
         "types": [],
@@ -7887,8 +7887,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -7943,8 +7943,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -7969,8 +7969,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "悠閒"
         ],
@@ -8106,8 +8106,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -8270,10 +8270,41 @@
     {
       "classification": {
         "attributes": [
+          "科幻",
+          "特攝"
+        ],
+        "types": [
+          "雙語",
+          "真人演出"
+        ],
+        "audiences": [
+          "闔家觀賞"
+        ]
+      },
+      "contentType": "non-animation",
+      "id": 113828,
+      "title": "超人力霸王奥米加",
+      "officialTitle": "超人力霸王奧米加",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/55/0000144955.JPG",
+      "japaneseTitle": "ウルトラマンオメガ",
+      "originalTitle": "ウルトラマンオメガ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144955",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113828",
+      "date": "2025/07",
+      "episodes": 28,
+      "bilingual": true,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113828"
+    },
+    {
+      "classification": {
+        "attributes": [
           "冒險",
           "異世界",
-          "奇幻",
           "超能力",
+          "奇幻",
           "戀愛"
         ],
         "types": [],
@@ -8358,39 +8389,8 @@
     {
       "classification": {
         "attributes": [
-          "科幻",
-          "特攝"
-        ],
-        "types": [
-          "雙語",
-          "真人演出"
-        ],
-        "audiences": [
-          "闔家觀賞"
-        ]
-      },
-      "contentType": "non-animation",
-      "id": 113828,
-      "title": "超人力霸王奥米加",
-      "officialTitle": "超人力霸王奧米加",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/55/0000144955.JPG",
-      "japaneseTitle": "ウルトラマンオメガ",
-      "originalTitle": "ウルトラマンオメガ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144955",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113828",
-      "date": "2025/07",
-      "episodes": 28,
-      "bilingual": true,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113828"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春",
           "溫馨"
@@ -8475,40 +8475,11 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "戀愛",
-          "青春"
-        ],
-        "types": [],
-        "audiences": [
-          "付費會員"
-        ]
-      },
-      "contentType": "animation",
-      "id": 114065,
-      "title": "出租女友 第四季",
-      "officialTitle": "出租女友 第四季",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/16/0000140416.JPG",
-      "japaneseTitle": "彼女、お借りします 第4期",
-      "originalTitle": "彼女、お借りします 第4期",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=140416",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114065",
-      "date": "2025/07",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114065"
-    },
-    {
-      "classification": {
-        "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
           "科幻",
+          "奇幻",
           "喜劇",
           "戀愛",
           "青春",
@@ -8536,6 +8507,35 @@
       "bilingual": true,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113819"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "喜劇",
+          "戀愛",
+          "青春"
+        ],
+        "types": [],
+        "audiences": [
+          "付費會員"
+        ]
+      },
+      "contentType": "animation",
+      "id": 114065,
+      "title": "出租女友 第四季",
+      "officialTitle": "出租女友 第四季",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/16/0000140416.JPG",
+      "japaneseTitle": "彼女、お借りします 第4期",
+      "originalTitle": "彼女、お借りします 第4期",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=140416",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114065",
+      "date": "2025/07",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114065"
     },
     {
       "classification": {
@@ -8599,8 +8599,8 @@
         "attributes": [
           "動作",
           "異世界",
-          "機甲",
           "科幻",
+          "機甲",
           "時間穿越"
         ],
         "types": [],
@@ -8915,8 +8915,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
+          "奇幻",
           "校園",
           "血腥暴力",
           "靈異神怪"
@@ -9091,8 +9091,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": [
@@ -9121,9 +9121,9 @@
         "attributes": [
           "校園",
           "青春",
-          "悠閒",
+          "溫馨",
           "料理",
-          "溫馨"
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -9342,8 +9342,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -9476,8 +9476,8 @@
       "classification": {
         "attributes": [
           "科幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [
@@ -9646,8 +9646,8 @@
         "attributes": [
           "魔法",
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -9840,8 +9840,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -9979,8 +9979,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -10210,8 +10210,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "機甲",
           "科幻",
+          "機甲",
           "喜劇"
         ],
         "types": [],
@@ -10496,8 +10496,8 @@
           "動作",
           "冒險",
           "異世界",
-          "奇幻",
           "機甲",
+          "奇幻",
           "喜劇",
           "特攝"
         ],
@@ -10587,8 +10587,8 @@
           "奇幻",
           "喜劇",
           "戀愛",
-          "悠閒",
-          "料理"
+          "料理",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -10616,8 +10616,8 @@
           "異世界",
           "魔法",
           "奇幻",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -10697,8 +10697,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春",
           "勵志",
@@ -10785,8 +10785,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "科幻",
+          "奇幻",
           "勵志"
         ],
         "types": [],
@@ -11005,8 +11005,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -11033,8 +11033,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -11089,8 +11089,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "機甲",
           "科幻",
+          "機甲",
           "悠閒",
           "懸疑"
         ],
@@ -11461,8 +11461,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -11549,8 +11549,8 @@
         "attributes": [
           "動作",
           "魔法",
-          "奇幻",
           "科幻",
+          "奇幻",
           "職場"
         ],
         "types": [],
@@ -11604,8 +11604,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "溫馨",
           "靈異神怪"
@@ -11714,36 +11714,6 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "悠閒"
-        ],
-        "types": [
-          "泡麵番"
-        ],
-        "audiences": [
-          "闔家觀賞"
-        ]
-      },
-      "contentType": "animation",
-      "id": 113632,
-      "title": "转生成猫咪的大叔",
-      "officialTitle": "轉生成貓咪的大叔",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/79/0000138279.JPG",
-      "japaneseTitle": "ねこに転生したおじさん",
-      "originalTitle": "ねこに転生したおじさん",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/484624",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113632",
-      "date": "2024/10",
-      "episodes": 48,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113632"
-    },
-    {
-      "classification": {
-        "attributes": [
           "校園",
           "青春",
           "偶像",
@@ -11799,6 +11769,36 @@
     {
       "classification": {
         "attributes": [
+          "喜劇",
+          "悠閒"
+        ],
+        "types": [
+          "泡麵番"
+        ],
+        "audiences": [
+          "闔家觀賞"
+        ]
+      },
+      "contentType": "animation",
+      "id": 113632,
+      "title": "转生成猫咪的大叔",
+      "officialTitle": "轉生成貓咪的大叔",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/79/0000138279.JPG",
+      "japaneseTitle": "ねこに転生したおじさん",
+      "originalTitle": "ねこに転生したおじさん",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/484624",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113632",
+      "date": "2024/10",
+      "episodes": 48,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113632"
+    },
+    {
+      "classification": {
+        "attributes": [
           "冒險",
           "魔法",
           "奇幻"
@@ -11826,8 +11826,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
           "溫馨",
+          "悠閒",
           "感人",
           "親情"
         ],
@@ -11856,8 +11856,8 @@
         "attributes": [
           "喜劇",
           "戀愛",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -11910,8 +11910,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "悠閒"
         ],
@@ -12162,8 +12162,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [],
         "audiences": []
@@ -12215,32 +12215,6 @@
     {
       "classification": {
         "attributes": [
-          "冒險",
-          "奇幻"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113649,
-      "title": "再见龙生，你好人生",
-      "officialTitle": "再見龍生，你好人生",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/50/0000138350.JPG",
-      "japaneseTitle": "さようなら竜生、こんにちは人生",
-      "originalTitle": "さようなら竜生、こんにちは人生",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/484981",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/484981",
-      "date": "2024/10",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113649"
-    },
-    {
-      "classification": {
-        "attributes": [
           "勵志",
           "職場"
         ],
@@ -12269,9 +12243,9 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
           "科幻",
+          "奇幻",
           "喜劇",
           "戀愛",
           "青春",
@@ -12299,6 +12273,32 @@
       "bilingual": true,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113647"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "冒險",
+          "奇幻"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113649,
+      "title": "再见龙生，你好人生",
+      "officialTitle": "再見龍生，你好人生",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/50/0000138350.JPG",
+      "japaneseTitle": "さようなら竜生、こんにちは人生",
+      "originalTitle": "さようなら竜生、こんにちは人生",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/484981",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/484981",
+      "date": "2024/10",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113649"
     },
     {
       "classification": {
@@ -12741,8 +12741,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "勵志",
           "音樂"
@@ -12923,8 +12923,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -13119,8 +13119,8 @@
     {
       "classification": {
         "attributes": [
-          "奇幻",
           "超能力",
+          "奇幻",
           "喜劇"
         ],
         "types": [],
@@ -13234,34 +13234,6 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
-          "勵志"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113580,
-      "title": "妖精的尾巴 百年任务",
-      "officialTitle": "FAIRY TAIL 魔導少年 百年任務",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000119681.JPG",
-      "japaneseTitle": "FAIRY TAIL 100年クエスト",
-      "originalTitle": "FAIRY TAIL 100年クエスト",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/349093",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/349093",
-      "date": "2024/07",
-      "episodes": 25,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113580"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "動作",
-          "冒險",
           "歷史",
           "血腥暴力"
         ],
@@ -13317,8 +13289,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "悠閒"
         ],
         "types": [],
@@ -13340,6 +13312,34 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113582"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "冒險",
+          "奇幻",
+          "勵志"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113580,
+      "title": "妖精的尾巴 百年任务",
+      "officialTitle": "FAIRY TAIL 魔導少年 百年任務",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000119681.JPG",
+      "japaneseTitle": "FAIRY TAIL 100年クエスト",
+      "originalTitle": "FAIRY TAIL 100年クエスト",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/349093",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/349093",
+      "date": "2024/07",
+      "episodes": 25,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113580"
     },
     {
       "classification": {
@@ -13454,28 +13454,33 @@
     {
       "classification": {
         "attributes": [
-          "青春",
-          "靈異神怪"
+          "科幻",
+          "特攝"
         ],
-        "types": [],
-        "audiences": []
+        "types": [
+          "雙語",
+          "真人演出"
+        ],
+        "audiences": [
+          "闔家觀賞"
+        ]
       },
-      "contentType": "animation",
-      "id": 113596,
-      "title": "物语系列 第外季＆第怪季",
-      "officialTitle": "物語系列 第外季＆第怪季",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/44/0000137444.JPG",
-      "japaneseTitle": "〈物語〉シリーズ オフ&モンスターシーズン",
-      "originalTitle": "〈物語〉シリーズ オフ&モンスターシーズン",
+      "contentType": "non-animation",
+      "id": 113574,
+      "title": "超人力霸王雅克",
+      "officialTitle": "超人力霸王雅克",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/02/0000138702.JPG",
+      "japaneseTitle": "ウルトラマンアーク",
+      "originalTitle": "ウルトラマンアーク",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/475354",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=138702",
       "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113596",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113574",
       "date": "2024/07",
-      "episodes": 15,
-      "bilingual": false,
+      "episodes": 28,
+      "bilingual": true,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113596"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113574"
     },
     {
       "classification": {
@@ -13532,8 +13537,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春",
           "職場"
@@ -13561,8 +13566,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -13646,8 +13651,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "料理",
           "溫馨",
+          "料理",
           "職場"
         ],
         "types": [],
@@ -13758,8 +13763,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -14011,8 +14016,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
           "溫馨",
+          "悠閒",
           "親情"
         ],
         "types": [
@@ -14040,8 +14045,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "勵志",
           "音樂"
@@ -14189,8 +14194,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
           "溫馨",
+          "悠閒",
           "BL"
         ],
         "types": [],
@@ -14359,8 +14364,8 @@
         "attributes": [
           "動作",
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -14415,8 +14420,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "偶像",
           "職場"
@@ -14498,8 +14503,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "運動",
           "競技"
@@ -14672,8 +14677,8 @@
         "attributes": [
           "動作",
           "超能力",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "親情"
         ],
@@ -14702,8 +14707,8 @@
         "attributes": [
           "喜劇",
           "戀愛",
-          "悠閒",
           "溫馨",
+          "悠閒",
           "感人",
           "親情"
         ],
@@ -14730,8 +14735,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [
           "雙語"
@@ -14762,8 +14767,8 @@
         "attributes": [
           "冒險",
           "魔法",
-          "奇幻",
           "科幻",
+          "奇幻",
           "校園"
         ],
         "types": [],
@@ -14870,11 +14875,11 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -15126,6 +15131,35 @@
     {
       "classification": {
         "attributes": [
+          "科幻",
+          "喜劇",
+          "戀愛",
+          "料理",
+          "悠閒"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113526,
+      "title": "星际庄的恋爱日记",
+      "officialTitle": "星際莊的戀愛日記",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/15/0000136715.JPG",
+      "japaneseTitle": "アストロノオト",
+      "originalTitle": "アストロノオト",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/467919",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113526",
+      "date": "2024/04",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113526"
+    },
+    {
+      "classification": {
+        "attributes": [
           "職場"
         ],
         "types": [
@@ -15153,38 +15187,9 @@
     {
       "classification": {
         "attributes": [
-          "科幻",
-          "喜劇",
-          "戀愛",
-          "悠閒",
-          "料理"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113526,
-      "title": "星际庄的恋爱日记",
-      "officialTitle": "星際莊的戀愛日記",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/15/0000136715.JPG",
-      "japaneseTitle": "アストロノオト",
-      "originalTitle": "アストロノオト",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/467919",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113526",
-      "date": "2024/04",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113526"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "悠閒",
+          "溫馨",
           "料理",
-          "溫馨"
+          "悠閒"
         ],
         "types": [],
         "audiences": [
@@ -15290,6 +15295,32 @@
     {
       "classification": {
         "attributes": [
+          "奇幻",
+          "競技"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113533,
+      "title": "神明渴求着游戏。",
+      "officialTitle": "神明渴求著遊戲。",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/34/0000122434.JPG",
+      "japaneseTitle": "神は遊戯に飢えている。",
+      "originalTitle": "神は遊戯に飢えている。",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=122434",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113533",
+      "date": "2024/04",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113533"
+    },
+    {
+      "classification": {
+        "attributes": [
           "冒險",
           "異世界",
           "魔法",
@@ -15314,32 +15345,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113493"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "奇幻",
-          "競技"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113533,
-      "title": "神明渴求着游戏。",
-      "officialTitle": "神明渴求著遊戲。",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/34/0000122434.JPG",
-      "japaneseTitle": "神は遊戯に飢えている。",
-      "originalTitle": "神は遊戯に飢えている。",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=122434",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113533",
-      "date": "2024/04",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113533"
     },
     {
       "classification": {
@@ -15377,8 +15382,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
           "溫馨",
+          "悠閒",
           "親情"
         ],
         "types": [
@@ -15437,8 +15442,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [
@@ -15493,8 +15498,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "奇幻",
           "科幻",
+          "奇幻",
           "靈異神怪"
         ],
         "types": [],
@@ -15547,8 +15552,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
           "溫馨",
+          "悠閒",
           "親情"
         ],
         "types": [],
@@ -15657,6 +15662,33 @@
     {
       "classification": {
         "attributes": [
+          "科幻",
+          "喜劇",
+          "戀愛"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113453,
+      "title": "福星小子 第二季",
+      "officialTitle": "她來自煩星 第二季",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/57/0000131157.JPG",
+      "japaneseTitle": "うる星やつら 第2期",
+      "originalTitle": "うる星やつら 第2期",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/413635",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/413635",
+      "date": "2024/01",
+      "episodes": 23,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113453"
+    },
+    {
+      "classification": {
+        "attributes": [
           "異世界",
           "奇幻",
           "悠閒"
@@ -15682,33 +15714,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113452"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "科幻",
-          "喜劇",
-          "戀愛"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113453,
-      "title": "福星小子 第二季",
-      "officialTitle": "她來自煩星 第二季",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/57/0000131157.JPG",
-      "japaneseTitle": "うる星やつら 第2期",
-      "originalTitle": "うる星やつら 第2期",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/413635",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/413635",
-      "date": "2024/01",
-      "episodes": 23,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113453"
     },
     {
       "classification": {
@@ -15741,8 +15746,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "勵志",
           "戰爭"
         ],
@@ -15770,8 +15775,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "機甲",
           "科幻",
+          "機甲",
           "特攝"
         ],
         "types": [],
@@ -15884,8 +15889,8 @@
       "classification": {
         "attributes": [
           "超能力",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -15914,8 +15919,8 @@
         "attributes": [
           "奇幻",
           "喜劇",
-          "料理",
-          "溫馨"
+          "溫馨",
+          "料理"
         ],
         "types": [],
         "audiences": [
@@ -15943,8 +15948,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -16027,8 +16032,8 @@
         "attributes": [
           "魔法",
           "奇幻",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -16164,8 +16169,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -16247,8 +16252,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
           "溫馨",
+          "悠閒",
           "競技"
         ],
         "types": [],
@@ -16383,6 +16388,35 @@
     {
       "classification": {
         "attributes": [
+          "推理",
+          "懸疑"
+        ],
+        "types": [
+          "電影",
+          "雙語"
+        ],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113609,
+      "title": "名侦探柯南 vs. 怪盗基德",
+      "officialTitle": "名偵探柯南 vs. 怪盜基德",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000137538.JPG",
+      "japaneseTitle": "名探偵コナン vs. 怪盗キッド",
+      "originalTitle": "名探偵コナン vs. 怪盗キッド",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/467955",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113609",
+      "date": "2024/01",
+      "episodes": 1,
+      "bilingual": true,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113609"
+    },
+    {
+      "classification": {
+        "attributes": [
           "冒險",
           "異世界",
           "魔法",
@@ -16467,39 +16501,10 @@
     {
       "classification": {
         "attributes": [
-          "推理",
-          "懸疑"
-        ],
-        "types": [
-          "電影",
-          "雙語"
-        ],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113609,
-      "title": "名侦探柯南 vs. 怪盗基德",
-      "officialTitle": "名偵探柯南 vs. 怪盜基德",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000137538.JPG",
-      "japaneseTitle": "名探偵コナン vs. 怪盗キッド",
-      "originalTitle": "名探偵コナン vs. 怪盗キッド",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/467955",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113609",
-      "date": "2024/01",
-      "episodes": 1,
-      "bilingual": true,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113609"
-    },
-    {
-      "classification": {
-        "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
+          "奇幻",
           "喜劇"
         ],
         "types": [],
@@ -16527,8 +16532,8 @@
         "attributes": [
           "魔法",
           "奇幻",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": [
@@ -16974,8 +16979,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "音樂"
         ],
@@ -17170,8 +17175,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -17364,8 +17369,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -17393,8 +17398,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
+          "奇幻",
           "血腥暴力"
         ],
         "types": [
@@ -17786,8 +17791,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "職場"
         ],
         "types": [],
@@ -17896,8 +17901,8 @@
         "attributes": [
           "異世界",
           "魔法",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "GL"
         ],
@@ -18794,8 +18799,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -19047,8 +19052,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "奇幻",
           "超能力",
+          "奇幻",
           "校園",
           "血腥暴力",
           "靈異神怪"
@@ -19213,8 +19218,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -19322,8 +19327,8 @@
     {
       "classification": {
         "attributes": [
-          "奇幻",
           "超能力",
+          "奇幻",
           "靈異神怪"
         ],
         "types": [],
@@ -19345,6 +19350,33 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113291"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "校園",
+          "戀愛",
+          "青春"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113300,
+      "title": "堀与宫村 -piece-",
+      "officialTitle": "堀與宮村 -piece-",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/50/0000131250.JPG",
+      "japaneseTitle": "ホリミヤ -piece-",
+      "originalTitle": "ホリミヤ -piece-",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/425992",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113300",
+      "date": "2023/07",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113300"
     },
     {
       "classification": {
@@ -19375,33 +19407,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113275"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "校園",
-          "戀愛",
-          "青春"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113300,
-      "title": "堀与宫村 -piece-",
-      "officialTitle": "堀與宮村 -piece-",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/50/0000131250.JPG",
-      "japaneseTitle": "ホリミヤ -piece-",
-      "originalTitle": "ホリミヤ -piece-",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/425992",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113300",
-      "date": "2023/07",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113300"
     },
     {
       "classification": {
@@ -20033,34 +20038,6 @@
       "classification": {
         "attributes": [
           "動作",
-          "冒險",
-          "異世界",
-          "血腥暴力"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113255,
-      "title": "亡骸游戏",
-      "officialTitle": "屍體如山的死亡遊戲",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/17/0000128617.JPG",
-      "japaneseTitle": "デッドマウント・デスプレイ",
-      "originalTitle": "デッドマウント・デスプレイ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/408013",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/408013",
-      "date": "2023/04",
-      "episodes": 24,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113255"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "動作",
           "科幻",
           "喜劇",
           "職場"
@@ -20084,6 +20061,34 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113339"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "冒險",
+          "異世界",
+          "血腥暴力"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113255,
+      "title": "亡骸游戏",
+      "officialTitle": "屍體如山的死亡遊戲",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/17/0000128617.JPG",
+      "japaneseTitle": "デッドマウント・デスプレイ",
+      "originalTitle": "デッドマウント・デスプレイ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/408013",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/408013",
+      "date": "2023/04",
+      "episodes": 24,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113255"
     },
     {
       "classification": {
@@ -20142,8 +20147,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "校園",
           "戰爭"
         ],
@@ -20255,8 +20260,8 @@
         "attributes": [
           "魔法",
           "奇幻",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -20527,8 +20532,8 @@
         "attributes": [
           "魔法",
           "奇幻",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -20584,8 +20589,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "科幻",
+          "奇幻",
           "勵志"
         ],
         "types": [],
@@ -20667,8 +20672,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "奇幻",
-          "超能力"
+          "超能力",
+          "奇幻"
         ],
         "types": [],
         "audiences": []
@@ -20693,8 +20698,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -20831,8 +20836,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "喜劇"
         ],
         "types": [],
@@ -20938,8 +20943,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [
@@ -20996,8 +21001,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -21478,8 +21483,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "靈異神怪"
         ],
@@ -21669,8 +21674,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -21698,8 +21703,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "機甲",
           "科幻",
+          "機甲",
           "黑暗"
         ],
         "types": [],
@@ -22050,8 +22055,8 @@
         "attributes": [
           "異世界",
           "魔法",
-          "悠閒",
-          "料理"
+          "料理",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -22298,8 +22303,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "親情"
         ],
         "types": [],
@@ -22720,8 +22725,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [
           "電影",
@@ -22782,8 +22787,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "電影"
@@ -22976,8 +22981,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "勵志",
           "音樂"
@@ -23090,8 +23095,8 @@
         "attributes": [
           "冒險",
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "靈異神怪"
         ],
         "types": [
@@ -23120,8 +23125,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -23240,8 +23245,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戀愛"
         ],
         "types": [],
@@ -23296,8 +23301,8 @@
           "異世界",
           "魔法",
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "血腥暴力"
         ],
         "types": [],
@@ -23576,8 +23581,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "校園",
           "戰爭"
         ],
@@ -23915,6 +23920,35 @@
     {
       "classification": {
         "attributes": [
+          "動作",
+          "冒險",
+          "科幻",
+          "奇幻",
+          "勵志"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113091,
+      "title": "Dr.STONE 新石纪 (龙水)",
+      "officialTitle": "Dr.STONE 新石紀 (龍水)",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000125323.JPG",
+      "japaneseTitle": "Dr.Stone 龍水",
+      "originalTitle": "Dr.Stone 龍水",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=125323",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113091",
+      "date": "2022/07",
+      "episodes": 2,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113091"
+    },
+    {
+      "classification": {
+        "attributes": [
           "異世界",
           "奇幻"
         ],
@@ -23937,35 +23971,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113094"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "動作",
-          "冒險",
-          "奇幻",
-          "科幻",
-          "勵志"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113091,
-      "title": "Dr.STONE 新石纪 (龙水)",
-      "officialTitle": "Dr.STONE 新石紀 (龍水)",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000125323.JPG",
-      "japaneseTitle": "Dr.Stone 龍水",
-      "originalTitle": "Dr.Stone 龍水",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=125323",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113091",
-      "date": "2022/07",
-      "episodes": 2,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113091"
     },
     {
       "classification": {
@@ -24225,8 +24230,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -24279,8 +24284,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -24501,8 +24506,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "奇幻",
           "科幻",
+          "奇幻",
           "喜劇",
           "戀愛"
         ],
@@ -24722,9 +24727,9 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
+          "溫馨",
           "料理",
-          "溫馨"
+          "悠閒"
         ],
         "types": [
           "電影"
@@ -24872,8 +24877,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -24959,8 +24964,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -25315,8 +25320,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [
           "泡麵番"
@@ -25424,8 +25429,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -25451,8 +25456,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -25680,9 +25685,9 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "料理",
           "溫馨",
+          "料理",
+          "悠閒",
           "親情",
           "職場"
         ],
@@ -25955,8 +25960,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [
@@ -26187,34 +26192,6 @@
     {
       "classification": {
         "attributes": [
-          "冒險",
-          "青春"
-        ],
-        "types": [
-          "電影"
-        ],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113166,
-      "title": "再见了，橡果兄弟！",
-      "officialTitle": "再見了，橡果兄弟！",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/97/0000119597.JPG",
-      "japaneseTitle": "グッバイ、ドン・グリーズ！",
-      "originalTitle": "グッバイ、ドン・グリーズ！",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/340678",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113166",
-      "date": "2022/02",
-      "episodes": 1,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113166"
-    },
-    {
-      "classification": {
-        "attributes": [
           "奇幻",
           "校園",
           "戀愛",
@@ -26242,6 +26219,34 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113055"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "冒險",
+          "青春"
+        ],
+        "types": [
+          "電影"
+        ],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113166,
+      "title": "再见了，橡果兄弟！",
+      "officialTitle": "再見了，橡果兄弟！",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/97/0000119597.JPG",
+      "japaneseTitle": "グッバイ、ドン・グリーズ！",
+      "originalTitle": "グッバイ、ドン・グリーズ！",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/340678",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113166",
+      "date": "2022/02",
+      "episodes": 1,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113166"
     },
     {
       "classification": {
@@ -26687,8 +26692,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -26852,8 +26857,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -26965,33 +26970,6 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "冒險",
-          "靈異神怪"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 112975,
-      "title": "东方少年",
-      "officialTitle": "東方少年",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/00/0000115200.JPG",
-      "japaneseTitle": "オリエント",
-      "originalTitle": "オリエント",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/323655",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/323655",
-      "date": "2022/01",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112975"
-    },
-    {
-      "classification": {
-        "attributes": [
           "科幻",
           "懸疑"
         ],
@@ -27046,6 +27024,33 @@
     {
       "classification": {
         "attributes": [
+          "動作",
+          "冒險",
+          "靈異神怪"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 112975,
+      "title": "东方少年",
+      "officialTitle": "東方少年",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/00/0000115200.JPG",
+      "japaneseTitle": "オリエント",
+      "originalTitle": "オリエント",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/323655",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/323655",
+      "date": "2022/01",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112975"
+    },
+    {
+      "classification": {
+        "attributes": [
           "溫馨",
           "職場"
         ],
@@ -27073,8 +27078,8 @@
       "classification": {
         "attributes": [
           "魔法",
-          "奇幻",
           "科幻",
+          "奇幻",
           "校園"
         ],
         "types": [],
@@ -27279,8 +27284,8 @@
       "classification": {
         "attributes": [
           "科幻",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "電影"
@@ -27370,8 +27375,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [
           "電影",
@@ -27508,8 +27513,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [],
         "audiences": []
@@ -27699,8 +27704,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戀愛"
         ],
         "types": [],
@@ -27889,8 +27894,8 @@
         "attributes": [
           "異世界",
           "奇幻",
-          "料理",
-          "溫馨"
+          "溫馨",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -28057,8 +28062,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "喜劇"
         ],
         "types": [
@@ -28169,8 +28174,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
           "溫馨",
+          "悠閒",
           "靈異神怪"
         ],
         "types": [
@@ -28472,8 +28477,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -28499,8 +28504,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -28805,8 +28810,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [],
         "audiences": []
@@ -28859,8 +28864,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "奇幻",
           "超能力",
+          "奇幻",
           "戀愛",
           "推理"
         ],
@@ -29229,8 +29234,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -29317,8 +29322,8 @@
         "attributes": [
           "冒險",
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "靈異神怪"
         ],
         "types": [
@@ -29346,8 +29351,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -29457,8 +29462,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [],
@@ -29892,6 +29897,36 @@
     {
       "classification": {
         "attributes": [
+          "冒險"
+        ],
+        "types": [
+          "電影",
+          "雙語"
+        ],
+        "audiences": [
+          "闔家觀賞"
+        ]
+      },
+      "contentType": "animation",
+      "id": 113178,
+      "title": "冲锋战士：恐龙世代",
+      "officialTitle": "衝鋒戰士：恐龍世代",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/45/0000129245.JPG",
+      "japaneseTitle": "",
+      "originalTitle": "Hello Carbot the Movie： Stone Age",
+      "originalStatus": "non-japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=129245",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113178",
+      "date": "2021/04",
+      "episodes": 1,
+      "bilingual": true,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113178"
+    },
+    {
+      "classification": {
+        "attributes": [
           "喜劇",
           "溫馨",
           "歷史"
@@ -29919,36 +29954,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=112647"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "冒險"
-        ],
-        "types": [
-          "電影",
-          "雙語"
-        ],
-        "audiences": [
-          "闔家觀賞"
-        ]
-      },
-      "contentType": "animation",
-      "id": 113178,
-      "title": "冲锋战士：恐龙世代",
-      "officialTitle": "衝鋒戰士：恐龍世代",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/45/0000129245.JPG",
-      "japaneseTitle": "",
-      "originalTitle": "Hello Carbot the Movie： Stone Age",
-      "originalStatus": "non-japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=129245",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113178",
-      "date": "2021/04",
-      "episodes": 1,
-      "bilingual": true,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113178"
     },
     {
       "classification": {
@@ -30008,8 +30013,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -30180,8 +30185,8 @@
       "classification": {
         "attributes": [
           "科幻",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "電影"
@@ -30265,8 +30270,8 @@
     {
       "classification": {
         "attributes": [
-          "料理",
-          "溫馨"
+          "溫馨",
+          "料理"
         ],
         "types": [],
         "audiences": [
@@ -30321,8 +30326,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "科幻",
+          "奇幻",
           "勵志"
         ],
         "types": [],
@@ -30349,8 +30354,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
           "校園",
+          "喜劇",
           "悠閒"
         ],
         "types": [
@@ -30719,9 +30724,9 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
+          "溫馨",
           "料理",
-          "溫馨"
+          "悠閒"
         ],
         "types": [],
         "audiences": [
@@ -30858,8 +30863,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -31503,8 +31508,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -31720,8 +31725,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "奇幻",
           "超能力",
+          "奇幻",
           "校園",
           "血腥暴力",
           "靈異神怪"
@@ -32618,8 +32623,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [
           "雙語"
@@ -32837,8 +32842,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -32918,8 +32923,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -33029,6 +33034,32 @@
     {
       "classification": {
         "attributes": [
+          "歷史",
+          "戰爭"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 108606,
+      "title": "王者天下 第三季",
+      "officialTitle": "王者天下 第三季",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/06/0000108606.JPG",
+      "japaneseTitle": "キングダム 第3シリーズ",
+      "originalTitle": "キングダム 第3シリーズ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/294288",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=108606",
+      "date": "2020/04",
+      "episodes": 26,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=108606"
+    },
+    {
+      "classification": {
+        "attributes": [
           "動作",
           "超能力",
           "懸疑",
@@ -33054,32 +33085,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=104281"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "歷史",
-          "戰爭"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 108606,
-      "title": "王者天下 第三季",
-      "officialTitle": "王者天下 第三季",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/06/0000108606.JPG",
-      "japaneseTitle": "キングダム 第3シリーズ",
-      "originalTitle": "キングダム 第3シリーズ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/294288",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=108606",
-      "date": "2020/04",
-      "episodes": 26,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=108606"
     },
     {
       "classification": {
@@ -33275,8 +33280,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -34093,8 +34098,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [
           "雙語"
@@ -34176,8 +34181,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "料理"
         ],
         "types": [],
@@ -34287,8 +34292,8 @@
         "attributes": [
           "冒險",
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "靈異神怪"
         ],
         "types": [
@@ -34348,8 +34353,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -34458,8 +34463,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -34580,8 +34585,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "OVA"
@@ -34750,8 +34755,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -34778,8 +34783,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "科幻",
+          "奇幻",
           "勵志"
         ],
         "types": [],
@@ -34859,8 +34864,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "運動"
         ],
         "types": [],
@@ -35064,8 +35069,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -35231,8 +35236,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -35259,8 +35264,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -35557,8 +35562,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -35697,8 +35702,8 @@
       "classification": {
         "attributes": [
           "科幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -35975,8 +35980,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [],
         "audiences": []
@@ -36090,8 +36095,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [
           "雙語"
@@ -36120,9 +36125,9 @@
         "attributes": [
           "冒險",
           "魔法",
-          "奇幻",
           "超能力",
           "科幻",
+          "奇幻",
           "校園"
         ],
         "types": [],
@@ -36150,8 +36155,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
-          "超能力"
+          "超能力",
+          "奇幻"
         ],
         "types": [],
         "audiences": []
@@ -36577,8 +36582,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "悠閒",
           "運動"
@@ -36634,8 +36639,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -37302,8 +37307,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "料理",
           "溫馨",
+          "料理",
           "靈異神怪"
         ],
         "types": [],
@@ -37534,8 +37539,8 @@
     {
       "classification": {
         "attributes": [
-          "料理",
-          "溫馨"
+          "溫馨",
+          "料理"
         ],
         "types": [],
         "audiences": [
@@ -37733,8 +37738,8 @@
       "classification": {
         "attributes": [
           "校園",
-          "悠閒",
           "溫馨",
+          "悠閒",
           "親情"
         ],
         "types": [],
@@ -37763,8 +37768,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -37922,9 +37927,9 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
+          "溫馨",
           "料理",
-          "溫馨"
+          "悠閒"
         ],
         "types": [],
         "audiences": [
@@ -38153,8 +38158,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -38209,10 +38214,10 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
-          "悠閒",
-          "溫馨"
+          "喜劇",
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -38293,8 +38298,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "科幻",
+          "奇幻",
           "勵志"
         ],
         "types": [],
@@ -38516,8 +38521,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "料理"
         ],
         "types": [],
@@ -38743,8 +38748,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -39025,8 +39030,8 @@
         "attributes": [
           "異世界",
           "奇幻",
-          "料理",
-          "溫馨"
+          "溫馨",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -39498,8 +39503,8 @@
     {
       "classification": {
         "attributes": [
-          "奇幻",
           "超能力",
+          "奇幻",
           "溫馨",
           "親情"
         ],
@@ -39710,8 +39715,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [
           "電影",
@@ -39989,8 +39994,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "悠閒"
         ],
         "types": [],
@@ -40071,8 +40076,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -40158,8 +40163,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
           "校園",
+          "喜劇",
           "勵志"
         ],
         "types": [
@@ -40410,8 +40415,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "勵志",
           "戰爭"
         ],
@@ -40847,8 +40852,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -40984,8 +40989,8 @@
     {
       "classification": {
         "attributes": [
-          "料理",
           "溫馨",
+          "料理",
           "感人",
           "親情"
         ],
@@ -41097,8 +41102,8 @@
     {
       "classification": {
         "attributes": [
-          "奇幻",
           "超能力",
+          "奇幻",
           "戀愛"
         ],
         "types": [],
@@ -41329,8 +41334,8 @@
       "classification": {
         "attributes": [
           "魔法",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -41351,33 +41356,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=78704"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "喜劇",
-          "校園",
-          "戀愛"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 78883,
-      "title": "线上游戏的老婆不可能是女生？",
-      "officialTitle": "線上遊戲的老婆不可能是女生？",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/83/0000078883.JPG",
-      "japaneseTitle": "ネトゲの嫁は女の子じゃないと思った?",
-      "originalTitle": "ネトゲの嫁は女の子じゃないと思った?",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/142758",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=78883",
-      "date": "2016/04",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=78883"
     },
     {
       "classification": {
@@ -41404,6 +41382,33 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=74297"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "校園",
+          "喜劇",
+          "戀愛"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 78883,
+      "title": "线上游戏的老婆不可能是女生？",
+      "officialTitle": "線上遊戲的老婆不可能是女生？",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/83/0000078883.JPG",
+      "japaneseTitle": "ネトゲの嫁は女の子じゃないと思った?",
+      "originalTitle": "ネトゲの嫁は女の子じゃないと思った?",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/142758",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=78883",
+      "date": "2016/04",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=78883"
     },
     {
       "classification": {
@@ -41490,8 +41495,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -41545,8 +41550,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
-          "超能力"
+          "超能力",
+          "奇幻"
         ],
         "types": [],
         "audiences": []
@@ -41967,8 +41972,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
           "校園",
+          "喜劇",
           "勵志"
         ],
         "types": [
@@ -42087,8 +42092,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -42196,8 +42201,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "勵志",
           "戰爭"
         ],
@@ -42341,8 +42346,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "喜劇",
           "戰爭"
         ],
@@ -42422,8 +42427,8 @@
       "classification": {
         "attributes": [
           "科幻",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "電影"
@@ -42694,8 +42699,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -42748,10 +42753,10 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
-          "悠閒",
-          "溫馨"
+          "喜劇",
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -43631,8 +43636,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
-          "超能力"
+          "超能力",
+          "奇幻"
         ],
         "types": [],
         "audiences": []
@@ -43658,8 +43663,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
           "校園",
+          "喜劇",
           "勵志"
         ],
         "types": [
@@ -43740,8 +43745,8 @@
     {
       "classification": {
         "attributes": [
-          "料理",
-          "溫馨"
+          "溫馨",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -44347,8 +44352,8 @@
       "classification": {
         "attributes": [
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -44482,8 +44487,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "職場"
         ],
@@ -44540,8 +44545,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [
           "雙語"
@@ -44679,8 +44684,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -44901,8 +44906,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
-          "超能力"
+          "超能力",
+          "奇幻"
         ],
         "types": [],
         "audiences": []
@@ -45232,8 +45237,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -45262,8 +45267,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [],
         "audiences": []
@@ -45916,9 +45921,9 @@
         "attributes": [
           "冒險",
           "魔法",
-          "奇幻",
           "超能力",
           "科幻",
+          "奇幻",
           "校園"
         ],
         "types": [],
@@ -45944,8 +45949,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -46089,9 +46094,9 @@
         "attributes": [
           "冒險",
           "魔法",
-          "奇幻",
           "超能力",
           "科幻",
+          "奇幻",
           "校園"
         ],
         "types": [
@@ -46233,8 +46238,8 @@
         "attributes": [
           "喜劇",
           "勵志",
-          "悠閒",
           "溫馨",
+          "悠閒",
           "親情"
         ],
         "types": [],
@@ -46377,8 +46382,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
-          "超能力"
+          "超能力",
+          "奇幻"
         ],
         "types": [],
         "audiences": []
@@ -46557,8 +46562,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [
           "雙語"
@@ -46825,8 +46830,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [
@@ -46909,8 +46914,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -46992,8 +46997,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [],
@@ -47590,8 +47595,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -47730,8 +47735,8 @@
       "classification": {
         "attributes": [
           "魔法",
-          "喜劇",
           "校園",
+          "喜劇",
           "溫馨"
         ],
         "types": [
@@ -47912,9 +47917,9 @@
         "attributes": [
           "冒險",
           "魔法",
-          "奇幻",
           "超能力",
           "科幻",
+          "奇幻",
           "校園"
         ],
         "types": [],
@@ -47940,8 +47945,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -48603,9 +48608,9 @@
         "attributes": [
           "冒險",
           "魔法",
-          "奇幻",
           "超能力",
           "科幻",
+          "奇幻",
           "校園"
         ],
         "types": [],
@@ -48717,8 +48722,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "機甲",
           "科幻",
+          "機甲",
           "勵志",
           "戰爭"
         ],
@@ -49101,8 +49106,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [],
@@ -49130,9 +49135,9 @@
         "attributes": [
           "冒險",
           "魔法",
-          "奇幻",
           "超能力",
           "科幻",
+          "奇幻",
           "校園"
         ],
         "types": [],
@@ -49214,8 +49219,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -49351,8 +49356,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "機甲",
           "科幻",
+          "機甲",
           "勵志",
           "戰爭"
         ],
@@ -49526,8 +49531,8 @@
       "classification": {
         "attributes": [
           "超能力",
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭",
           "黑暗"
         ],
@@ -49670,8 +49675,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [],
@@ -50017,8 +50022,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "機甲",
           "科幻",
+          "機甲",
           "勵志",
           "戰爭"
         ],
@@ -50161,8 +50166,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [
           "雙語"
@@ -50190,8 +50195,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "奇幻",
-          "超能力"
+          "超能力",
+          "奇幻"
         ],
         "types": [
           "雙語"
@@ -50219,8 +50224,8 @@
       "classification": {
         "attributes": [
           "超能力",
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭",
           "黑暗"
         ],
@@ -50474,8 +50479,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -52624,8 +52629,8 @@
       "classification": {
         "attributes": [
           "科幻",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -53685,8 +53690,8 @@
           "動作",
           "冒險",
           "異世界",
-          "奇幻",
           "機甲",
+          "奇幻",
           "勵志"
         ],
         "types": [],
@@ -54235,8 +54240,8 @@
         "attributes": [
           "冒險",
           "魔法",
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [],
         "audiences": [
@@ -54596,8 +54601,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "機甲",
           "科幻",
+          "機甲",
           "勵志",
           "戰爭"
         ],
@@ -54743,8 +54748,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [],
@@ -54770,8 +54775,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [],
@@ -54797,8 +54802,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [
@@ -54826,8 +54831,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [],
@@ -54883,6 +54888,32 @@
     {
       "classification": {
         "attributes": [
+          "青春",
+          "靈異神怪"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113596,
+      "title": "物语系列 第外季＆第怪季",
+      "officialTitle": "物語系列 第外季＆第怪季",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/44/0000137444.JPG",
+      "japaneseTitle": "〈物語〉シリーズ オフ&モンスターシーズン",
+      "originalTitle": "〈物語〉シリーズ オフ&モンスターシーズン",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/475354",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113596",
+      "date": "2024/07",
+      "episodes": 15,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113596"
+    },
+    {
+      "classification": {
+        "attributes": [
           "運動",
           "競技"
         ],
@@ -54907,37 +54938,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113381"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "科幻",
-          "特攝"
-        ],
-        "types": [
-          "雙語",
-          "真人演出"
-        ],
-        "audiences": [
-          "闔家觀賞"
-        ]
-      },
-      "contentType": "non-animation",
-      "id": 113574,
-      "title": "超人力霸王雅克",
-      "officialTitle": "超人力霸王雅克",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/02/0000138702.JPG",
-      "japaneseTitle": "ウルトラマンアーク",
-      "originalTitle": "ウルトラマンアーク",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=138702",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113574",
-      "date": "2024/07",
-      "episodes": 28,
-      "bilingual": true,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113574"
     }
   ]
 }

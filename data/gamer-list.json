@@ -4,7 +4,7 @@
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 70,
     "records": 1933,
-    "lastSuccessfulRefresh": "2026-12-12T17:12:25.984Z"
+    "lastSuccessfulRefresh": "2026-12-13T03:37:49.714Z"
   },
   "items": [
     {
@@ -445,25 +445,6 @@
       "score": 4.3
     },
     {
-      "acgSn": 150424,
-      "animeSn": 114216,
-      "videoSn": 51806,
-      "title": "來自遠方",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000150424.JPG",
-      "dateInfo": "年份：2026/10",
-      "totalEpisode": 10,
-      "popular": 17477,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4
-    },
-    {
       "acgSn": 144986,
       "animeSn": 114209,
       "videoSn": 51813,
@@ -481,6 +462,25 @@
         "newArrival": false
       },
       "score": 5
+    },
+    {
+      "acgSn": 150424,
+      "animeSn": 114216,
+      "videoSn": 51806,
+      "title": "來自遠方",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000150424.JPG",
+      "dateInfo": "年份：2026/10",
+      "totalEpisode": 10,
+      "popular": 17477,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4
     },
     {
       "acgSn": 145035,
@@ -521,23 +521,61 @@
       "score": 0
     },
     {
-      "acgSn": 147781,
-      "animeSn": 114214,
-      "videoSn": 51800,
-      "title": "極致軟弱千金小姐，不小心答應了精明未婚夫的賭局",
+      "acgSn": 150486,
+      "animeSn": 114207,
+      "videoSn": 51779,
+      "title": "至高之力",
       "favorite": false,
       "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000147781.JPG",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000150486.JPG",
       "dateInfo": "年份：2026/10",
-      "totalEpisode": 10,
-      "popular": 65754,
+      "totalEpisode": 11,
+      "popular": 26893,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
-        "vipTime": "3000-10-10 00:00:00",
+        "vipTime": "",
         "newArrival": false
       },
-      "score": 4.7
+      "score": 4.1
+    },
+    {
+      "acgSn": 148164,
+      "animeSn": 114210,
+      "videoSn": 51787,
+      "title": "用【循環利息】強制收回借出的魔力",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000148164.JPG",
+      "dateInfo": "年份：2026/10",
+      "totalEpisode": 11,
+      "popular": 381388,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 3.8
+    },
+    {
+      "acgSn": 153870,
+      "animeSn": 114219,
+      "videoSn": 51826,
+      "title": "小狸貓和小狐狸",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000153870.JPG",
+      "dateInfo": "年份：2026/10",
+      "totalEpisode": 11,
+      "popular": 19634,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
     },
     {
       "acgSn": 143583,
@@ -559,80 +597,23 @@
       "score": 4.8
     },
     {
-      "acgSn": 148164,
-      "animeSn": 114210,
-      "videoSn": 51787,
-      "title": "用【循環利息】強制收回借出的魔力",
+      "acgSn": 147781,
+      "animeSn": 114214,
+      "videoSn": 51800,
+      "title": "極致軟弱千金小姐，不小心答應了精明未婚夫的賭局",
       "favorite": false,
       "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000148164.JPG",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000147781.JPG",
       "dateInfo": "年份：2026/10",
       "totalEpisode": 10,
-      "popular": 381388,
+      "popular": 65754,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
-        "vipTime": "",
+        "vipTime": "3000-10-10 00:00:00",
         "newArrival": false
       },
-      "score": 3.8
-    },
-    {
-      "acgSn": 153870,
-      "animeSn": 114219,
-      "videoSn": 51826,
-      "title": "小狸貓和小狐狸",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000153870.JPG",
-      "dateInfo": "年份：2026/10",
-      "totalEpisode": 10,
-      "popular": 19634,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
-      "acgSn": 150486,
-      "animeSn": 114207,
-      "videoSn": 51779,
-      "title": "至高之力",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000150486.JPG",
-      "dateInfo": "年份：2026/10",
-      "totalEpisode": 11,
-      "popular": 26893,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.1
-    },
-    {
-      "acgSn": 148138,
-      "animeSn": 114211,
-      "videoSn": 51790,
-      "title": "大叔喜歡可愛小玩意",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000148138.JPG",
-      "dateInfo": "年份：2026/10",
-      "totalEpisode": 10,
-      "popular": 39764,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
+      "score": 4.7
     },
     {
       "acgSn": 135738,
@@ -652,6 +633,25 @@
         "newArrival": false
       },
       "score": 4.9
+    },
+    {
+      "acgSn": 148138,
+      "animeSn": 114211,
+      "videoSn": 51790,
+      "title": "大叔喜歡可愛小玩意",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000148138.JPG",
+      "dateInfo": "年份：2026/10",
+      "totalEpisode": 10,
+      "popular": 39764,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
     },
     {
       "acgSn": 149012,
@@ -5575,6 +5575,25 @@
       "score": 4.7
     },
     {
+      "acgSn": 144955,
+      "animeSn": 113828,
+      "videoSn": 43993,
+      "title": "超人力霸王奧米加",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/55/0000144955.JPG",
+      "dateInfo": "年份：2025/07",
+      "totalEpisode": 28,
+      "popular": 1145,
+      "highlightTag": {
+        "bilingual": true,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.3
+    },
+    {
       "acgSn": 139603,
       "animeSn": 113830,
       "videoSn": 43999,
@@ -5630,25 +5649,6 @@
         "newArrival": false
       },
       "score": 4.8
-    },
-    {
-      "acgSn": 144955,
-      "animeSn": 113828,
-      "videoSn": 43993,
-      "title": "超人力霸王奧米加",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/55/0000144955.JPG",
-      "dateInfo": "年份：2025/07",
-      "totalEpisode": 28,
-      "popular": 1145,
-      "highlightTag": {
-        "bilingual": true,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.3
     },
     {
       "acgSn": 128423,
@@ -5708,25 +5708,6 @@
       "score": 3.7
     },
     {
-      "acgSn": 140416,
-      "animeSn": 114065,
-      "videoSn": 49137,
-      "title": "出租女友 第四季",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/16/0000140416.JPG",
-      "dateInfo": "年份：2025/07",
-      "totalEpisode": 12,
-      "popular": 2609,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "2100-12-31 00:00:00",
-        "newArrival": false
-      },
-      "score": 2.7
-    },
-    {
       "acgSn": 143021,
       "animeSn": 113819,
       "videoSn": 43977,
@@ -5744,6 +5725,25 @@
         "newArrival": false
       },
       "score": 5
+    },
+    {
+      "acgSn": 140416,
+      "animeSn": 114065,
+      "videoSn": 49137,
+      "title": "出租女友 第四季",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/16/0000140416.JPG",
+      "dateInfo": "年份：2025/07",
+      "totalEpisode": 12,
+      "popular": 2609,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "2100-12-31 00:00:00",
+        "newArrival": false
+      },
+      "score": 2.7
     },
     {
       "acgSn": 142936,
@@ -7874,25 +7874,6 @@
       "score": 5
     },
     {
-      "acgSn": 138279,
-      "animeSn": 113632,
-      "videoSn": 40265,
-      "title": "轉生成貓咪的大叔",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/79/0000138279.JPG",
-      "dateInfo": "年份：2024/10",
-      "totalEpisode": 48,
-      "popular": 1283,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 127915,
       "animeSn": 113655,
       "videoSn": 40134,
@@ -7929,6 +7910,25 @@
         "newArrival": false
       },
       "score": 3.6
+    },
+    {
+      "acgSn": 138279,
+      "animeSn": 113632,
+      "videoSn": 40265,
+      "title": "轉生成貓咪的大叔",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/79/0000138279.JPG",
+      "dateInfo": "年份：2024/10",
+      "totalEpisode": 48,
+      "popular": 1283,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
     },
     {
       "acgSn": 137570,
@@ -8216,25 +8216,6 @@
       "score": 4.8
     },
     {
-      "acgSn": 138350,
-      "animeSn": 113649,
-      "videoSn": 40141,
-      "title": "再見龍生，你好人生",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/50/0000138350.JPG",
-      "dateInfo": "年份：2024/10",
-      "totalEpisode": 12,
-      "popular": 1351,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.5
-    },
-    {
       "acgSn": 135595,
       "animeSn": 113675,
       "videoSn": 40332,
@@ -8271,6 +8252,25 @@
         "newArrival": false
       },
       "score": 5
+    },
+    {
+      "acgSn": 138350,
+      "animeSn": 113649,
+      "videoSn": 40141,
+      "title": "再見龍生，你好人生",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/50/0000138350.JPG",
+      "dateInfo": "年份：2024/10",
+      "totalEpisode": 12,
+      "popular": 1351,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.5
     },
     {
       "acgSn": 136292,
@@ -8881,25 +8881,6 @@
       "score": 4.6
     },
     {
-      "acgSn": 119681,
-      "animeSn": 113580,
-      "videoSn": 38888,
-      "title": "FAIRY TAIL 魔導少年 百年任務",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000119681.JPG",
-      "dateInfo": "年份：2024/07",
-      "totalEpisode": 25,
-      "popular": 3186,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 130958,
       "animeSn": 113587,
       "videoSn": 38879,
@@ -8955,6 +8936,25 @@
         "newArrival": false
       },
       "score": 4.7
+    },
+    {
+      "acgSn": 119681,
+      "animeSn": 113580,
+      "videoSn": 38888,
+      "title": "FAIRY TAIL 魔導少年 百年任務",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000119681.JPG",
+      "dateInfo": "年份：2024/07",
+      "totalEpisode": 25,
+      "popular": 3186,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
     },
     {
       "acgSn": 134927,
@@ -9033,23 +9033,23 @@
       "score": 4.8
     },
     {
-      "acgSn": 137444,
-      "animeSn": 113596,
-      "videoSn": 38960,
-      "title": "物語系列 第外季＆第怪季",
+      "acgSn": 138702,
+      "animeSn": 113574,
+      "videoSn": 38863,
+      "title": "超人力霸王雅克",
       "favorite": false,
       "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/44/0000137444.JPG",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/02/0000138702.JPG",
       "dateInfo": "年份：2024/07",
-      "totalEpisode": 15,
-      "popular": 1815,
+      "totalEpisode": 28,
+      "popular": 613,
       "highlightTag": {
-        "bilingual": false,
+        "bilingual": true,
         "edition": "",
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.9
+      "score": 3.8
     },
     {
       "acgSn": 131185,
@@ -10154,25 +10154,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 138566,
-      "animeSn": 113531,
-      "videoSn": 37854,
-      "title": "關於我們把節目全部丟給聲優那件事",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/66/0000138566.JPG",
-      "dateInfo": "年份：2024/04",
-      "totalEpisode": 12,
-      "popular": 234,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 136715,
       "animeSn": 113526,
       "videoSn": 37929,
@@ -10190,6 +10171,25 @@
         "newArrival": false
       },
       "score": 4.5
+    },
+    {
+      "acgSn": 138566,
+      "animeSn": 113531,
+      "videoSn": 37854,
+      "title": "關於我們把節目全部丟給聲優那件事",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/66/0000138566.JPG",
+      "dateInfo": "年份：2024/04",
+      "totalEpisode": 12,
+      "popular": 234,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
     },
     {
       "acgSn": 128167,
@@ -10268,25 +10268,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 135631,
-      "animeSn": 113493,
-      "videoSn": 37780,
-      "title": "Re:Monster",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/31/0000135631.JPG",
-      "dateInfo": "年份：2024/04",
-      "totalEpisode": 12,
-      "popular": 1039,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.3
-    },
-    {
       "acgSn": 122434,
       "animeSn": 113533,
       "videoSn": 37922,
@@ -10304,6 +10285,25 @@
         "newArrival": false
       },
       "score": 3.5
+    },
+    {
+      "acgSn": 135631,
+      "animeSn": 113493,
+      "videoSn": 37780,
+      "title": "Re:Monster",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/31/0000135631.JPG",
+      "dateInfo": "年份：2024/04",
+      "totalEpisode": 12,
+      "popular": 1039,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.3
     },
     {
       "acgSn": 128514,
@@ -10515,25 +10515,6 @@
       "score": 4.8
     },
     {
-      "acgSn": 136721,
-      "animeSn": 113452,
-      "videoSn": 37004,
-      "title": "名湯「異世界溫泉」開拓記～30 多歲溫泉狂熱者，轉生到悠閒的溫泉天國～",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/21/0000136721.JPG",
-      "dateInfo": "年份：2024/01",
-      "totalEpisode": 12,
-      "popular": 1050,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.7
-    },
-    {
       "acgSn": 131157,
       "animeSn": 113453,
       "videoSn": 36951,
@@ -10551,6 +10532,25 @@
         "newArrival": false
       },
       "score": 4.9
+    },
+    {
+      "acgSn": 136721,
+      "animeSn": 113452,
+      "videoSn": 37004,
+      "title": "名湯「異世界溫泉」開拓記～30 多歲溫泉狂熱者，轉生到悠閒的溫泉天國～",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/21/0000136721.JPG",
+      "dateInfo": "年份：2024/01",
+      "totalEpisode": 12,
+      "popular": 1050,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.7
     },
     {
       "acgSn": 134091,
@@ -11009,6 +11009,25 @@
       "score": 4.4
     },
     {
+      "acgSn": 137538,
+      "animeSn": 113609,
+      "videoSn": 39287,
+      "title": "名偵探柯南 vs. 怪盜基德",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000137538.JPG",
+      "dateInfo": "年份：2024/01",
+      "totalEpisode": 1,
+      "popular": 1062,
+      "highlightTag": {
+        "bilingual": true,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
+    },
+    {
       "acgSn": 134321,
       "animeSn": 113439,
       "videoSn": 36852,
@@ -11059,25 +11078,6 @@
       "popular": 3950,
       "highlightTag": {
         "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
-      "acgSn": 137538,
-      "animeSn": 113609,
-      "videoSn": 39287,
-      "title": "名偵探柯南 vs. 怪盜基德",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000137538.JPG",
-      "dateInfo": "年份：2024/01",
-      "totalEpisode": 1,
-      "popular": 1062,
-      "highlightTag": {
-        "bilingual": true,
         "edition": "",
         "vipTime": "",
         "newArrival": false
@@ -13004,25 +13004,6 @@
       "score": 4.5
     },
     {
-      "acgSn": 129175,
-      "animeSn": 113275,
-      "videoSn": 34092,
-      "title": "無職轉生～到了異世界就拿出真本事～第二季",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000129175.JPG",
-      "dateInfo": "年份：2023/07",
-      "totalEpisode": 25,
-      "popular": 58012,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
       "acgSn": 131250,
       "animeSn": 113300,
       "videoSn": 34056,
@@ -13040,6 +13021,25 @@
         "newArrival": false
       },
       "score": 5
+    },
+    {
+      "acgSn": 129175,
+      "animeSn": 113275,
+      "videoSn": 34092,
+      "title": "無職轉生～到了異世界就拿出真本事～第二季",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000129175.JPG",
+      "dateInfo": "年份：2023/07",
+      "totalEpisode": 25,
+      "popular": 58012,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
     },
     {
       "acgSn": 126982,
@@ -13460,25 +13460,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 128617,
-      "animeSn": 113255,
-      "videoSn": 33307,
-      "title": "屍體如山的死亡遊戲",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/17/0000128617.JPG",
-      "dateInfo": "年份：2023/04",
-      "totalEpisode": 24,
-      "popular": 4176,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 128528,
       "animeSn": 113339,
       "videoSn": 34936,
@@ -13496,6 +13477,25 @@
         "newArrival": false
       },
       "score": 3.8
+    },
+    {
+      "acgSn": 128617,
+      "animeSn": 113255,
+      "videoSn": 33307,
+      "title": "屍體如山的死亡遊戲",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/17/0000128617.JPG",
+      "dateInfo": "年份：2023/04",
+      "totalEpisode": 24,
+      "popular": 4176,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
     },
     {
       "acgSn": 125544,
@@ -16101,25 +16101,6 @@
       "score": 4.5
     },
     {
-      "acgSn": 118696,
-      "animeSn": 113094,
-      "videoSn": 30296,
-      "title": "異世界藥局",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/96/0000118696.JPG",
-      "dateInfo": "年份：2022/07",
-      "totalEpisode": 12,
-      "popular": 3284,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 125323,
       "animeSn": 113091,
       "videoSn": 30232,
@@ -16137,6 +16118,25 @@
         "newArrival": false
       },
       "score": 4.9
+    },
+    {
+      "acgSn": 118696,
+      "animeSn": 113094,
+      "videoSn": 30296,
+      "title": "異世界藥局",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/96/0000118696.JPG",
+      "dateInfo": "年份：2022/07",
+      "totalEpisode": 12,
+      "popular": 3284,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
     },
     {
       "acgSn": 123694,
@@ -17621,25 +17621,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 119597,
-      "animeSn": 113166,
-      "videoSn": 32165,
-      "title": "再見了，橡果兄弟！",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/97/0000119597.JPG",
-      "dateInfo": "年份：2022/02",
-      "totalEpisode": 1,
-      "popular": 61,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.7
-    },
-    {
       "acgSn": 120370,
       "animeSn": 113055,
       "videoSn": 29629,
@@ -17657,6 +17638,25 @@
         "newArrival": false
       },
       "score": 4.9
+    },
+    {
+      "acgSn": 119597,
+      "animeSn": 113166,
+      "videoSn": 32165,
+      "title": "再見了，橡果兄弟！",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/97/0000119597.JPG",
+      "dateInfo": "年份：2022/02",
+      "totalEpisode": 1,
+      "popular": 61,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.7
     },
     {
       "acgSn": 122748,
@@ -18153,25 +18153,6 @@
       "score": 4
     },
     {
-      "acgSn": 115200,
-      "animeSn": 112975,
-      "videoSn": 27446,
-      "title": "東方少年",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/00/0000115200.JPG",
-      "dateInfo": "年份：2022/01",
-      "totalEpisode": 12,
-      "popular": 259,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4
-    },
-    {
       "acgSn": 120351,
       "animeSn": 112959,
       "videoSn": 27358,
@@ -18208,6 +18189,25 @@
         "newArrival": false
       },
       "score": 4.7
+    },
+    {
+      "acgSn": 115200,
+      "animeSn": 112975,
+      "videoSn": 27446,
+      "title": "東方少年",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/00/0000115200.JPG",
+      "dateInfo": "年份：2022/01",
+      "totalEpisode": 12,
+      "popular": 259,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4
     },
     {
       "acgSn": 118940,
@@ -20024,7 +20024,7 @@
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/00/0000115000.JPG",
       "dateInfo": "年份：2021/04",
       "totalEpisode": 12,
-      "popular": 50968,
+      "popular": 3,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
@@ -20129,25 +20129,6 @@
       "score": 4.8
     },
     {
-      "acgSn": 114343,
-      "animeSn": 112647,
-      "videoSn": 22216,
-      "title": "義呆利 World Stars",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000114343.JPG",
-      "dateInfo": "年份：2021/04",
-      "totalEpisode": 15,
-      "popular": 371,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 129245,
       "animeSn": 113178,
       "videoSn": 32292,
@@ -20165,6 +20146,25 @@
         "newArrival": false
       },
       "score": 2.7
+    },
+    {
+      "acgSn": 114343,
+      "animeSn": 112647,
+      "videoSn": 22216,
+      "title": "義呆利 World Stars",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000114343.JPG",
+      "dateInfo": "年份：2021/04",
+      "totalEpisode": 15,
+      "popular": 371,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
     },
     {
       "acgSn": 115852,
@@ -22219,25 +22219,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 104281,
-      "animeSn": 104281,
-      "videoSn": 15161,
-      "title": "格萊普尼爾",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000104281.JPG",
-      "dateInfo": "年份：2020/04",
-      "totalEpisode": 13,
-      "popular": 605,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.6
-    },
-    {
       "acgSn": 108606,
       "animeSn": 108606,
       "videoSn": 15166,
@@ -22255,6 +22236,25 @@
         "newArrival": false
       },
       "score": 4.9
+    },
+    {
+      "acgSn": 104281,
+      "animeSn": 104281,
+      "videoSn": 15161,
+      "title": "格萊普尼爾",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000104281.JPG",
+      "dateInfo": "年份：2020/04",
+      "totalEpisode": 13,
+      "popular": 605,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.6
     },
     {
       "acgSn": 108973,
@@ -22596,7 +22596,7 @@
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.7
+      "score": 4.8
     },
     {
       "acgSn": 106365,
@@ -23748,7 +23748,7 @@
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/50/0000104350.JPG",
       "dateInfo": "年份：2019/04",
       "totalEpisode": 14,
-      "popular": 36,
+      "popular": 11375,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
@@ -27805,25 +27805,6 @@
       "score": 4.8
     },
     {
-      "acgSn": 78883,
-      "animeSn": 78883,
-      "videoSn": 5012,
-      "title": "線上遊戲的老婆不可能是女生？",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/83/0000078883.JPG",
-      "dateInfo": "年份：2016/04",
-      "totalEpisode": 12,
-      "popular": 3113,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.6
-    },
-    {
       "acgSn": 74297,
       "animeSn": 74297,
       "videoSn": 14933,
@@ -27841,6 +27822,25 @@
         "newArrival": false
       },
       "score": 4.5
+    },
+    {
+      "acgSn": 78883,
+      "animeSn": 78883,
+      "videoSn": 5012,
+      "title": "線上遊戲的老婆不可能是女生？",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/83/0000078883.JPG",
+      "dateInfo": "年份：2016/04",
+      "totalEpisode": 12,
+      "popular": 3113,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.6
     },
     {
       "acgSn": 79112,
@@ -33274,7 +33274,7 @@
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.4
+      "score": 4.5
     },
     {
       "acgSn": 33457,
@@ -35699,7 +35699,7 @@
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/21/0000096521.JPG",
       "dateInfo": "年份：1997/03",
       "totalEpisode": 1,
-      "popular": 3,
+      "popular": 3649,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
@@ -36697,6 +36697,25 @@
       "score": 4.1
     },
     {
+      "acgSn": 137444,
+      "animeSn": 113596,
+      "videoSn": 38960,
+      "title": "物語系列 第外季＆第怪季",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/44/0000137444.JPG",
+      "dateInfo": "年份：2024/07",
+      "totalEpisode": 15,
+      "popular": 1815,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
+    },
+    {
       "acgSn": 131113,
       "animeSn": 113381,
       "videoSn": 35248,
@@ -36714,25 +36733,6 @@
         "newArrival": false
       },
       "score": 4.2
-    },
-    {
-      "acgSn": 138702,
-      "animeSn": 113574,
-      "videoSn": 38863,
-      "title": "超人力霸王雅克",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/02/0000138702.JPG",
-      "dateInfo": "年份：2024/07",
-      "totalEpisode": 28,
-      "popular": 613,
-      "highlightTag": {
-        "bilingual": true,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 3.8
     }
   ]
 }
