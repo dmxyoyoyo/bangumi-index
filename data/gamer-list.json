@@ -4,7 +4,7 @@
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 70,
     "records": 1933,
-    "lastSuccessfulRefresh": "2026-12-17T03:57:46.362Z"
+    "lastSuccessfulRefresh": "2026-12-17T18:11:33.510Z"
   },
   "items": [
     {
@@ -111,7 +111,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000148486.JPG",
       "dateInfo": "年份：2026/10",
-      "totalEpisode": 10,
+      "totalEpisode": 11,
       "popular": 92410,
       "highlightTag": {
         "bilingual": false,
@@ -130,7 +130,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000151823.JPG",
       "dateInfo": "年份：2026/10",
-      "totalEpisode": 10,
+      "totalEpisode": 11,
       "popular": 222319,
       "highlightTag": {
         "bilingual": false,
@@ -138,7 +138,7 @@
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.3
+      "score": 4.2
     },
     {
       "acgSn": 147362,
@@ -738,7 +738,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/77/0000151577.JPG",
       "dateInfo": "年份：2026/10",
-      "totalEpisode": 11,
+      "totalEpisode": 12,
       "popular": 69866,
       "highlightTag": {
         "bilingual": false,
@@ -757,7 +757,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/55/0000149355.JPG",
       "dateInfo": "年份：2026/10",
-      "totalEpisode": 11,
+      "totalEpisode": 12,
       "popular": 1096145,
       "highlightTag": {
         "bilingual": false,
@@ -1528,25 +1528,6 @@
       "score": 4.6
     },
     {
-      "acgSn": 150959,
-      "animeSn": 114111,
-      "videoSn": 49860,
-      "title": "超人力霸王狄奧",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150959.JPG",
-      "dateInfo": "年份：2026/07",
-      "totalEpisode": 24,
-      "popular": 55882,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "2100-12-31 00:00:00",
-        "newArrival": false
-      },
-      "score": 4.5
-    },
-    {
       "acgSn": 148591,
       "animeSn": 114133,
       "videoSn": 49951,
@@ -1564,6 +1545,25 @@
         "newArrival": false
       },
       "score": 4.8
+    },
+    {
+      "acgSn": 150959,
+      "animeSn": 114111,
+      "videoSn": 49860,
+      "title": "超人力霸王狄奧",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150959.JPG",
+      "dateInfo": "年份：2026/07",
+      "totalEpisode": 24,
+      "popular": 55882,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "2100-12-31 00:00:00",
+        "newArrival": false
+      },
+      "score": 4.5
     },
     {
       "acgSn": 149857,
@@ -1726,7 +1726,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141262.JPG",
       "dateInfo": "年份：2026/07",
-      "totalEpisode": 24,
+      "totalEpisode": 25,
       "popular": 2303135,
       "highlightTag": {
         "bilingual": false,
@@ -13267,7 +13267,7 @@
         "vipTime": "",
         "newArrival": false
       },
-      "score": 2.7
+      "score": 2.8
     },
     {
       "acgSn": 128661,
@@ -28239,7 +28239,7 @@
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.5
+      "score": 4.4
     },
     {
       "acgSn": 77921,
@@ -36352,7 +36352,7 @@
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.3
+      "score": 4.4
     },
     {
       "acgSn": 20950,
