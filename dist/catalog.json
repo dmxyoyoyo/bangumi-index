@@ -33,10 +33,10 @@
           "complete": true
         }
       ],
-      "uniqueIds": 373,
-      "sitemapIds": 5128,
+      "uniqueIds": 372,
+      "sitemapIds": 5173,
       "lateIds": 0,
-      "metadataChecked": 4970,
+      "metadataChecked": 5015,
       "unavailable": 1,
       "checkedAt": "2026-12-18"
     },
@@ -48,8 +48,8 @@
       "domestic-edition": 5,
       "upcoming": 1
     },
-    "lastSuccessfulRefresh": "2026-12-17T18:27:54.379Z",
-    "lastRefreshAttempt": "2026-12-17T18:27:54.379Z",
+    "lastSuccessfulRefresh": "2026-12-18T03:02:08.495Z",
+    "lastRefreshAttempt": "2026-12-18T03:02:08.495Z",
     "refreshStatus": "updated",
     "cachedSources": []
   },
@@ -108473,7 +108473,7 @@
       "release": {
         "status": "aired",
         "confirmed": true,
-        "date": "2022-01-09",
+        "date": "2022-01-10",
         "source": "B站国际版",
         "evidenceUrl": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=1044832&s_locale=zh_CN",
         "checkedAt": "2026-12-18",
@@ -152451,7 +152451,7 @@
       "release": {
         "status": "aired",
         "confirmed": true,
-        "date": "2024-06-09",
+        "date": "2024-06-10",
         "source": "B站国际版",
         "evidenceUrl": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=2105385&s_locale=zh_CN",
         "checkedAt": "2026-12-18",
