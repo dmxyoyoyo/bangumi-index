@@ -1,18 +1,18 @@
 {
   "checkedAt": "2026-12-19",
   "range": [
-    398112,
-    398612
+    398613,
+    399113
   ],
   "backfillRange": [
     307301,
     307300
   ],
   "backfillNext": 307301,
-  "validCandidates": 7916,
-  "added": 540,
-  "missing": 2282,
-  "forwardNext": 398613,
+  "validCandidates": 8433,
+  "added": 517,
+  "missing": 2318,
+  "forwardNext": 399114,
   "indexCandidates": 7,
   "requestBudget": 4000,
   "backfillLimit": 2000,
@@ -27,62 +27,16 @@
   "contentReview": {
     "day": "2026-12-19",
     "total": 2239,
-    "attempted": 1174,
-    "verified": 1168,
-    "changes": [
-      {
-        "id": 350617,
-        "episodes": 1,
-        "previews": 0
-      },
-      {
-        "id": 362634,
-        "episodes": 1,
-        "previews": 0
-      },
-      {
-        "id": 381208,
-        "episodes": 1,
-        "previews": 0
-      },
-      {
-        "id": 322690,
-        "episodes": 1,
-        "previews": 0
-      },
-      {
-        "id": 323880,
-        "episodes": 1,
-        "previews": 0
-      },
-      {
-        "id": 292531,
-        "episodes": 1,
-        "previews": 0
-      },
-      {
-        "id": 292532,
-        "episodes": 1,
-        "previews": 0
-      },
-      {
-        "id": 323905,
-        "episodes": 1,
-        "previews": 0
-      },
-      {
-        "id": 369663,
-        "episodes": 1,
-        "previews": 0
-      }
-    ],
+    "attempted": 2239,
+    "verified": 2227,
+    "changes": [],
     "warning": null
   },
   "dubRanges": [],
   "recentRecheck": {
     "oldest": 384108,
     "newest": 396107,
-    "offset": 6003
+    "offset": 7204
   },
   "recentRecheckChecked": 1200,
   "backfillThrough": 388592

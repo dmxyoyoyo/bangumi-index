@@ -4,7 +4,7 @@
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 70,
     "records": 1934,
-    "lastSuccessfulRefresh": "2026-12-18T17:42:08.588Z",
+    "lastSuccessfulRefresh": "2026-12-19T02:50:34.364Z",
     "titleNote": "主标题优先精确匹配的 Bangumi 中文名，其余使用动画疯官方译名并转换为简体；下方保留官方繁体名，日文原名来自巴哈姆特 ACG 资料或 Bangumi 精确匹配，保留原文写法并支持检索。非日本作品展示其原文名称；资料不足时显示日文原名待核实。"
   },
   "items": [
@@ -800,6 +800,62 @@
       "classification": {
         "attributes": [
           "冒險",
+          "異世界",
+          "科幻"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114212,
+      "title": "一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活",
+      "officialTitle": "一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/83/0000143583.JPG",
+      "japaneseTitle": "目覚めたら最強装備と宇宙船持ちだったので 、一戸建て目指して傭兵として自由に生きたい",
+      "originalTitle": "目覚めたら最強装備と宇宙船持ちだったので 、一戸建て目指して傭兵として自由に生きたい",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/536270",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114212",
+      "date": "2026/10",
+      "episodes": 11,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114212"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "異世界",
+          "喜劇",
+          "戀愛"
+        ],
+        "types": [],
+        "audiences": [
+          "付費會員"
+        ]
+      },
+      "contentType": "animation",
+      "id": 114214,
+      "title": "极致软弱千金小姐，不小心答应了精明未婚夫的赌局",
+      "officialTitle": "極致軟弱千金小姐，不小心答應了精明未婚夫的賭局",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000147781.JPG",
+      "japaneseTitle": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
+      "originalTitle": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/596771",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114214",
+      "date": "2026/10",
+      "episodes": 11,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114214"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "冒險",
           "魔法",
           "奇幻"
         ],
@@ -852,62 +908,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114219"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "冒險",
-          "異世界",
-          "科幻"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114212,
-      "title": "一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活",
-      "officialTitle": "一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/83/0000143583.JPG",
-      "japaneseTitle": "目覚めたら最強装備と宇宙船持ちだったので 、一戸建て目指して傭兵として自由に生きたい",
-      "originalTitle": "目覚めたら最強装備と宇宙船持ちだったので 、一戸建て目指して傭兵として自由に生きたい",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/536270",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114212",
-      "date": "2026/10",
-      "episodes": 11,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114212"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "異世界",
-          "喜劇",
-          "戀愛"
-        ],
-        "types": [],
-        "audiences": [
-          "付費會員"
-        ]
-      },
-      "contentType": "animation",
-      "id": 114214,
-      "title": "极致软弱千金小姐，不小心答应了精明未婚夫的赌局",
-      "officialTitle": "極致軟弱千金小姐，不小心答應了精明未婚夫的賭局",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000147781.JPG",
-      "japaneseTitle": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
-      "originalTitle": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/596771",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114214",
-      "date": "2026/10",
-      "episodes": 11,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114214"
     },
     {
       "classification": {
@@ -994,34 +994,6 @@
     {
       "classification": {
         "attributes": [
-          "科幻",
-          "喜劇"
-        ],
-        "types": [],
-        "audiences": [
-          "闔家觀賞"
-        ]
-      },
-      "contentType": "animation",
-      "id": 114201,
-      "title": "KERORO 军曹☆",
-      "officialTitle": "KERORO 軍曹☆",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/12/0000149012.JPG",
-      "japaneseTitle": "ケロロ軍曹 ☆",
-      "originalTitle": "ケロロ軍曹 ☆",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149012",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114201",
-      "date": "2026/10",
-      "episodes": 11,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114201"
-    },
-    {
-      "classification": {
-        "attributes": [
           "動作",
           "冒險",
           "奇幻"
@@ -1045,6 +1017,34 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114206"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "科幻",
+          "喜劇"
+        ],
+        "types": [],
+        "audiences": [
+          "闔家觀賞"
+        ]
+      },
+      "contentType": "animation",
+      "id": 114201,
+      "title": "KERORO 军曹☆",
+      "officialTitle": "KERORO 軍曹☆",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/12/0000149012.JPG",
+      "japaneseTitle": "ケロロ軍曹 ☆",
+      "originalTitle": "ケロロ軍曹 ☆",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149012",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114201",
+      "date": "2026/10",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114201"
     },
     {
       "classification": {
@@ -2262,37 +2262,6 @@
     {
       "classification": {
         "attributes": [
-          "科幻",
-          "特攝"
-        ],
-        "types": [
-          "真人演出"
-        ],
-        "audiences": [
-          "付費會員",
-          "闔家觀賞"
-        ]
-      },
-      "contentType": "non-animation",
-      "id": 114111,
-      "title": "超人力霸王狄奥",
-      "officialTitle": "超人力霸王狄奧",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150959.JPG",
-      "japaneseTitle": "ウルトラマンテオ",
-      "originalTitle": "ウルトラマンテオ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150959",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114111",
-      "date": "2026/07",
-      "episodes": 24,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114111"
-    },
-    {
-      "classification": {
-        "attributes": [
           "喜劇",
           "戀愛",
           "溫馨",
@@ -2317,6 +2286,37 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114133"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "科幻",
+          "特攝"
+        ],
+        "types": [
+          "真人演出"
+        ],
+        "audiences": [
+          "付費會員",
+          "闔家觀賞"
+        ]
+      },
+      "contentType": "non-animation",
+      "id": 114111,
+      "title": "超人力霸王狄奥",
+      "officialTitle": "超人力霸王狄奧",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150959.JPG",
+      "japaneseTitle": "ウルトラマンテオ",
+      "originalTitle": "ウルトラマンテオ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150959",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114111",
+      "date": "2026/07",
+      "episodes": 25,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114111"
     },
     {
       "classification": {
@@ -3929,7 +3929,7 @@
       "nameSource": "动画疯官方译名（简体转换）",
       "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114053",
       "date": "2026/04",
-      "episodes": 36,
+      "episodes": 37,
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114053"
@@ -36089,6 +36089,34 @@
     {
       "classification": {
         "attributes": [
+          "冒險",
+          "奇幻",
+          "血腥暴力",
+          "黑暗"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 94032,
+      "title": "哥布林杀手",
+      "officialTitle": "哥布林殺手",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/32/0000094032.JPG",
+      "japaneseTitle": "ゴブリンスレイヤー",
+      "originalTitle": "ゴブリンスレイヤー",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/238006",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/238006",
+      "date": "2018/10",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=94032"
+    },
+    {
+      "classification": {
+        "attributes": [
           "動作",
           "冒險",
           "異世界",
@@ -36116,34 +36144,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=112438"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "冒險",
-          "奇幻",
-          "血腥暴力",
-          "黑暗"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 94032,
-      "title": "哥布林杀手",
-      "officialTitle": "哥布林殺手",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/32/0000094032.JPG",
-      "japaneseTitle": "ゴブリンスレイヤー",
-      "originalTitle": "ゴブリンスレイヤー",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/238006",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/238006",
-      "date": "2018/10",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=94032"
     },
     {
       "classification": {

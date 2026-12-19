@@ -4,7 +4,7 @@
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 70,
     "records": 1934,
-    "lastSuccessfulRefresh": "2026-12-18T17:42:08.588Z"
+    "lastSuccessfulRefresh": "2026-12-19T02:50:34.364Z"
   },
   "items": [
     {
@@ -540,44 +540,6 @@
       "score": 4.1
     },
     {
-      "acgSn": 148164,
-      "animeSn": 114210,
-      "videoSn": 51787,
-      "title": "用【循環利息】強制收回借出的魔力",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000148164.JPG",
-      "dateInfo": "年份：2026/10",
-      "totalEpisode": 11,
-      "popular": 915232,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 3.7
-    },
-    {
-      "acgSn": 153870,
-      "animeSn": 114219,
-      "videoSn": 51826,
-      "title": "小狸貓和小狐狸",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000153870.JPG",
-      "dateInfo": "年份：2026/10",
-      "totalEpisode": 11,
-      "popular": 59588,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
       "acgSn": 143583,
       "animeSn": 114212,
       "videoSn": 51797,
@@ -614,6 +576,44 @@
         "newArrival": false
       },
       "score": 4.7
+    },
+    {
+      "acgSn": 148164,
+      "animeSn": 114210,
+      "videoSn": 51787,
+      "title": "用【循環利息】強制收回借出的魔力",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000148164.JPG",
+      "dateInfo": "年份：2026/10",
+      "totalEpisode": 11,
+      "popular": 915232,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 3.7
+    },
+    {
+      "acgSn": 153870,
+      "animeSn": 114219,
+      "videoSn": 51826,
+      "title": "小狸貓和小狐狸",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000153870.JPG",
+      "dateInfo": "年份：2026/10",
+      "totalEpisode": 11,
+      "popular": 59588,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
     },
     {
       "acgSn": 148138,
@@ -673,25 +673,6 @@
       "score": 4.2
     },
     {
-      "acgSn": 149012,
-      "animeSn": 114201,
-      "videoSn": 51764,
-      "title": "KERORO 軍曹☆",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/12/0000149012.JPG",
-      "dateInfo": "年份：2026/10",
-      "totalEpisode": 11,
-      "popular": 155466,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 146146,
       "animeSn": 114206,
       "videoSn": 51777,
@@ -709,6 +690,25 @@
         "newArrival": false
       },
       "score": 5
+    },
+    {
+      "acgSn": 149012,
+      "animeSn": 114201,
+      "videoSn": 51764,
+      "title": "KERORO 軍曹☆",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/12/0000149012.JPG",
+      "dateInfo": "年份：2026/10",
+      "totalEpisode": 12,
+      "popular": 155466,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
     },
     {
       "acgSn": 144110,
@@ -1528,25 +1528,6 @@
       "score": 4.1
     },
     {
-      "acgSn": 150959,
-      "animeSn": 114111,
-      "videoSn": 49860,
-      "title": "超人力霸王狄奧",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150959.JPG",
-      "dateInfo": "年份：2026/07",
-      "totalEpisode": 24,
-      "popular": 55985,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "2100-12-31 00:00:00",
-        "newArrival": false
-      },
-      "score": 4.5
-    },
-    {
       "acgSn": 148591,
       "animeSn": 114133,
       "videoSn": 49951,
@@ -1564,6 +1545,25 @@
         "newArrival": false
       },
       "score": 4.8
+    },
+    {
+      "acgSn": 150959,
+      "animeSn": 114111,
+      "videoSn": 49860,
+      "title": "超人力霸王狄奧",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150959.JPG",
+      "dateInfo": "年份：2026/07",
+      "totalEpisode": 25,
+      "popular": 55985,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "2100-12-31 00:00:00",
+        "newArrival": false
+      },
+      "score": 4.5
     },
     {
       "acgSn": 149857,
@@ -2638,7 +2638,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/89/0000141989.JPG",
       "dateInfo": "年份：2026/04",
-      "totalEpisode": 36,
+      "totalEpisode": 37,
       "popular": 265238,
       "highlightTag": {
         "bilingual": false,
@@ -24271,25 +24271,6 @@
       "score": 4.8
     },
     {
-      "acgSn": 94804,
-      "animeSn": 112438,
-      "videoSn": 17334,
-      "title": "Re：從零開始的異世界生活 Memory Snow",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/04/0000094804.JPG",
-      "dateInfo": "年份：2018/10",
-      "totalEpisode": 1,
-      "popular": 291135,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 94032,
       "animeSn": 94032,
       "videoSn": 10852,
@@ -24300,6 +24281,25 @@
       "dateInfo": "年份：2018/10",
       "totalEpisode": 13,
       "popular": 6648452,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
+    },
+    {
+      "acgSn": 94804,
+      "animeSn": 112438,
+      "videoSn": 17334,
+      "title": "Re：從零開始的異世界生活 Memory Snow",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/04/0000094804.JPG",
+      "dateInfo": "年份：2018/10",
+      "totalEpisode": 1,
+      "popular": 291135,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
@@ -27023,7 +27023,7 @@
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.3
+      "score": 4.4
     },
     {
       "acgSn": 74561,
