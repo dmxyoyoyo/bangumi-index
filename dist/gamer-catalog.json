@@ -4,7 +4,7 @@
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 70,
     "records": 1934,
-    "lastSuccessfulRefresh": "2026-12-20T16:59:51.343Z",
+    "lastSuccessfulRefresh": "2026-12-21T02:46:51.132Z",
     "titleNote": "主标题优先精确匹配的 Bangumi 中文名，其余使用动画疯官方译名并转换为简体；下方保留官方繁体名，日文原名来自巴哈姆特 ACG 资料或 Bangumi 精确匹配，保留原文写法并支持检索。非日本作品展示其原文名称；资料不足时显示日文原名待核实。"
   },
   "items": [
@@ -204,8 +204,8 @@
           "超能力",
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -715,35 +715,6 @@
     {
       "classification": {
         "attributes": [
-          "校園",
-          "青春",
-          "勵志",
-          "運動",
-          "競技"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114179,
-      "title": "青之芦苇 第二季",
-      "officialTitle": "青之蘆葦 第二季",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/35/0000145035.JPG",
-      "japaneseTitle": "アオアシ Season 2",
-      "originalTitle": "アオアシ Season 2",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/555605",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114179",
-      "date": "2026/10",
-      "episodes": 11,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114179"
-    },
-    {
-      "classification": {
-        "attributes": [
           "喜劇",
           "悠閒"
         ],
@@ -768,6 +739,35 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114258"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "校園",
+          "青春",
+          "勵志",
+          "競技",
+          "運動"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114179,
+      "title": "青之芦苇 第二季",
+      "officialTitle": "青之蘆葦 第二季",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/35/0000145035.JPG",
+      "japaneseTitle": "アオアシ Season 2",
+      "originalTitle": "アオアシ Season 2",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/555605",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114179",
+      "date": "2026/10",
+      "episodes": 11,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114179"
     },
     {
       "classification": {
@@ -1642,8 +1642,8 @@
         "attributes": [
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": [
@@ -1787,8 +1787,8 @@
           "動作",
           "青春",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -2991,8 +2991,8 @@
       "classification": {
         "attributes": [
           "料理",
-          "職場",
-          "推理"
+          "推理",
+          "職場"
         ],
         "types": [],
         "audiences": []
@@ -3708,8 +3708,8 @@
           "校園",
           "青春",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -4707,8 +4707,8 @@
     {
       "classification": {
         "attributes": [
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -4969,8 +4969,8 @@
           "奇幻",
           "戀愛",
           "溫馨",
-          "職場",
-          "推理"
+          "推理",
+          "職場"
         ],
         "types": [],
         "audiences": []
@@ -5566,8 +5566,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -7500,8 +7500,8 @@
     {
       "classification": {
         "attributes": [
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -7692,8 +7692,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "運動",
           "競技",
+          "運動",
           "時間穿越",
           "歷史"
         ],
@@ -7997,33 +7997,6 @@
     {
       "classification": {
         "attributes": [
-          "冒險",
-          "校園",
-          "青春"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113841,
-      "title": "琉璃的宝石",
-      "officialTitle": "琉璃的寶石",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141362.JPG",
-      "japaneseTitle": "瑠璃の宝石",
-      "originalTitle": "瑠璃の宝石",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/512190",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113841",
-      "date": "2025/07",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113841"
-    },
-    {
-      "classification": {
-        "attributes": [
           "喜劇",
           "推理",
           "懸疑",
@@ -8075,6 +8048,33 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113843"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "冒險",
+          "校園",
+          "青春"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113841,
+      "title": "琉璃的宝石",
+      "officialTitle": "琉璃的寶石",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141362.JPG",
+      "japaneseTitle": "瑠璃の宝石",
+      "originalTitle": "瑠璃の宝石",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/512190",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113841",
+      "date": "2025/07",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113841"
     },
     {
       "classification": {
@@ -9507,8 +9507,8 @@
         "attributes": [
           "動作",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -10240,8 +10240,8 @@
           "動作",
           "青春",
           "悠閒",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "OVA"
@@ -10360,8 +10360,8 @@
     {
       "classification": {
         "attributes": [
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -10413,6 +10413,32 @@
     {
       "classification": {
         "attributes": [
+          "偶像",
+          "音樂"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113714,
+      "title": "UniteUp! 众星齐聚 -Uni:Birth-",
+      "officialTitle": "UniteUp! 眾星齊聚 -Uni:Birth-",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/16/0000134516.JPG",
+      "japaneseTitle": "ユナイトアップ -Uni:Birth-",
+      "originalTitle": "ユナイトアップ -Uni:Birth-",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=134516",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113714",
+      "date": "2025/01",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113714"
+    },
+    {
+      "classification": {
+        "attributes": [
           "冒險",
           "奇幻"
         ],
@@ -10437,32 +10463,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113721"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "偶像",
-          "音樂"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113714,
-      "title": "UniteUp! 众星齐聚 -Uni:Birth-",
-      "officialTitle": "UniteUp! 眾星齊聚 -Uni:Birth-",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/16/0000134516.JPG",
-      "japaneseTitle": "ユナイトアップ -Uni:Birth-",
-      "originalTitle": "ユナイトアップ -Uni:Birth-",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=134516",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113714",
-      "date": "2025/01",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113714"
     },
     {
       "classification": {
@@ -10528,8 +10528,8 @@
         "attributes": [
           "動作",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -11062,8 +11062,8 @@
         "attributes": [
           "勵志",
           "悠閒",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -11172,8 +11172,8 @@
     {
       "classification": {
         "attributes": [
-          "職場",
           "推理",
+          "職場",
           "懸疑"
         ],
         "types": [],
@@ -11431,8 +11431,8 @@
     {
       "classification": {
         "attributes": [
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "雙語"
@@ -11660,8 +11660,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -12022,8 +12022,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -12103,8 +12103,8 @@
     {
       "classification": {
         "attributes": [
-          "運動",
           "競技",
+          "運動",
           "血腥暴力",
           "黑暗"
         ],
@@ -12363,8 +12363,8 @@
           "超能力",
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -13206,8 +13206,8 @@
         "attributes": [
           "動作",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -13537,8 +13537,8 @@
     {
       "classification": {
         "attributes": [
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -14503,8 +14503,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -14532,8 +14532,8 @@
           "校園",
           "喜劇",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -14959,8 +14959,8 @@
       "classification": {
         "attributes": [
           "科幻",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -14987,8 +14987,8 @@
         "attributes": [
           "勵志",
           "溫馨",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -15551,6 +15551,32 @@
     {
       "classification": {
         "attributes": [
+          "競技",
+          "運動"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113476,
+      "title": "卡片战斗!! 先导者 Divinez",
+      "officialTitle": "卡片戰鬥!! 先導者 Divinez",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000136407.JPG",
+      "japaneseTitle": "カードファイト!! ヴァンガード DivineZ",
+      "originalTitle": "カードファイト!! ヴァンガード DivineZ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/440878",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113476",
+      "date": "2024/01",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113476"
+    },
+    {
+      "classification": {
+        "attributes": [
           "喜劇",
           "溫馨",
           "悠閒",
@@ -15575,32 +15601,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113456"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "運動",
-          "競技"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113476,
-      "title": "卡片战斗!! 先导者 Divinez",
-      "officialTitle": "卡片戰鬥!! 先導者 Divinez",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000136407.JPG",
-      "japaneseTitle": "カードファイト!! ヴァンガード DivineZ",
-      "originalTitle": "カードファイト!! ヴァンガード DivineZ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/440878",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113476",
-      "date": "2024/01",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113476"
     },
     {
       "classification": {
@@ -15772,34 +15772,6 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "機甲",
-          "科幻",
-          "特攝"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113472,
-      "title": "金属口红",
-      "officialTitle": "金屬口紅",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/10/0000131110.JPG",
-      "japaneseTitle": "メタリックルージュ",
-      "originalTitle": "メタリックルージュ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/425595",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/425595",
-      "date": "2024/01",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113472"
-    },
-    {
-      "classification": {
-        "attributes": [
           "機甲",
           "科幻",
           "勵志",
@@ -15824,6 +15796,34 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113468"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "機甲",
+          "科幻",
+          "特攝"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113472,
+      "title": "金属口红",
+      "officialTitle": "金屬口紅",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/10/0000131110.JPG",
+      "japaneseTitle": "メタリックルージュ",
+      "originalTitle": "メタリックルージュ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/425595",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/425595",
+      "date": "2024/01",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113472"
     },
     {
       "classification": {
@@ -17733,8 +17733,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
           "競技",
+          "運動",
           "偶像"
         ],
         "types": [],
@@ -18143,8 +18143,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -18195,8 +18195,8 @@
     {
       "classification": {
         "attributes": [
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": [
@@ -18253,8 +18253,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -18797,6 +18797,33 @@
     {
       "classification": {
         "attributes": [
+          "校園",
+          "青春",
+          "競技"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113284,
+      "title": "谎言游戏",
+      "officialTitle": "謊言遊戲",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/34/0000116734.JPG",
+      "japaneseTitle": "ライアー・ライアー",
+      "originalTitle": "ライアー・ライアー",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/333979",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/333979",
+      "date": "2023/07",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113284"
+    },
+    {
+      "classification": {
+        "attributes": [
           "魔法",
           "奇幻",
           "校園",
@@ -18821,33 +18848,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113309"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "校園",
-          "青春",
-          "競技"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113284,
-      "title": "谎言游戏",
-      "officialTitle": "謊言遊戲",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/34/0000116734.JPG",
-      "japaneseTitle": "ライアー・ライアー",
-      "originalTitle": "ライアー・ライアー",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/333979",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/333979",
-      "date": "2023/07",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113284"
     },
     {
       "classification": {
@@ -20423,8 +20423,8 @@
     {
       "classification": {
         "attributes": [
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -21086,8 +21086,8 @@
           "校園",
           "青春",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -21676,8 +21676,8 @@
         "attributes": [
           "青春",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -23092,8 +23092,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -24368,8 +24368,8 @@
           "超能力",
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "雙語"
@@ -24615,6 +24615,34 @@
     {
       "classification": {
         "attributes": [
+          "青春",
+          "勵志",
+          "競技",
+          "運動"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113087,
+      "title": "足球风云 通往未来的一球",
+      "officialTitle": "足球風雲！Goal to the Future",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/25/0000120625.JPG",
+      "japaneseTitle": "シュート！Goal to the Future",
+      "originalTitle": "シュート！Goal to the Future",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/357754",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/357754",
+      "date": "2022/07",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113087"
+    },
+    {
+      "classification": {
+        "attributes": [
           "冒險",
           "科幻"
         ],
@@ -24637,34 +24665,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113085"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "青春",
-          "勵志",
-          "運動",
-          "競技"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113087,
-      "title": "足球风云 通往未来的一球",
-      "officialTitle": "足球風雲！Goal to the Future",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/25/0000120625.JPG",
-      "japaneseTitle": "シュート！Goal to the Future",
-      "originalTitle": "シュート！Goal to the Future",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/357754",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/357754",
-      "date": "2022/07",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113087"
     },
     {
       "classification": {
@@ -24699,8 +24699,8 @@
           "校園",
           "青春",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -25263,8 +25263,8 @@
         "attributes": [
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -25540,8 +25540,8 @@
           "校園",
           "青春",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": [
@@ -25848,8 +25848,8 @@
     {
       "classification": {
         "attributes": [
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -25988,8 +25988,8 @@
         "attributes": [
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -26722,8 +26722,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -28117,8 +28117,8 @@
         "attributes": [
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -28839,8 +28839,8 @@
         "attributes": [
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -29655,8 +29655,8 @@
         "attributes": [
           "青春",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -29927,8 +29927,8 @@
       "classification": {
         "attributes": [
           "機甲",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -30468,6 +30468,33 @@
         "attributes": [
           "動作",
           "冒險",
+          "靈異神怪"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 112569,
+      "title": "怪物事变",
+      "officialTitle": "怪物事變",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000109287.JPG",
+      "japaneseTitle": "怪物事変",
+      "originalTitle": "怪物事変",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=109287",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/296941",
+      "date": "2021/01",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112569"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "冒險",
           "異世界",
           "魔法",
           "奇幻",
@@ -30492,33 +30519,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=112541"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "動作",
-          "冒險",
-          "靈異神怪"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 112569,
-      "title": "怪物事变",
-      "officialTitle": "怪物事變",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000109287.JPG",
-      "japaneseTitle": "怪物事変",
-      "originalTitle": "怪物事変",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=109287",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/296941",
-      "date": "2021/01",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112569"
     },
     {
       "classification": {
@@ -30612,8 +30612,8 @@
         "attributes": [
           "動作",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -31011,8 +31011,8 @@
         "attributes": [
           "動作",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -33253,8 +33253,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "雙語"
@@ -33783,8 +33783,8 @@
     {
       "classification": {
         "attributes": [
-          "職場",
-          "推理"
+          "推理",
+          "職場"
         ],
         "types": [],
         "audiences": []
@@ -33864,8 +33864,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -35433,8 +35433,8 @@
           "校園",
           "青春",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "雙語"
@@ -36089,6 +36089,37 @@
     {
       "classification": {
         "attributes": [
+          "動作",
+          "冒險",
+          "異世界",
+          "魔法",
+          "奇幻"
+        ],
+        "types": [
+          "電影"
+        ],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 112438,
+      "title": "Re：从零开始的异世界生活 雪之回忆",
+      "officialTitle": "Re：從零開始的異世界生活 Memory Snow",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/04/0000094804.JPG",
+      "japaneseTitle": "Re:ゼロから始める異世界生活 Memory Snow",
+      "originalTitle": "Re:ゼロから始める異世界生活 Memory Snow",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/225462",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/225462",
+      "date": "2018/10",
+      "episodes": 1,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112438"
+    },
+    {
+      "classification": {
+        "attributes": [
           "冒險",
           "奇幻",
           "血腥暴力",
@@ -36117,8 +36148,8 @@
     {
       "classification": {
         "attributes": [
-          "職場",
           "推理",
+          "職場",
           "懸疑"
         ],
         "types": [],
@@ -36140,37 +36171,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=95190"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "動作",
-          "冒險",
-          "異世界",
-          "魔法",
-          "奇幻"
-        ],
-        "types": [
-          "電影"
-        ],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 112438,
-      "title": "Re：从零开始的异世界生活 雪之回忆",
-      "officialTitle": "Re：從零開始的異世界生活 Memory Snow",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/04/0000094804.JPG",
-      "japaneseTitle": "Re:ゼロから始める異世界生活 Memory Snow",
-      "originalTitle": "Re:ゼロから始める異世界生活 Memory Snow",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/225462",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/225462",
-      "date": "2018/10",
-      "episodes": 1,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112438"
     },
     {
       "classification": {
@@ -36380,8 +36380,8 @@
           "青春",
           "勵志",
           "感人",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -37308,8 +37308,8 @@
       "classification": {
         "attributes": [
           "機甲",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -37449,8 +37449,8 @@
         "attributes": [
           "動作",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -38183,8 +38183,8 @@
         "attributes": [
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -38716,8 +38716,8 @@
           "校園",
           "青春",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -38747,8 +38747,8 @@
           "校園",
           "青春",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -39143,8 +39143,8 @@
         "attributes": [
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -39198,8 +39198,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -39226,8 +39226,8 @@
         "attributes": [
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -39250,6 +39250,32 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113342"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "冒險",
+          "奇幻"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 82306,
+      "title": "剑姬神圣谭",
+      "officialTitle": "劍姬神聖譚",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/06/0000082306.JPG",
+      "japaneseTitle": "ダンジョンに出会いを求めるのは間違っているだろうか外伝 ソード・オラトリア",
+      "originalTitle": "ダンジョンに出会いを求めるのは間違っているだろうか外伝 ソード・オラトリア",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=82306",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=82306",
+      "date": "2017/04",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=82306"
     },
     {
       "classification": {
@@ -39281,32 +39307,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=85608"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "冒險",
-          "奇幻"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 82306,
-      "title": "剑姬神圣谭",
-      "officialTitle": "劍姬神聖譚",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/06/0000082306.JPG",
-      "japaneseTitle": "ダンジョンに出会いを求めるのは間違っているだろうか外伝 ソード・オラトリア",
-      "originalTitle": "ダンジョンに出会いを求めるのは間違っているだろうか外伝 ソード・オラトリア",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=82306",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=82306",
-      "date": "2017/04",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=82306"
     },
     {
       "classification": {
@@ -39426,32 +39426,6 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "冒險"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 86598,
-      "title": "慕留人 - 火影新世代 -",
-      "officialTitle": "慕留人 - 火影新世代 -",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/98/0000086598.JPG",
-      "japaneseTitle": "BORUTO-ボルト- -NARUTO NEXT GENERATIONS-",
-      "originalTitle": "BORUTO-ボルト- -NARUTO NEXT GENERATIONS-",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=86598",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=86598",
-      "date": "2017/04",
-      "episodes": 293,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=86598"
-    },
-    {
-      "classification": {
-        "attributes": [
           "超能力",
           "校園",
           "推理",
@@ -39476,6 +39450,32 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=86183"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "冒險"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 86598,
+      "title": "慕留人 - 火影新世代 -",
+      "officialTitle": "慕留人 - 火影新世代 -",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/98/0000086598.JPG",
+      "japaneseTitle": "BORUTO-ボルト- -NARUTO NEXT GENERATIONS-",
+      "originalTitle": "BORUTO-ボルト- -NARUTO NEXT GENERATIONS-",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=86598",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=86598",
+      "date": "2017/04",
+      "episodes": 293,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=86598"
     },
     {
       "classification": {
@@ -41358,8 +41358,8 @@
     {
       "classification": {
         "attributes": [
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -41606,8 +41606,8 @@
     {
       "classification": {
         "attributes": [
-          "職場",
           "推理",
+          "職場",
           "懸疑"
         ],
         "types": [],
@@ -41726,8 +41726,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -42543,8 +42543,8 @@
           "校園",
           "青春",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -43002,8 +43002,8 @@
           "校園",
           "青春",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -43202,8 +43202,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -43321,8 +43321,8 @@
           "校園",
           "青春",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "雙語"
@@ -43640,8 +43640,8 @@
           "動作",
           "超能力",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -43979,8 +43979,8 @@
           "超能力",
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "OVA"
@@ -44346,8 +44346,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -44711,8 +44711,8 @@
     {
       "classification": {
         "attributes": [
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -44936,8 +44936,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -45555,8 +45555,8 @@
           "校園",
           "青春",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "雙語"
@@ -45585,8 +45585,8 @@
         "attributes": [
           "動作",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -45614,8 +45614,8 @@
           "動作",
           "超能力",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -46351,8 +46351,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -46767,8 +46767,8 @@
           "超能力",
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "OVA"
@@ -46828,8 +46828,8 @@
           "動作",
           "超能力",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -47028,8 +47028,8 @@
           "超能力",
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -47392,8 +47392,8 @@
         "attributes": [
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影",
@@ -48431,8 +48431,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "雙語"
@@ -48491,8 +48491,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -49015,8 +49015,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "雙語"
@@ -49047,8 +49047,8 @@
         "attributes": [
           "動作",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -49102,8 +49102,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影",
@@ -49165,8 +49165,8 @@
         "attributes": [
           "動作",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -49332,8 +49332,8 @@
       "classification": {
         "attributes": [
           "戀愛",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "OVA"
@@ -49730,8 +49730,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "雙語"
@@ -50165,8 +50165,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "雙語"
@@ -50684,8 +50684,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "雙語"
@@ -51040,8 +51040,8 @@
         "attributes": [
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影",
@@ -51071,8 +51071,8 @@
         "attributes": [
           "校園",
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影",
@@ -51129,8 +51129,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "雙語"
@@ -51271,8 +51271,8 @@
     {
       "classification": {
         "attributes": [
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -51330,8 +51330,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -51685,8 +51685,8 @@
         "attributes": [
           "動作",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "OVA"
@@ -51745,8 +51745,8 @@
         "attributes": [
           "動作",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "OVA"
@@ -51981,8 +51981,8 @@
       "classification": {
         "attributes": [
           "戀愛",
-          "職場",
-          "推理"
+          "推理",
+          "職場"
         ],
         "types": [
           "電影"
@@ -52278,8 +52278,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -52419,8 +52419,8 @@
     {
       "classification": {
         "attributes": [
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "OVA"
@@ -52509,8 +52509,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "電影"
@@ -52600,8 +52600,8 @@
         "attributes": [
           "動作",
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -52687,8 +52687,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -52864,8 +52864,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -53079,8 +53079,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "OVA"
@@ -53200,8 +53200,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [],
         "audiences": []
@@ -53499,8 +53499,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "OVA"
@@ -53834,8 +53834,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "OVA"
@@ -54013,8 +54013,8 @@
       "classification": {
         "attributes": [
           "勵志",
-          "運動",
-          "競技"
+          "競技",
+          "運動"
         ],
         "types": [
           "OVA"

@@ -1,7 +1,7 @@
 {
   "meta": {
     "checkedAt": "2026-12-21",
-    "checked": 60,
+    "checked": 9,
     "partial": true,
     "rateLimited": false,
     "pending": 35
@@ -1738,7 +1738,7 @@
       "seasonId": 46180
     },
     "ss:103646": {
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-21",
       "status": "verified",
       "seasonId": 103646
     },
@@ -2083,7 +2083,7 @@
       "seasonId": 43102
     },
     "ss:43889": {
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-21",
       "status": "verified",
       "seasonId": 43889
     },
@@ -2108,22 +2108,22 @@
       "seasonId": 43912
     },
     "ss:43907": {
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-21",
       "status": "verified",
       "seasonId": 43907
     },
     "ss:43908": {
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-21",
       "status": "verified",
       "seasonId": 43908
     },
     "ss:43909": {
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-21",
       "status": "verified",
       "seasonId": 43909
     },
     "ss:43910": {
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-21",
       "status": "verified",
       "seasonId": 43910
     },
@@ -2148,17 +2148,17 @@
       "seasonId": 37794
     },
     "ss:43904": {
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-21",
       "status": "verified",
       "seasonId": 43904
     },
     "ss:43906": {
-      "checkedAt": "2026-12-05",
+      "checkedAt": "2026-12-21",
       "status": "verified",
       "seasonId": 43906
     },
     "ss:43905": {
-      "checkedAt": "2026-12-05",
+      "checkedAt": "2026-12-21",
       "status": "verified",
       "seasonId": 43905
     },
@@ -12558,10 +12558,11 @@
       ],
       "japaneseTitle": "",
       "date": "2025-07-09",
+      "releaseDate": "2025-07-09",
       "indexShow": "已完结, 全12话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=103646",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-21",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -14921,10 +14922,11 @@
       ],
       "japaneseTitle": "",
       "date": "2018-04-01",
+      "releaseDate": "2018-04-01",
       "indexShow": "已完结, 全1话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43889",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-21",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -15155,10 +15157,11 @@
       ],
       "japaneseTitle": "",
       "date": "2019-12-04",
+      "releaseDate": "2019-12-04",
       "indexShow": "已完结, 全1话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43907",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-21",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -15214,10 +15217,11 @@
       ],
       "japaneseTitle": "",
       "date": "2019-07-09",
+      "releaseDate": "2019-07-09",
       "indexShow": "已完结, 全1话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43908",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-21",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -15273,10 +15277,11 @@
       ],
       "japaneseTitle": "",
       "date": "2020-03-27",
+      "releaseDate": "2020-03-27",
       "indexShow": "已完结, 全1话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43909",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-21",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -15332,10 +15337,11 @@
       ],
       "japaneseTitle": "",
       "date": "2020-07-09",
+      "releaseDate": "2020-07-09",
       "indexShow": "已完结, 全1话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43910",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-21",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -15599,10 +15605,11 @@
       ],
       "japaneseTitle": "",
       "date": "2019-06-07",
+      "releaseDate": "2019-06-07",
       "indexShow": "已完结, 全1话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43904",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-21",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -15642,10 +15649,11 @@
       ],
       "japaneseTitle": "",
       "date": "2020-01-01",
+      "releaseDate": "2020-01-01",
       "indexShow": "已完结, 全13话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43906",
-      "checkedAt": "2026-12-05",
+      "checkedAt": "2026-12-21",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -15685,10 +15693,11 @@
       ],
       "japaneseTitle": "",
       "date": "2019-11-08",
+      "releaseDate": "2019-11-08",
       "indexShow": "已完结, 全1话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43905",
-      "checkedAt": "2026-12-05",
+      "checkedAt": "2026-12-21",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
