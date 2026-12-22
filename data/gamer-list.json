@@ -3,8 +3,8 @@
     "source": "https://api.gamer.com.tw/anime/v1/anime_list.php",
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 70,
-    "records": 1934,
-    "lastSuccessfulRefresh": "2026-12-21T21:05:56.820Z"
+    "records": 1937,
+    "lastSuccessfulRefresh": "2026-12-22T04:37:19.343Z"
   },
   "items": [
     {
@@ -198,25 +198,6 @@
       "score": 4.6
     },
     {
-      "acgSn": 140275,
-      "animeSn": 114191,
-      "videoSn": 51872,
-      "title": "魔法騎士雷阿斯",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000140275.JPG",
-      "dateInfo": "年份：2026/10",
-      "totalEpisode": 10,
-      "popular": 119608,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
       "acgSn": 138501,
       "animeSn": 114194,
       "videoSn": 51865,
@@ -253,6 +234,25 @@
         "newArrival": false
       },
       "score": 4.7
+    },
+    {
+      "acgSn": 140275,
+      "animeSn": 114191,
+      "videoSn": 51872,
+      "title": "魔法騎士雷阿斯",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000140275.JPG",
+      "dateInfo": "年份：2026/10",
+      "totalEpisode": 10,
+      "popular": 119608,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
     },
     {
       "acgSn": 152891,
@@ -293,25 +293,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 153887,
-      "animeSn": 114183,
-      "videoSn": 51853,
-      "title": "Battle Spirits [Re] 絕界之空",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000153887.JPG",
-      "dateInfo": "年份：2026/10",
-      "totalEpisode": 10,
-      "popular": 29954,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 3.5
-    },
-    {
       "acgSn": 149516,
       "animeSn": 114186,
       "videoSn": 51844,
@@ -331,23 +312,23 @@
       "score": 4.9
     },
     {
-      "acgSn": 147753,
-      "animeSn": 114182,
-      "videoSn": 51850,
-      "title": "超巡！超條前輩",
+      "acgSn": 153887,
+      "animeSn": 114183,
+      "videoSn": 51853,
+      "title": "Battle Spirits [Re] 絕界之空",
       "favorite": false,
       "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000147753.JPG",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000153887.JPG",
       "dateInfo": "年份：2026/10",
-      "totalEpisode": 11,
-      "popular": 159032,
+      "totalEpisode": 10,
+      "popular": 29954,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.9
+      "score": 3.5
     },
     {
       "acgSn": 150438,
@@ -369,25 +350,6 @@
       "score": 4.6
     },
     {
-      "acgSn": 149687,
-      "animeSn": 114184,
-      "videoSn": 51856,
-      "title": "被放逐的作弊賦予魔術師享受隨心所欲的第二人生。",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000149687.JPG",
-      "dateInfo": "年份：2026/10",
-      "totalEpisode": 11,
-      "popular": 1603758,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
       "acgSn": 142896,
       "animeSn": 114218,
       "videoSn": 51822,
@@ -407,23 +369,42 @@
       "score": 4.7
     },
     {
-      "acgSn": 150424,
-      "animeSn": 114216,
-      "videoSn": 51806,
-      "title": "來自遠方",
+      "acgSn": 147753,
+      "animeSn": 114182,
+      "videoSn": 51850,
+      "title": "超巡！超條前輩",
       "favorite": false,
       "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000150424.JPG",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000147753.JPG",
       "dateInfo": "年份：2026/10",
-      "totalEpisode": 12,
-      "popular": 53645,
+      "totalEpisode": 11,
+      "popular": 159032,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4
+      "score": 4.9
+    },
+    {
+      "acgSn": 149687,
+      "animeSn": 114184,
+      "videoSn": 51856,
+      "title": "被放逐的作弊賦予魔術師享受隨心所欲的第二人生。",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000149687.JPG",
+      "dateInfo": "年份：2026/10",
+      "totalEpisode": 11,
+      "popular": 1603758,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
     },
     {
       "acgSn": 144986,
@@ -445,23 +426,23 @@
       "score": 5
     },
     {
-      "acgSn": 150359,
-      "animeSn": 114180,
-      "videoSn": 51816,
-      "title": "你好，身為魔女的我，被心上人委託製作迷情藥",
+      "acgSn": 150424,
+      "animeSn": 114216,
+      "videoSn": 51806,
+      "title": "來自遠方",
       "favorite": false,
       "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150359.JPG",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000150424.JPG",
       "dateInfo": "年份：2026/10",
       "totalEpisode": 12,
-      "popular": 385944,
+      "popular": 53645,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
-        "vipTime": "2100-12-31 00:00:00",
+        "vipTime": "",
         "newArrival": false
       },
-      "score": 4.9
+      "score": 4
     },
     {
       "acgSn": 150292,
@@ -481,6 +462,25 @@
         "newArrival": false
       },
       "score": 4.3
+    },
+    {
+      "acgSn": 150359,
+      "animeSn": 114180,
+      "videoSn": 51816,
+      "title": "你好，身為魔女的我，被心上人委託製作迷情藥",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150359.JPG",
+      "dateInfo": "年份：2026/10",
+      "totalEpisode": 12,
+      "popular": 385944,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "2100-12-31 00:00:00",
+        "newArrival": false
+      },
+      "score": 4.9
     },
     {
       "acgSn": 145035,
@@ -654,25 +654,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 144043,
-      "animeSn": 114204,
-      "videoSn": 51775,
-      "title": "The Anime「幻想水滸傳」",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000144043.JPG",
-      "dateInfo": "年份：2026/10",
-      "totalEpisode": 11,
-      "popular": 63149,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.2
-    },
-    {
       "acgSn": 146146,
       "animeSn": 114206,
       "videoSn": 51777,
@@ -709,6 +690,25 @@
         "newArrival": false
       },
       "score": 4.8
+    },
+    {
+      "acgSn": 144043,
+      "animeSn": 114204,
+      "videoSn": 51775,
+      "title": "The Anime「幻想水滸傳」",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000144043.JPG",
+      "dateInfo": "年份：2026/10",
+      "totalEpisode": 11,
+      "popular": 63149,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.2
     },
     {
       "acgSn": 144110,
@@ -3428,6 +3428,25 @@
       "score": 4.7
     },
     {
+      "acgSn": 141219,
+      "animeSn": 113948,
+      "videoSn": 46994,
+      "title": "靠死亡遊戲混飯吃。",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/19/0000141219.JPG",
+      "dateInfo": "年份：2026/01",
+      "totalEpisode": 12,
+      "popular": 749879,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.2
+    },
+    {
       "acgSn": 141841,
       "animeSn": 113939,
       "videoSn": 46998,
@@ -3464,25 +3483,6 @@
         "newArrival": false
       },
       "score": 4.8
-    },
-    {
-      "acgSn": 141219,
-      "animeSn": 113948,
-      "videoSn": 46994,
-      "title": "靠死亡遊戲混飯吃。",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/19/0000141219.JPG",
-      "dateInfo": "年份：2026/01",
-      "totalEpisode": 12,
-      "popular": 749879,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.2
     },
     {
       "acgSn": 143220,
@@ -14695,25 +14695,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 116223,
-      "animeSn": 113199,
-      "videoSn": 32344,
-      "title": "魔王學院的不適任者～史上最強的魔王始祖，轉生就讀子孫們的學校～第二季",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000116223.JPG",
-      "dateInfo": "年份：2023/01",
-      "totalEpisode": 24,
-      "popular": 3496321,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.6
-    },
-    {
       "acgSn": 114726,
       "animeSn": 113201,
       "videoSn": 32346,
@@ -14743,6 +14724,25 @@
       "dateInfo": "年份：2023/01",
       "totalEpisode": 13,
       "popular": 3500527,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.6
+    },
+    {
+      "acgSn": 116223,
+      "animeSn": 113199,
+      "videoSn": 32344,
+      "title": "魔王學院的不適任者～史上最強的魔王始祖，轉生就讀子孫們的學校～第二季",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000116223.JPG",
+      "dateInfo": "年份：2023/01",
+      "totalEpisode": 24,
+      "popular": 3496321,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
@@ -17445,7 +17445,7 @@
         "bilingual": false,
         "edition": "",
         "vipTime": "",
-        "newArrival": true
+        "newArrival": false
       },
       "score": 0
     },
@@ -23739,25 +23739,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 102570,
-      "animeSn": 102570,
-      "videoSn": 12078,
-      "title": "魔法水果籃",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000102570.JPG",
-      "dateInfo": "年份：2019/04",
-      "totalEpisode": 25,
-      "popular": 3245828,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
       "acgSn": 100813,
       "animeSn": 100813,
       "videoSn": 12081,
@@ -23794,6 +23775,25 @@
         "newArrival": false
       },
       "score": 4.8
+    },
+    {
+      "acgSn": 102570,
+      "animeSn": 102570,
+      "videoSn": 12078,
+      "title": "魔法水果籃",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000102570.JPG",
+      "dateInfo": "年份：2019/04",
+      "totalEpisode": 25,
+      "popular": 3245828,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
     },
     {
       "acgSn": 104350,
@@ -24722,7 +24722,7 @@
         "bilingual": true,
         "edition": "",
         "vipTime": "",
-        "newArrival": true
+        "newArrival": false
       },
       "score": 4.9
     },
@@ -29933,23 +29933,23 @@
       "score": 4.7
     },
     {
-      "acgSn": 68499,
-      "animeSn": 68499,
-      "videoSn": 9437,
-      "title": "月刊少女野崎同學",
+      "acgSn": 67203,
+      "animeSn": 67203,
+      "videoSn": 7870,
+      "title": "斬！赤紅之瞳",
       "favorite": false,
       "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/99/0000068499.JPG",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/03/0000067203.JPG",
       "dateInfo": "年份：2014/07",
-      "totalEpisode": 12,
-      "popular": 2474600,
+      "totalEpisode": 24,
+      "popular": 3201157,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.9
+      "score": 4.7
     },
     {
       "acgSn": 68520,
@@ -29971,23 +29971,23 @@
       "score": 4.5
     },
     {
-      "acgSn": 67203,
-      "animeSn": 67203,
-      "videoSn": 7870,
-      "title": "斬！赤紅之瞳",
+      "acgSn": 68499,
+      "animeSn": 68499,
+      "videoSn": 9437,
+      "title": "月刊少女野崎同學",
       "favorite": false,
       "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/03/0000067203.JPG",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/99/0000068499.JPG",
       "dateInfo": "年份：2014/07",
-      "totalEpisode": 24,
-      "popular": 3201157,
+      "totalEpisode": 12,
+      "popular": 2474600,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.7
+      "score": 4.9
     },
     {
       "acgSn": 66635,
@@ -35671,6 +35671,25 @@
       "score": 0
     },
     {
+      "acgSn": 32239,
+      "animeSn": 114266,
+      "videoSn": 53514,
+      "title": "電影 哆啦A夢 大雄的南海大冒險",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/39/0000032239.JPG?v=1797908441",
+      "dateInfo": "年份：1998/03",
+      "totalEpisode": 1,
+      "popular": 0,
+      "highlightTag": {
+        "bilingual": true,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": true
+      },
+      "score": 0
+    },
+    {
       "acgSn": 120051,
       "animeSn": 112888,
       "videoSn": 25888,
@@ -35762,6 +35781,25 @@
         "edition": "",
         "vipTime": "",
         "newArrival": false
+      },
+      "score": 0
+    },
+    {
+      "acgSn": 32243,
+      "animeSn": 114265,
+      "videoSn": 53511,
+      "title": "電影 哆啦A夢 大雄的發條城歷險記",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000032243.JPG?v=1797908399",
+      "dateInfo": "年份：1997/03",
+      "totalEpisode": 1,
+      "popular": 0,
+      "highlightTag": {
+        "bilingual": true,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": true
       },
       "score": 0
     },
@@ -35878,6 +35916,25 @@
         "newArrival": false
       },
       "score": 3.5
+    },
+    {
+      "acgSn": 32245,
+      "animeSn": 114264,
+      "videoSn": 53509,
+      "title": "電影 哆啦A夢 大雄與銀河超特快列車",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/45/0000032245.JPG?v=1797908332",
+      "dateInfo": "年份：1996/03",
+      "totalEpisode": 1,
+      "popular": 0,
+      "highlightTag": {
+        "bilingual": true,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": true
+      },
+      "score": 0
     },
     {
       "acgSn": 16478,

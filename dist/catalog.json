@@ -33,7 +33,7 @@
           "complete": true
         }
       ],
-      "uniqueIds": 373,
+      "uniqueIds": 371,
       "sitemapIds": 5173,
       "lateIds": 0,
       "metadataChecked": 5015,
@@ -47,8 +47,8 @@
       "candidate-unavailable": 2,
       "domestic-edition": 5
     },
-    "lastSuccessfulRefresh": "2026-12-21T21:23:20.444Z",
-    "lastRefreshAttempt": "2026-12-21T21:23:20.444Z",
+    "lastSuccessfulRefresh": "2026-12-22T04:41:46.038Z",
+    "lastRefreshAttempt": "2026-12-22T04:41:46.038Z",
     "refreshStatus": "updated",
     "cachedSources": []
   },
@@ -190711,9 +190711,7 @@
         "code": "confirmed",
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-22",
-        "candidateIds": [
-          401185
-        ],
+        "candidateIds": [],
         "preview": true
       },
       "mappingEvidence": {

@@ -1,7 +1,7 @@
 {
   "meta": {
     "checkedAt": "2026-12-22",
-    "checked": 60,
+    "checked": 1,
     "partial": true,
     "rateLimited": false,
     "pending": 35
@@ -3411,6 +3411,11 @@
       "checkedAt": "2026-12-18",
       "status": "verified",
       "seasonId": 396182
+    },
+    "ss:391666": {
+      "checkedAt": "2026-12-22",
+      "status": "verified",
+      "seasonId": 391666
     }
   },
   "items": [
@@ -17572,6 +17577,50 @@
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": []
+    },
+    {
+      "id": 391666,
+      "mediaId": 556607332,
+      "title": "变形金刚：领袖之证 第二季",
+      "cover": "https://i0.hdslb.com/bfs/bangumi/image/34ea7243befb3424acc3c31dae5e9bd1a7c5f831.jpg",
+      "type": 1,
+      "areas": [
+        {
+          "id": 3,
+          "name": "美国"
+        }
+      ],
+      "japaneseTitle": "",
+      "date": "2012-02-18",
+      "releaseDate": "2012-02-18",
+      "indexShow": "已完结, 全26话",
+      "historical": true,
+      "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=391666",
+      "checkedAt": "2026-12-22",
+      "verification": "official-simple-season",
+      "episodeIds": [],
+      "seasons": [
+        {
+          "id": 391664,
+          "title": "第一季"
+        },
+        {
+          "id": 6179,
+          "title": "第一季 中文配音"
+        },
+        {
+          "id": 391666,
+          "title": "第二季"
+        },
+        {
+          "id": 6180,
+          "title": "第二季 中文配音"
+        },
+        {
+          "id": 6181,
+          "title": "第三季 中文配音"
+        }
+      ]
     }
   ]
 }

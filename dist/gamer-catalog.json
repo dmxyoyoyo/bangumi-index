@@ -3,16 +3,16 @@
     "source": "https://api.gamer.com.tw/anime/v1/anime_list.php",
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 70,
-    "records": 1934,
-    "lastSuccessfulRefresh": "2026-12-21T21:05:56.820Z",
+    "records": 1937,
+    "lastSuccessfulRefresh": "2026-12-22T04:37:19.343Z",
     "titleNote": "主标题优先精确匹配的 Bangumi 中文名，其余使用动画疯官方译名并转换为简体；下方保留官方繁体名，日文原名来自巴哈姆特 ACG 资料或 Bangumi 精确匹配，保留原文写法并支持检索。非日本作品展示其原文名称；资料不足时显示日文原名待核实。"
   },
   "items": [
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "競技"
         ],
         "types": [],
@@ -230,8 +230,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [],
         "audiences": []
@@ -286,37 +286,6 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "冒險",
-          "異世界",
-          "魔法",
-          "奇幻",
-          "機甲",
-          "勵志"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114191,
-      "title": "魔法骑士雷阿斯",
-      "officialTitle": "魔法騎士雷阿斯",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000140275.JPG",
-      "japaneseTitle": "魔法騎士レイアース 新作",
-      "originalTitle": "魔法騎士レイアース 新作",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=140275",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114191",
-      "date": "2026/10",
-      "episodes": 10,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114191"
-    },
-    {
-      "classification": {
-        "attributes": [
           "冒險",
           "異世界",
           "魔法",
@@ -347,8 +316,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "奇幻",
           "超能力",
+          "奇幻",
           "戀愛",
           "推理"
         ],
@@ -371,6 +340,37 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114189"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "冒險",
+          "異世界",
+          "魔法",
+          "機甲",
+          "奇幻",
+          "勵志"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114191,
+      "title": "魔法骑士雷阿斯",
+      "officialTitle": "魔法騎士雷阿斯",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000140275.JPG",
+      "japaneseTitle": "魔法騎士レイアース 新作",
+      "originalTitle": "魔法騎士レイアース 新作",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=140275",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114191",
+      "date": "2026/10",
+      "episodes": 10,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114191"
     },
     {
       "classification": {
@@ -434,33 +434,6 @@
     {
       "classification": {
         "attributes": [
-          "奇幻",
-          "競技",
-          "歷史"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114183,
-      "title": "Battle Spirits [Re] 绝界之空",
-      "officialTitle": "Battle Spirits [Re] 絕界之空",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000153887.JPG",
-      "japaneseTitle": "Battle Spirits [Re] 絶界の空",
-      "originalTitle": "Battle Spirits [Re] 絶界の空",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153887",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114183",
-      "date": "2026/10",
-      "episodes": 10,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114183"
-    },
-    {
-      "classification": {
-        "attributes": [
           "動作",
           "冒險",
           "異世界",
@@ -490,29 +463,29 @@
     {
       "classification": {
         "attributes": [
-          "超能力",
-          "喜劇",
-          "職場"
+          "奇幻",
+          "競技",
+          "歷史"
         ],
         "types": [],
         "audiences": []
       },
       "contentType": "animation",
-      "id": 114182,
-      "title": "超巡！超条前辈",
-      "officialTitle": "超巡！超條前輩",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000147753.JPG",
-      "japaneseTitle": "超巡！超条先輩",
-      "originalTitle": "超巡！超条先輩",
+      "id": 114183,
+      "title": "Battle Spirits [Re] 绝界之空",
+      "officialTitle": "Battle Spirits [Re] 絕界之空",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000153887.JPG",
+      "japaneseTitle": "Battle Spirits [Re] 絶界の空",
+      "originalTitle": "Battle Spirits [Re] 絶界の空",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147753",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153887",
       "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114182",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114183",
       "date": "2026/10",
-      "episodes": 11,
+      "episodes": 10,
       "bilingual": false,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114182"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114183"
     },
     {
       "classification": {
@@ -549,6 +522,62 @@
           "冒險",
           "魔法",
           "奇幻",
+          "黑暗"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114218,
+      "title": "魔法少女育成计划 restart",
+      "officialTitle": "魔法少女育成計畫 restart",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/96/0000142896.JPG",
+      "japaneseTitle": "魔法少女育成計画 restart",
+      "originalTitle": "魔法少女育成計画 restart",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=142896",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114218",
+      "date": "2026/10",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114218"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "超能力",
+          "喜劇",
+          "職場"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114182,
+      "title": "超巡！超条前辈",
+      "officialTitle": "超巡！超條前輩",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000147753.JPG",
+      "japaneseTitle": "超巡！超条先輩",
+      "originalTitle": "超巡！超条先輩",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147753",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114182",
+      "date": "2026/10",
+      "episodes": 11,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114182"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "冒險",
+          "魔法",
+          "奇幻",
           "喜劇",
           "勵志"
         ],
@@ -575,31 +604,29 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "冒險",
-          "魔法",
-          "奇幻",
-          "黑暗"
+          "校園",
+          "喜劇",
+          "青春"
         ],
         "types": [],
         "audiences": []
       },
       "contentType": "animation",
-      "id": 114218,
-      "title": "魔法少女育成计划 restart",
-      "officialTitle": "魔法少女育成計畫 restart",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/96/0000142896.JPG",
-      "japaneseTitle": "魔法少女育成計画 restart",
-      "originalTitle": "魔法少女育成計画 restart",
+      "id": 114209,
+      "title": "学生会也有洞！",
+      "officialTitle": "學生會也有洞！",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144986.JPG",
+      "japaneseTitle": "生徒会にも穴はある！",
+      "originalTitle": "生徒会にも穴はある！",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=142896",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114218",
+      "originalSourceUrl": "https://bgm.tv/subject/554779",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/554779",
       "date": "2026/10",
-      "episodes": 12,
+      "episodes": 11,
       "bilingual": false,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114218"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114209"
     },
     {
       "classification": {
@@ -632,29 +659,30 @@
     {
       "classification": {
         "attributes": [
-          "校園",
-          "喜劇",
-          "青春"
+          "冒險",
+          "異世界",
+          "奇幻",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
       },
       "contentType": "animation",
-      "id": 114209,
-      "title": "学生会也有洞！",
-      "officialTitle": "學生會也有洞！",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144986.JPG",
-      "japaneseTitle": "生徒会にも穴はある！",
-      "originalTitle": "生徒会にも穴はある！",
+      "id": 114181,
+      "title": "转生哥布林有问题吗？",
+      "officialTitle": "轉生哥布林有問題嗎？",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/92/0000150292.JPG",
+      "japaneseTitle": "転生ゴブリンだけど質問ある？",
+      "originalTitle": "転生ゴブリンだけど質問ある？",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/554779",
+      "originalSourceUrl": "https://bgm.tv/subject/634587",
       "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/554779",
+      "nameSourceUrl": "https://bgm.tv/subject/634587",
       "date": "2026/10",
-      "episodes": 11,
+      "episodes": 12,
       "bilingual": false,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114209"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114181"
     },
     {
       "classification": {
@@ -683,34 +711,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114180"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "冒險",
-          "異世界",
-          "奇幻",
-          "喜劇"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114181,
-      "title": "转生哥布林有问题吗？",
-      "officialTitle": "轉生哥布林有問題嗎？",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/92/0000150292.JPG",
-      "japaneseTitle": "転生ゴブリンだけど質問ある？",
-      "originalTitle": "転生ゴブリンだけど質問ある？",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/634587",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/634587",
-      "date": "2026/10",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114181"
     },
     {
       "classification": {
@@ -829,8 +829,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [],
         "audiences": []
@@ -967,33 +967,6 @@
     {
       "classification": {
         "attributes": [
-          "冒險",
-          "奇幻",
-          "戰爭"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114204,
-      "title": "The Anime「幻想水浒传」",
-      "officialTitle": "The Anime「幻想水滸傳」",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000144043.JPG",
-      "japaneseTitle": "幻想水滸伝",
-      "originalTitle": "幻想水滸伝",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144043",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114204",
-      "date": "2026/10",
-      "episodes": 11,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114204"
-    },
-    {
-      "classification": {
-        "attributes": [
           "動作",
           "冒險",
           "奇幻"
@@ -1045,6 +1018,33 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114201"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "冒險",
+          "奇幻",
+          "戰爭"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114204,
+      "title": "The Anime「幻想水浒传」",
+      "officialTitle": "The Anime「幻想水滸傳」",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000144043.JPG",
+      "japaneseTitle": "幻想水滸伝",
+      "originalTitle": "幻想水滸伝",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144043",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114204",
+      "date": "2026/10",
+      "episodes": 11,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114204"
     },
     {
       "classification": {
@@ -1874,8 +1874,8 @@
           "異世界",
           "奇幻",
           "喜劇",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -2234,8 +2234,8 @@
     {
       "classification": {
         "attributes": [
-          "奇幻",
           "超能力",
+          "奇幻",
           "校園",
           "懸疑"
         ],
@@ -2824,8 +2824,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -3019,8 +3019,8 @@
       "classification": {
         "attributes": [
           "料理",
-          "推理",
-          "職場"
+          "職場",
+          "推理"
         ],
         "types": [],
         "audiences": []
@@ -3474,8 +3474,8 @@
         "attributes": [
           "異世界",
           "魔法",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -3736,8 +3736,8 @@
         "attributes": [
           "喜劇",
           "溫馨",
-          "料理",
           "悠閒",
+          "料理",
           "靈異神怪"
         ],
         "types": [],
@@ -3792,8 +3792,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
+          "奇幻",
           "血腥暴力",
           "靈異神怪"
         ],
@@ -4030,8 +4030,8 @@
           "動作",
           "冒險",
           "超能力",
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [],
         "audiences": []
@@ -4247,8 +4247,8 @@
     {
       "classification": {
         "attributes": [
-          "奇幻",
           "超能力",
+          "奇幻",
           "溫馨",
           "感人"
         ],
@@ -4277,8 +4277,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "奇幻",
-          "超能力"
+          "超能力",
+          "奇幻"
         ],
         "types": [],
         "audiences": []
@@ -4878,8 +4878,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
+          "奇幻",
           "校園",
           "血腥暴力",
           "靈異神怪"
@@ -4967,8 +4967,8 @@
           "奇幻",
           "戀愛",
           "溫馨",
-          "推理",
-          "職場"
+          "職場",
+          "推理"
         ],
         "types": [],
         "audiences": []
@@ -5022,8 +5022,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
+          "奇幻",
           "喜劇"
         ],
         "types": [],
@@ -5106,6 +5106,35 @@
     {
       "classification": {
         "attributes": [
+          "動作",
+          "競技",
+          "推理",
+          "懸疑",
+          "黑暗"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113948,
+      "title": "靠死亡游戏混饭吃。",
+      "officialTitle": "靠死亡遊戲混飯吃。",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/19/0000141219.JPG",
+      "japaneseTitle": "死亡遊戯で飯を食う。",
+      "originalTitle": "死亡遊戯で飯を食う。",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/510753",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/510753",
+      "date": "2026/01",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113948"
+    },
+    {
+      "classification": {
+        "attributes": [
           "冒險",
           "異世界",
           "奇幻",
@@ -5160,35 +5189,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113984"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "動作",
-          "競技",
-          "推理",
-          "懸疑",
-          "黑暗"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113948,
-      "title": "靠死亡游戏混饭吃。",
-      "officialTitle": "靠死亡遊戲混飯吃。",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/19/0000141219.JPG",
-      "japaneseTitle": "死亡遊戯で飯を食う。",
-      "originalTitle": "死亡遊戯で飯を食う。",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/510753",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/510753",
-      "date": "2026/01",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113948"
     },
     {
       "classification": {
@@ -5450,8 +5450,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": []
@@ -6648,8 +6648,8 @@
     {
       "classification": {
         "attributes": [
-          "料理",
           "悠閒",
+          "料理",
           "職場"
         ],
         "types": [],
@@ -7524,8 +7524,8 @@
     {
       "classification": {
         "attributes": [
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -7803,8 +7803,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -7831,8 +7831,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
+          "奇幻",
           "黑暗"
         ],
         "types": [],
@@ -8360,8 +8360,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "奇幻",
           "超能力",
+          "奇幻",
           "戀愛"
         ],
         "types": [],
@@ -8504,9 +8504,9 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
           "科幻",
+          "奇幻",
           "喜劇",
           "戀愛",
           "青春",
@@ -8597,8 +8597,8 @@
         "attributes": [
           "動作",
           "異世界",
-          "機甲",
           "科幻",
+          "機甲",
           "時間穿越"
         ],
         "types": [],
@@ -8913,8 +8913,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
+          "奇幻",
           "校園",
           "血腥暴力",
           "靈異神怪"
@@ -9120,8 +9120,8 @@
           "校園",
           "青春",
           "溫馨",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -9784,8 +9784,8 @@
         "attributes": [
           "勵志",
           "溫馨",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": [
@@ -10208,8 +10208,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "機甲",
           "科幻",
+          "機甲",
           "喜劇"
         ],
         "types": [],
@@ -10468,8 +10468,8 @@
           "動作",
           "冒險",
           "異世界",
-          "奇幻",
           "機甲",
+          "奇幻",
           "喜劇",
           "特攝"
         ],
@@ -10585,8 +10585,8 @@
           "奇幻",
           "喜劇",
           "戀愛",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -10756,8 +10756,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "科幻",
+          "奇幻",
           "勵志"
         ],
         "types": [],
@@ -11087,8 +11087,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "機甲",
           "科幻",
+          "機甲",
           "悠閒",
           "懸疑"
         ],
@@ -11170,8 +11170,8 @@
     {
       "classification": {
         "attributes": [
-          "推理",
           "職場",
+          "推理",
           "懸疑"
         ],
         "types": [],
@@ -11547,8 +11547,8 @@
         "attributes": [
           "動作",
           "魔法",
-          "奇幻",
           "科幻",
+          "奇幻",
           "職場"
         ],
         "types": [],
@@ -11854,8 +11854,8 @@
         "attributes": [
           "溫馨",
           "悠閒",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": []
@@ -12160,8 +12160,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [],
         "audiences": []
@@ -12267,9 +12267,9 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
           "科幻",
+          "奇幻",
           "喜劇",
           "戀愛",
           "青春",
@@ -13117,8 +13117,8 @@
     {
       "classification": {
         "attributes": [
-          "奇幻",
           "超能力",
+          "奇幻",
           "喜劇"
         ],
         "types": [],
@@ -14703,8 +14703,8 @@
           "戀愛",
           "溫馨",
           "悠閒",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": []
@@ -14759,8 +14759,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [
           "雙語"
@@ -14791,8 +14791,8 @@
         "attributes": [
           "冒險",
           "魔法",
-          "奇幻",
           "科幻",
+          "奇幻",
           "校園"
         ],
         "types": [],
@@ -15158,8 +15158,8 @@
           "科幻",
           "喜劇",
           "戀愛",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -15212,8 +15212,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": [
@@ -15466,8 +15466,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [
@@ -15522,8 +15522,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "奇幻",
           "科幻",
+          "奇幻",
           "靈異神怪"
         ],
         "types": [],
@@ -15770,8 +15770,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "勵志",
           "戰爭"
         ],
@@ -15799,8 +15799,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "機甲",
           "科幻",
+          "機甲",
           "特攝"
         ],
         "types": [],
@@ -16527,8 +16527,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
+          "奇幻",
           "喜劇"
         ],
         "types": [],
@@ -16700,8 +16700,8 @@
         "attributes": [
           "校園",
           "溫馨",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [
           "電影",
@@ -17454,8 +17454,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "超能力",
+          "奇幻",
           "血腥暴力"
         ],
         "types": [
@@ -17484,8 +17484,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": [
@@ -17815,8 +17815,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "職場"
         ],
         "types": [],
@@ -18605,8 +18605,8 @@
           "奇幻",
           "喜劇",
           "勵志",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": []
@@ -19104,8 +19104,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "奇幻",
           "超能力",
+          "奇幻",
           "校園",
           "血腥暴力",
           "靈異神怪"
@@ -19379,8 +19379,8 @@
     {
       "classification": {
         "attributes": [
-          "奇幻",
           "超能力",
+          "奇幻",
           "靈異神怪"
         ],
         "types": [],
@@ -20199,8 +20199,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "校園",
           "戰爭"
         ],
@@ -20641,8 +20641,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "科幻",
+          "奇幻",
           "勵志"
         ],
         "types": [],
@@ -20724,8 +20724,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "奇幻",
-          "超能力"
+          "超能力",
+          "奇幻"
         ],
         "types": [],
         "audiences": []
@@ -20860,8 +20860,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "喜劇"
         ],
         "types": [],
@@ -21756,8 +21756,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "機甲",
           "科幻",
+          "機甲",
           "黑暗"
         ],
         "types": [],
@@ -21837,34 +21837,6 @@
     {
       "classification": {
         "attributes": [
-          "冒險",
-          "魔法",
-          "奇幻",
-          "校園"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113199,
-      "title": "魔王学院的不适任者～史上最强的魔王始祖，转生就读子孙们的学校～第二季",
-      "officialTitle": "魔王學院的不適任者～史上最強的魔王始祖，轉生就讀子孫們的學校～第二季",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000116223.JPG",
-      "japaneseTitle": "魔王学院の不適合者 ～史上最強の魔王の始祖、転生して子孫たちの学校へ通う～ Ⅱ",
-      "originalTitle": "魔王学院の不適合者 ～史上最強の魔王の始祖、転生して子孫たちの学校へ通う～ Ⅱ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/330054",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113199",
-      "date": "2023/01",
-      "episodes": 24,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113199"
-    },
-    {
-      "classification": {
-        "attributes": [
           "超能力",
           "推理",
           "靈異神怪"
@@ -21914,6 +21886,34 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113220"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "冒險",
+          "魔法",
+          "奇幻",
+          "校園"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113199,
+      "title": "魔王学院的不适任者～史上最强的魔王始祖，转生就读子孙们的学校～第二季",
+      "officialTitle": "魔王學院的不適任者～史上最強的魔王始祖，轉生就讀子孫們的學校～第二季",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000116223.JPG",
+      "japaneseTitle": "魔王学院の不適合者 ～史上最強の魔王の始祖、転生して子孫たちの学校へ通う～ Ⅱ",
+      "originalTitle": "魔王学院の不適合者 ～史上最強の魔王の始祖、転生して子孫たちの学校へ通う～ Ⅱ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/330054",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113199",
+      "date": "2023/01",
+      "episodes": 24,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113199"
     },
     {
       "classification": {
@@ -22107,8 +22107,8 @@
         "attributes": [
           "異世界",
           "魔法",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -22777,8 +22777,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [
           "電影",
@@ -23269,8 +23269,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戀愛"
         ],
         "types": [],
@@ -23633,8 +23633,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "校園",
           "戰爭"
         ],
@@ -23974,8 +23974,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "科幻",
+          "奇幻",
           "勵志"
         ],
         "types": [],
@@ -24558,8 +24558,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "奇幻",
           "科幻",
+          "奇幻",
           "喜劇",
           "戀愛"
         ],
@@ -24780,8 +24780,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [
           "電影"
@@ -25736,8 +25736,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "料理",
           "悠閒",
+          "料理",
           "親情",
           "職場"
         ],
@@ -27159,8 +27159,8 @@
       "classification": {
         "attributes": [
           "魔法",
-          "奇幻",
           "科幻",
+          "奇幻",
           "校園"
         ],
         "types": [],
@@ -27456,8 +27456,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [
           "電影",
@@ -27594,8 +27594,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [],
         "audiences": []
@@ -27785,8 +27785,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戀愛"
         ],
         "types": [],
@@ -28143,8 +28143,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "喜劇"
         ],
         "types": [
@@ -28917,8 +28917,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "奇幻",
           "超能力",
+          "奇幻",
           "戀愛",
           "推理"
         ],
@@ -28973,8 +28973,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [],
         "audiences": []
@@ -29543,8 +29543,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [],
@@ -30407,8 +30407,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "科幻",
+          "奇幻",
           "勵志"
         ],
         "types": [],
@@ -30806,8 +30806,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": [
@@ -31889,8 +31889,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "奇幻",
           "超能力",
+          "奇幻",
           "校園",
           "血腥暴力",
           "靈異神怪"
@@ -32704,8 +32704,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [
           "雙語"
@@ -33755,8 +33755,8 @@
     {
       "classification": {
         "attributes": [
-          "推理",
-          "職場"
+          "職場",
+          "推理"
         ],
         "types": [],
         "audiences": []
@@ -34179,8 +34179,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [
           "雙語"
@@ -34864,8 +34864,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "科幻",
+          "奇幻",
           "勵志"
         ],
         "types": [],
@@ -35288,35 +35288,6 @@
     {
       "classification": {
         "attributes": [
-          "奇幻",
-          "校園",
-          "戀愛",
-          "溫馨",
-          "親情"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 102570,
-      "title": "魔法水果篮",
-      "officialTitle": "魔法水果籃",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000102570.JPG",
-      "japaneseTitle": "フルーツバスケット 1st Season",
-      "originalTitle": "フルーツバスケット 1st Season",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=102570",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=102570",
-      "date": "2019/04",
-      "episodes": 25,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=102570"
-    },
-    {
-      "classification": {
-        "attributes": [
           "校園",
           "喜劇"
         ],
@@ -35367,6 +35338,35 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=102841"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "奇幻",
+          "校園",
+          "戀愛",
+          "溫馨",
+          "親情"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 102570,
+      "title": "魔法水果篮",
+      "officialTitle": "魔法水果籃",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000102570.JPG",
+      "japaneseTitle": "フルーツバスケット 1st Season",
+      "originalTitle": "フルーツバスケット 1st Season",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=102570",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=102570",
+      "date": "2019/04",
+      "episodes": 25,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=102570"
     },
     {
       "classification": {
@@ -36061,8 +36061,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [],
         "audiences": []
@@ -36146,8 +36146,8 @@
     {
       "classification": {
         "attributes": [
-          "推理",
           "職場",
+          "推理",
           "懸疑"
         ],
         "types": [],
@@ -36176,8 +36176,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [
           "雙語"
@@ -36232,9 +36232,9 @@
         "attributes": [
           "冒險",
           "魔法",
-          "奇幻",
           "超能力",
           "科幻",
+          "奇幻",
           "校園"
         ],
         "types": [],
@@ -36262,8 +36262,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
-          "超能力"
+          "超能力",
+          "奇幻"
         ],
         "types": [],
         "audiences": []
@@ -37594,8 +37594,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [
           "電影"
@@ -38011,8 +38011,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "料理",
-          "悠閒"
+          "悠閒",
+          "料理"
         ],
         "types": [],
         "audiences": [
@@ -38381,8 +38381,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
           "科幻",
+          "奇幻",
           "勵志"
         ],
         "types": [],
@@ -39586,8 +39586,8 @@
     {
       "classification": {
         "attributes": [
-          "奇幻",
           "超能力",
+          "奇幻",
           "溫馨",
           "親情"
         ],
@@ -39798,8 +39798,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [
           "電影",
@@ -40466,8 +40466,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "勵志",
           "戰爭"
         ],
@@ -41074,8 +41074,8 @@
         "attributes": [
           "溫馨",
           "料理",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": [
@@ -41159,8 +41159,8 @@
     {
       "classification": {
         "attributes": [
-          "奇幻",
           "超能力",
+          "奇幻",
           "戀愛"
         ],
         "types": [],
@@ -41604,8 +41604,8 @@
     {
       "classification": {
         "attributes": [
-          "推理",
           "職場",
+          "推理",
           "懸疑"
         ],
         "types": [],
@@ -41633,8 +41633,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
-          "超能力"
+          "超能力",
+          "奇幻"
         ],
         "types": [],
         "audiences": []
@@ -42284,8 +42284,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "勵志",
           "戰爭"
         ],
@@ -42429,8 +42429,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "喜劇",
           "戰爭"
         ],
@@ -43719,8 +43719,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
-          "超能力"
+          "超能力",
+          "奇幻"
         ],
         "types": [],
         "audiences": []
@@ -44542,30 +44542,30 @@
     {
       "classification": {
         "attributes": [
-          "校園",
-          "喜劇",
-          "戀愛",
-          "職場"
+          "動作",
+          "冒險",
+          "奇幻",
+          "血腥暴力"
         ],
         "types": [],
         "audiences": []
       },
       "contentType": "animation",
-      "id": 68499,
-      "title": "月刊少女野崎君",
-      "officialTitle": "月刊少女野崎同學",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/99/0000068499.JPG",
-      "japaneseTitle": "月刊少女野崎くん",
-      "originalTitle": "月刊少女野崎くん",
+      "id": 67203,
+      "title": "斩·赤红之瞳！",
+      "officialTitle": "斬！赤紅之瞳",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/03/0000067203.JPG",
+      "japaneseTitle": "アカメが斬る!",
+      "originalTitle": "アカメが斬る!",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/100449",
+      "originalSourceUrl": "https://bgm.tv/subject/94244",
       "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/100449",
+      "nameSourceUrl": "https://bgm.tv/subject/94244",
       "date": "2014/07",
-      "episodes": 12,
+      "episodes": 24,
       "bilingual": false,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=68499"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=67203"
     },
     {
       "classification": {
@@ -44597,30 +44597,30 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "冒險",
-          "奇幻",
-          "血腥暴力"
+          "校園",
+          "喜劇",
+          "戀愛",
+          "職場"
         ],
         "types": [],
         "audiences": []
       },
       "contentType": "animation",
-      "id": 67203,
-      "title": "斩·赤红之瞳！",
-      "officialTitle": "斬！赤紅之瞳",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/03/0000067203.JPG",
-      "japaneseTitle": "アカメが斬る!",
-      "originalTitle": "アカメが斬る!",
+      "id": 68499,
+      "title": "月刊少女野崎君",
+      "officialTitle": "月刊少女野崎同學",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/99/0000068499.JPG",
+      "japaneseTitle": "月刊少女野崎くん",
+      "originalTitle": "月刊少女野崎くん",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/94244",
+      "originalSourceUrl": "https://bgm.tv/subject/100449",
       "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/94244",
+      "nameSourceUrl": "https://bgm.tv/subject/100449",
       "date": "2014/07",
-      "episodes": 24,
+      "episodes": 12,
       "bilingual": false,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=67203"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=68499"
     },
     {
       "classification": {
@@ -44628,8 +44628,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [
           "雙語"
@@ -44989,8 +44989,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
-          "超能力"
+          "超能力",
+          "奇幻"
         ],
         "types": [],
         "audiences": []
@@ -45350,8 +45350,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [],
         "audiences": []
@@ -46004,9 +46004,9 @@
         "attributes": [
           "冒險",
           "魔法",
-          "奇幻",
           "超能力",
           "科幻",
+          "奇幻",
           "校園"
         ],
         "types": [],
@@ -46177,9 +46177,9 @@
         "attributes": [
           "冒險",
           "魔法",
-          "奇幻",
           "超能力",
           "科幻",
+          "奇幻",
           "校園"
         ],
         "types": [
@@ -46465,8 +46465,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "奇幻",
-          "超能力"
+          "超能力",
+          "奇幻"
         ],
         "types": [],
         "audiences": []
@@ -46645,8 +46645,8 @@
           "動作",
           "冒險",
           "魔法",
-          "奇幻",
-          "科幻"
+          "科幻",
+          "奇幻"
         ],
         "types": [
           "雙語"
@@ -47080,8 +47080,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [],
@@ -48000,9 +48000,9 @@
         "attributes": [
           "冒險",
           "魔法",
-          "奇幻",
           "超能力",
           "科幻",
+          "奇幻",
           "校園"
         ],
         "types": [],
@@ -48317,8 +48317,8 @@
           "冒險",
           "戀愛",
           "勵志",
-          "親情",
           "感人",
+          "親情",
           "時間穿越"
         ],
         "types": [
@@ -48691,9 +48691,9 @@
         "attributes": [
           "冒險",
           "魔法",
-          "奇幻",
           "超能力",
           "科幻",
+          "奇幻",
           "校園"
         ],
         "types": [],
@@ -48778,8 +48778,8 @@
     {
       "classification": {
         "attributes": [
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": []
@@ -48805,8 +48805,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "機甲",
           "科幻",
+          "機甲",
           "勵志",
           "戰爭"
         ],
@@ -49189,8 +49189,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [],
@@ -49218,9 +49218,9 @@
         "attributes": [
           "冒險",
           "魔法",
-          "奇幻",
           "超能力",
           "科幻",
+          "奇幻",
           "校園"
         ],
         "types": [],
@@ -49385,8 +49385,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": []
@@ -49439,8 +49439,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "機甲",
           "科幻",
+          "機甲",
           "勵志",
           "戰爭"
         ],
@@ -49584,8 +49584,8 @@
       "classification": {
         "attributes": [
           "超能力",
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭",
           "黑暗"
         ],
@@ -49758,8 +49758,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [],
@@ -50045,8 +50045,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [
           "電影"
@@ -50105,8 +50105,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "機甲",
           "科幻",
+          "機甲",
           "勵志",
           "戰爭"
         ],
@@ -50278,8 +50278,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "奇幻",
-          "超能力"
+          "超能力",
+          "奇幻"
         ],
         "types": [
           "雙語"
@@ -50307,8 +50307,8 @@
       "classification": {
         "attributes": [
           "超能力",
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭",
           "黑暗"
         ],
@@ -51979,8 +51979,8 @@
       "classification": {
         "attributes": [
           "戀愛",
-          "推理",
-          "職場"
+          "職場",
+          "推理"
         ],
         "types": [
           "電影"
@@ -52038,8 +52038,8 @@
           "冒險",
           "喜劇",
           "勵志",
-          "親情",
           "感人",
+          "親情",
           "時間穿越",
           "歷史",
           "戰爭"
@@ -52389,8 +52389,8 @@
           "冒險",
           "喜劇",
           "勵志",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [
           "電影"
@@ -53286,6 +53286,37 @@
     {
       "classification": {
         "attributes": [
+          "冒險",
+          "奇幻"
+        ],
+        "types": [
+          "電影",
+          "雙語"
+        ],
+        "audiences": [
+          "闔家觀賞"
+        ]
+      },
+      "contentType": "animation",
+      "id": 114266,
+      "title": "电影 哆啦A梦 大雄的南海大冒险",
+      "officialTitle": "電影 哆啦A夢 大雄的南海大冒險",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/39/0000032239.JPG?v=1797908441",
+      "japaneseTitle": "映画ドラえもん のび太の南海大冒険",
+      "originalTitle": "映画ドラえもん のび太の南海大冒険",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=32239",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114266",
+      "date": "1998/03",
+      "episodes": 1,
+      "bilingual": true,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114266"
+    },
+    {
+      "classification": {
+        "attributes": [
           "喜劇",
           "職場"
         ],
@@ -53431,6 +53462,37 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=96521"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "冒險",
+          "奇幻"
+        ],
+        "types": [
+          "電影",
+          "雙語"
+        ],
+        "audiences": [
+          "闔家觀賞"
+        ]
+      },
+      "contentType": "animation",
+      "id": 114265,
+      "title": "电影 哆啦A梦 大雄的发条城历险记",
+      "officialTitle": "電影 哆啦A夢 大雄的發條城歷險記",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000032243.JPG?v=1797908399",
+      "japaneseTitle": "映画ドラえもん のび太のねじ巻き都市冒険記",
+      "originalTitle": "映画ドラえもん のび太のねじ巻き都市冒険記",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=32243",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114265",
+      "date": "1997/03",
+      "episodes": 1,
+      "bilingual": true,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114265"
     },
     {
       "classification": {
@@ -53619,6 +53681,37 @@
     {
       "classification": {
         "attributes": [
+          "冒險",
+          "奇幻"
+        ],
+        "types": [
+          "電影",
+          "雙語"
+        ],
+        "audiences": [
+          "闔家觀賞"
+        ]
+      },
+      "contentType": "animation",
+      "id": 114264,
+      "title": "电影 哆啦A梦 大雄与银河超特快列车",
+      "officialTitle": "電影 哆啦A夢 大雄與銀河超特快列車",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/45/0000032245.JPG?v=1797908332",
+      "japaneseTitle": "映画ドラえもん のび太と銀河超特急",
+      "originalTitle": "映画ドラえもん のび太と銀河超特急",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=32245",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114264",
+      "date": "1996/03",
+      "episodes": 1,
+      "bilingual": true,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114264"
+    },
+    {
+      "classification": {
+        "attributes": [
           "推理",
           "懸疑"
         ],
@@ -53773,8 +53866,8 @@
           "動作",
           "冒險",
           "異世界",
-          "奇幻",
           "機甲",
+          "奇幻",
           "勵志"
         ],
         "types": [],
@@ -54323,8 +54416,8 @@
         "attributes": [
           "冒險",
           "魔法",
-          "機甲",
-          "科幻"
+          "科幻",
+          "機甲"
         ],
         "types": [],
         "audiences": [
@@ -54684,8 +54777,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "機甲",
           "科幻",
+          "機甲",
           "勵志",
           "戰爭"
         ],
@@ -54831,8 +54924,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [],
@@ -54858,8 +54951,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [],
@@ -54885,8 +54978,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [
@@ -54914,8 +55007,8 @@
     {
       "classification": {
         "attributes": [
-          "機甲",
           "科幻",
+          "機甲",
           "戰爭"
         ],
         "types": [],
