@@ -193734,6 +193734,51 @@
       "sourceUrl": "https://api.bilibili.com/pgc/season/index/result",
       "checkedAt": "2026-12-22",
       "verification": "official-index-history"
+    },
+    {
+      "id": 41605,
+      "title": "请吃红小豆吧！第0.5季",
+      "cover": "http://i0.hdslb.com/bfs/bangumi/image/f7494855794186bce64dfee95be5a7d7b1432a72.jpg",
+      "type": 4,
+      "sourceType": 4,
+      "mediaId": 28237314,
+      "indexShow": "全17话",
+      "firstEpisode": 479854,
+      "isFinish": true,
+      "historical": true,
+      "sourceUrl": "https://api.bilibili.com/pgc/season/index/result",
+      "checkedAt": "2026-12-22",
+      "verification": "official-index-history"
+    },
+    {
+      "id": 33540,
+      "title": "请吃红小豆吧！ 第四季",
+      "cover": "http://i0.hdslb.com/bfs/bangumi/image/d2e7311cdc09a233fe359199fe4b1e04b46ea093.png",
+      "type": 4,
+      "sourceType": 4,
+      "mediaId": 28228947,
+      "indexShow": "全12话",
+      "firstEpisode": 328345,
+      "isFinish": true,
+      "historical": true,
+      "sourceUrl": "https://api.bilibili.com/pgc/season/index/result",
+      "checkedAt": "2026-12-22",
+      "verification": "official-index-history"
+    },
+    {
+      "id": 28760,
+      "title": "请吃红小豆吧！ 第三季",
+      "cover": "http://i0.hdslb.com/bfs/bangumi/image/95e6effc25686d4bfaee59fadceb475aa86f9f13.jpg",
+      "type": 4,
+      "sourceType": 4,
+      "mediaId": 28223056,
+      "indexShow": "全12话",
+      "firstEpisode": 306849,
+      "isFinish": true,
+      "historical": true,
+      "sourceUrl": "https://api.bilibili.com/pgc/season/index/result",
+      "checkedAt": "2026-12-22",
+      "verification": "official-index-history"
     }
   ]
 }

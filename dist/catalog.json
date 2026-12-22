@@ -33,7 +33,7 @@
           "complete": true
         }
       ],
-      "uniqueIds": 371,
+      "uniqueIds": 372,
       "sitemapIds": 5173,
       "lateIds": 0,
       "metadataChecked": 5015,
@@ -42,13 +42,13 @@
     },
     "titleNote": "中文标题优先使用官方简体中文与 Bangumi 名称；简繁转换仅用于中文标题，日文原名保留来源写法。拉丁字母品牌名称可能保留官方名称。",
     "diagnosis": {
-      "confirmed": 2240,
-      "not-found": 4,
+      "confirmed": 2241,
+      "not-found": 3,
       "candidate-unavailable": 2,
       "domestic-edition": 5
     },
-    "lastSuccessfulRefresh": "2026-12-22T04:41:46.038Z",
-    "lastRefreshAttempt": "2026-12-22T04:41:46.038Z",
+    "lastSuccessfulRefresh": "2026-12-22T12:59:45.817Z",
+    "lastRefreshAttempt": "2026-12-22T12:59:45.817Z",
     "refreshStatus": "updated",
     "cachedSources": []
   },
@@ -89969,7 +89969,7 @@
       "release": {
         "status": "aired",
         "confirmed": true,
-        "date": "1989-06-16",
+        "date": "1989-06-17",
         "source": "B站国际版",
         "evidenceUrl": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=1009436&s_locale=zh_CN",
         "checkedAt": "2026-12-22",
@@ -102896,7 +102896,7 @@
       "release": {
         "status": "aired",
         "confirmed": true,
-        "date": "2021-11-05",
+        "date": "2021-11-06",
         "source": "B站国际版",
         "evidenceUrl": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=1032494&s_locale=zh_CN",
         "checkedAt": "2026-12-22",
@@ -187107,7 +187107,7 @@
     {
       "intlId": 2456641,
       "cnId": 370576,
-      "title": "永生6",
+      "title": "永生 第六季",
       "regions": [
         "AU",
         "JP",
@@ -187356,7 +187356,8 @@
         "สู่แดนอมตะ 6",
         "Keabadian 6",
         "Vĩnh Sinh 6",
-        "永生6"
+        "永生6",
+        "永生 第六季"
       ],
       "cover": "https://pic.bstarstatic.com/ogv/f340dc4fbcaea6e726a09f1f18230da6.png",
       "catalogCheckedAt": "2026-12-22",
@@ -190343,7 +190344,7 @@
     },
     {
       "intlId": 1006662,
-      "cnId": null,
+      "cnId": 277044,
       "title": "镇魂街 第一季",
       "regions": [
         "MO",
@@ -190410,12 +190411,19 @@
         "quarter": "spring"
       },
       "mappingStatus": {
-        "code": "not-found",
-        "reason": "已找到同名中国版候选，但简介不一致或资料不足，暂不自动确认对应关系。",
+        "code": "confirmed",
+        "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-22",
         "candidateIds": [
-          3863
+          277044
         ]
+      },
+      "mappingEvidence": {
+        "method": "Official title with complete synopsis or matching episode count and exact publication time; ambiguous editions checked using episode sections, season/SP labels and platform dates",
+        "checkedAt": "2026-12-22",
+        "checkedCandidateCount": 9079,
+        "cnApi": "https://api.bilibili.com/pgc/view/web/season?season_id=277044",
+        "intlApi": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=1006662"
       }
     },
     {
