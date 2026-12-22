@@ -1,11 +1,11 @@
 import {dub,nameKey,previewAssets} from './mapping.mjs';
-import {normalizePremiereDate} from './release.mjs';
+import {internationalUpcoming,normalizePremiereDate} from './release.mjs';
 import {contentQueue,contentReview,episodeIds,addedContent} from './content-recheck.mjs';
 import {readJson,writeJson,getJson,getIndexPage,SourceError,today} from './shared.mjs';
 import {setTimeout as delay} from 'node:timers/promises';
 import {fileURLToPath} from 'node:url';
 import {resolve} from 'node:path';
-const candidateBudget=4000;
+const candidateBudget=4000,forwardBatch=501,retryBatch=1200;
 export async function collectIndexSeeds({items,metadata={},request=getJson,pause=delay}){
  const pending=items.filter(x=>!x.cnId),names=new Set(pending.flatMap(x=>[x.title,x.seaTitle,...(x.aliases||[])]).map(nameKey).filter(Boolean)),ids=new Set();
  if(!names.size)return [];
@@ -31,6 +31,16 @@ export async function collectChinese({cache,discovery,catalog,metadata={},seeds=
  const related=[...new Set(Object.values(cache).flatMap(x=>x.seasons||[]).map(x=>x.id).filter(x=>Number.isSafeInteger(x)&&x>0&&!cache[x]))];
  const known=Object.values(cache).map(x=>x.season_id),seedIds=seeds.map(x=>x.id).filter(x=>Number.isSafeInteger(x)&&x>0),bridge=catalog.items.filter(x=>x.cnId>=272000).map(x=>x.cnId);
  const nearby=new Set();
+ // Neighbouring international IDs can bracket an old SS gap. Only use it to find candidates.
+ const pairs=catalog.items.filter(x=>x.intlId&&x.cnId>=272000).sort((a,b)=>a.intlId-b.intlId);
+ for(const item of catalog.items){
+  if(item.cnId||!item.intlId||nearby.size>=160)continue;
+  const right=pairs.findIndex(x=>x.intlId>item.intlId);
+  if(right<=0)continue;
+  const first=pairs[right-1].cnId,last=pairs[right].cnId;
+  if(last-first>40)continue;
+  for(let id=first+1;id<last;id++)if(!cache[id]||cache[id].available===false)nearby.add(id);
+ }
  for(const {id,intlId} of seeds){
   const premiere=cache[id]?.publish?.pub_time?.slice(0,10);
   if(!seedIds.includes(id)||!Number.isSafeInteger(intlId)||intlId<=0||!(Math.abs(age(premiere))<=7))continue;
@@ -62,12 +72,16 @@ export async function collectChinese({cache,discovery,catalog,metadata={},seeds=
  const latestAnimation=Math.max(0,...bridge,...Object.values(cache).filter(x=>x.available!==false&&[1,4].includes(x.type)).map(x=>x.season_id));
  const publicationRange=latestAnimation>=272000&&catalog.items.some(item=>!item.cnId&&item.intlId&&item.release?.status!=='aired')?[latestAnimation-200,latestAnimation+1024]:null;
  const recent=publicationRange?Array.from({length:publicationRange[1]-publicationRange[0]+1},(_,i)=>publicationRange[0]+i):[];
- const frontier=Math.max(282999,...Object.values(cache).filter(x=>x.available!==false).map(x=>x.season_id),...bridge,...seedIds),start=Math.max(frontier-100,discovery.forwardNext||frontier-100),end=start+500;
- const forward=Array.from({length:501},(_,i)=>start+i),requiredLimit=candidateBudget-forward.length;
+ const frontier=Math.max(282999,...Object.values(cache).filter(x=>x.available!==false).map(x=>x.season_id),...bridge,...seedIds),start=Math.max(frontier-100,discovery.forwardNext||frontier-100);
  const immediate=new Set([...seedIds,...indexed,...linkedIds,...related,...pendingIds,...queue,...nearbyIds,...dubIds]);
+ // Spend part of a stale PV window on new IDs, preserving tracked seasons and the retry sweep.
+ const waitingForPreview=recentPending.some(item=>item.release?.status==='upcoming'||internationalUpcoming(metadata[item.intlId]));
+ const extra=waitingForPreview&&publicationRange&&publicationRange[1]<start?
+  Math.min(forwardBatch,Math.max(0,candidateBudget-immediate.size-retryBatch-forwardBatch)):0;
+ const forward=Array.from({length:forwardBatch+extra},(_,i)=>start+i),end=forward.at(-1),requiredLimit=candidateBudget-forward.length;
  // Start in the middle of the older range while the forward scan covers its recent end.
  let recentRecheck=recentPending.length?discovery.recentRecheck||null:null;
- const recentRecheckIds=[],recentRecheckLimit=Math.min(1200,Math.max(0,requiredLimit-immediate.size));
+ const recentRecheckIds=[],recentRecheckLimit=Math.min(retryBatch,Math.max(0,requiredLimit-immediate.size));
  if(recentPending.length&&recentRecheckLimit&&start>272000){
   const sweep=recentRecheck||{oldest:Math.max(272000,start-12000),newest:start-1,offset:0};
   const midpoint=Math.floor((sweep.oldest+sweep.newest)/2);

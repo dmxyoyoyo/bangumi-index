@@ -70,6 +70,28 @@ const afterDelayed=await collectChinese({...delayedScan,cache:beforeDelayed.cach
 assert.equal(afterDelayed.cache[delayedSeasonId]?.firstEpisode,8390563,'Resume the retry sweep and find a season without a manual ID');
 assert.equal(afterDelayed.cache[historicalSeasonId]?.season_id,historicalSeasonId,'A historical pass must wrap to older IDs even as the forward scan advances');
 assert(retryRequests.length<=4000&&retryRequests.length===new Set(retryRequests).size);
+// Newly listed seasons can have an old SS ID, or a PV beyond the next regular batch.
+const gapRequests=[],gapScan=await collectChinese({
+ cache:{396371:{season_id:396371,type:4,title:'Older animation'}},
+ discovery:{forwardNext:400617,backfillNext:307802},day,pause:async()=>{},
+ catalog:{items:[
+  {intlId:1006910,cnId:277046},{intlId:1006662,title:'Rakshasa Street',firstSeenAt:day},
+  {intlId:1006548,cnId:277040},{intlId:2477844,title:'The Artificer',firstSeenAt:day}
+ ]},metadata:{2477844:{type:4,indexShow:'Coming Soon'}},
+ request:async value=>{
+  const url=new URL(value);
+  if(url.pathname.endsWith('/index/result'))return {code:0,data:{list:[],has_next:0}};
+  const id=Number(url.searchParams.get('season_id'));gapRequests.push(id);
+  if(id===277044)return {code:0,result:{season_id:id,title:'Rakshasa Street',type:4,episodes:[{id:8473516}]}};
+  if(id===401185)return {code:0,result:{season_id:id,title:'The Artificer',type:4,episodes:[],section:[{title:'PV',episodes:[{id:8949596}]}]}};
+  return {code:-404};
+ }
+});
+assert.equal(gapScan.cache[277044]?.firstEpisode,8473516,'Check missing IDs between nearby international mappings below the history scan floor');
+assert.equal(gapScan.cache[401185]?.previews?.[0]?.id,8949596,'Look further ahead for new previews when the old preview window is behind the cursor');
+assert.equal(gapScan.discovery.recentRecheckChecked,1200);
+assert.equal(gapScan.discovery.forwardNext,gapScan.discovery.range[1]+1);
+assert(gapRequests.length<=4000&&new Set(gapRequests).size===gapRequests.length);
 const previewTime=Date.parse('2026-10-10T10:00:00+08:00'),asset='0123456789abcdef0123456789abcdef';
 const intlPreview={intlId:90,title:'New Original Anime',release:{status:'upcoming'}},previewId=370626;
 const previewScan=await collectChinese({
