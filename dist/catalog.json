@@ -34,9 +34,9 @@
         }
       ],
       "uniqueIds": 383,
-      "sitemapIds": 5173,
+      "sitemapIds": 5202,
       "lateIds": 0,
-      "metadataChecked": 5025,
+      "metadataChecked": 5045,
       "unavailable": 1,
       "checkedAt": "2026-12-23"
     },
@@ -47,8 +47,8 @@
       "candidate-unavailable": 2,
       "domestic-edition": 5
     },
-    "lastSuccessfulRefresh": "2026-12-22T19:05:41.813Z",
-    "lastRefreshAttempt": "2026-12-22T19:05:41.813Z",
+    "lastSuccessfulRefresh": "2026-12-23T04:10:30.898Z",
+    "lastRefreshAttempt": "2026-12-23T04:10:30.898Z",
     "refreshStatus": "updated",
     "cachedSources": []
   },
@@ -102828,7 +102828,7 @@
       "release": {
         "status": "aired",
         "confirmed": true,
-        "date": "2021-11-05",
+        "date": "2021-11-06",
         "source": "B站国际版",
         "evidenceUrl": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=1032377&s_locale=zh_CN",
         "checkedAt": "2026-12-23",
@@ -103301,7 +103301,7 @@
       "release": {
         "status": "aired",
         "confirmed": true,
-        "date": "2021-12-08",
+        "date": "2021-12-09",
         "source": "B站国际版",
         "evidenceUrl": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=1033856&s_locale=zh_CN",
         "checkedAt": "2026-12-23",
@@ -152450,7 +152450,7 @@
       "release": {
         "status": "aired",
         "confirmed": true,
-        "date": "2024-06-09",
+        "date": "2024-06-10",
         "source": "B站国际版",
         "evidenceUrl": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=2105385&s_locale=zh_CN",
         "checkedAt": "2026-12-23",
@@ -190803,9 +190803,7 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-23",
-        "candidateIds": [
-          38913
-        ]
+        "candidateIds": []
       }
     },
     {
@@ -191399,9 +191397,7 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-23",
-        "candidateIds": [
-          38271
-        ]
+        "candidateIds": []
       }
     },
     {
@@ -191701,9 +191697,7 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-23",
-        "candidateIds": [
-          28759
-        ]
+        "candidateIds": []
       }
     },
     {
@@ -192884,9 +192878,7 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-23",
-        "candidateIds": [
-          48519
-        ]
+        "candidateIds": []
       }
     },
     {

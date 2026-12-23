@@ -4,7 +4,7 @@
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 70,
     "records": 1937,
-    "lastSuccessfulRefresh": "2026-12-22T18:56:03.378Z",
+    "lastSuccessfulRefresh": "2026-12-23T04:06:18.884Z",
     "titleNote": "主标题优先精确匹配的 Bangumi 中文名，其余使用动画疯官方译名并转换为简体；下方保留官方繁体名，日文原名来自巴哈姆特 ACG 资料或 Bangumi 精确匹配，保留原文写法并支持检索。非日本作品展示其原文名称；资料不足时显示日文原名待核实。"
   },
   "items": [
@@ -258,8 +258,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "校園",
           "時間穿越"
         ],
@@ -286,31 +286,33 @@
     {
       "classification": {
         "attributes": [
+          "動作",
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
-          "職場"
+          "魔法",
+          "機甲",
+          "勵志"
         ],
         "types": [],
         "audiences": []
       },
       "contentType": "animation",
-      "id": 114194,
-      "title": "佐佐木与文鸟小哔 Season 2",
-      "officialTitle": "佐佐木與文鳥小嗶 Season 2",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/01/0000138501.JPG",
-      "japaneseTitle": "佐々木とピーちゃん シーズン 2",
-      "originalTitle": "佐々木とピーちゃん シーズン 2",
+      "id": 114191,
+      "title": "魔法骑士雷阿斯",
+      "officialTitle": "魔法騎士雷阿斯",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000140275.JPG",
+      "japaneseTitle": "魔法騎士レイアース 新作",
+      "originalTitle": "魔法騎士レイアース 新作",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=138501",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=140275",
       "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114194",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114191",
       "date": "2026/10",
-      "episodes": 11,
+      "episodes": 10,
       "bilingual": false,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114194"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114191"
     },
     {
       "classification": {
@@ -340,37 +342,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114189"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "動作",
-          "冒險",
-          "異世界",
-          "魔法",
-          "奇幻",
-          "機甲",
-          "勵志"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114191,
-      "title": "魔法骑士雷阿斯",
-      "officialTitle": "魔法騎士雷阿斯",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000140275.JPG",
-      "japaneseTitle": "魔法騎士レイアース 新作",
-      "originalTitle": "魔法騎士レイアース 新作",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=140275",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114191",
-      "date": "2026/10",
-      "episodes": 10,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114191"
     },
     {
       "classification": {
@@ -408,6 +379,35 @@
         "attributes": [
           "冒險",
           "異世界",
+          "奇幻",
+          "魔法",
+          "職場"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114194,
+      "title": "佐佐木与文鸟小哔 Season 2",
+      "officialTitle": "佐佐木與文鳥小嗶 Season 2",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/01/0000138501.JPG",
+      "japaneseTitle": "佐々木とピーちゃん シーズン 2",
+      "originalTitle": "佐々木とピーちゃん シーズン 2",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=138501",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114194",
+      "date": "2026/10",
+      "episodes": 11,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114194"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "冒險",
+          "異世界",
           "魔法",
           "喜劇"
         ],
@@ -437,8 +437,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -492,8 +492,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "黑暗"
         ],
         "types": [],
@@ -519,30 +519,32 @@
     {
       "classification": {
         "attributes": [
-          "校園",
+          "動作",
+          "冒險",
+          "奇幻",
+          "魔法",
           "喜劇",
-          "戀愛",
-          "青春"
+          "勵志"
         ],
         "types": [],
         "audiences": []
       },
       "contentType": "animation",
-      "id": 114187,
-      "title": "冷淡的佐藤同学只对我撒娇",
-      "officialTitle": "冷淡的佐藤同學只對我撒嬌",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000150438.JPG",
-      "japaneseTitle": "塩対応の佐藤さんが俺にだけ甘い",
-      "originalTitle": "塩対応の佐藤さんが俺にだけ甘い",
+      "id": 114184,
+      "title": "被放逐的作弊赋予魔术师享受随心所欲的第二人生。",
+      "officialTitle": "被放逐的作弊賦予魔術師享受隨心所欲的第二人生。",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000149687.JPG",
+      "japaneseTitle": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
+      "originalTitle": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150438",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114187",
+      "originalSourceUrl": "https://bgm.tv/subject/625799",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/625799",
       "date": "2026/10",
       "episodes": 12,
       "bilingual": false,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114187"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114184"
     },
     {
       "classification": {
@@ -574,32 +576,30 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "冒險",
-          "魔法",
-          "奇幻",
+          "校園",
           "喜劇",
-          "勵志"
+          "戀愛",
+          "青春"
         ],
         "types": [],
         "audiences": []
       },
       "contentType": "animation",
-      "id": 114184,
-      "title": "被放逐的作弊赋予魔术师享受随心所欲的第二人生。",
-      "officialTitle": "被放逐的作弊賦予魔術師享受隨心所欲的第二人生。",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000149687.JPG",
-      "japaneseTitle": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
-      "originalTitle": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
+      "id": 114187,
+      "title": "冷淡的佐藤同学只对我撒娇",
+      "officialTitle": "冷淡的佐藤同學只對我撒嬌",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000150438.JPG",
+      "japaneseTitle": "塩対応の佐藤さんが俺にだけ甘い",
+      "originalTitle": "塩対応の佐藤さんが俺にだけ甘い",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/625799",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/625799",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150438",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114187",
       "date": "2026/10",
       "episodes": 12,
       "bilingual": false,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114184"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114187"
     },
     {
       "classification": {
@@ -829,8 +829,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -941,8 +941,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -967,29 +967,29 @@
     {
       "classification": {
         "attributes": [
-          "動作",
           "冒險",
-          "奇幻"
+          "奇幻",
+          "戰爭"
         ],
         "types": [],
         "audiences": []
       },
       "contentType": "animation",
-      "id": 114206,
-      "title": "黑色五叶草 Season 2",
-      "officialTitle": "黑色五葉草 Season 2",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/46/0000146146.JPG",
-      "japaneseTitle": "ブラッククローバー 2nd Season",
-      "originalTitle": "ブラッククローバー 2nd Season",
+      "id": 114204,
+      "title": "The Anime「幻想水浒传」",
+      "officialTitle": "The Anime「幻想水滸傳」",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000144043.JPG",
+      "japaneseTitle": "幻想水滸伝",
+      "originalTitle": "幻想水滸伝",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146146",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144043",
       "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114206",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114204",
       "date": "2026/10",
       "episodes": 12,
       "bilingual": false,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114206"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114204"
     },
     {
       "classification": {
@@ -1022,37 +1022,37 @@
     {
       "classification": {
         "attributes": [
+          "動作",
           "冒險",
-          "奇幻",
-          "戰爭"
+          "奇幻"
         ],
         "types": [],
         "audiences": []
       },
       "contentType": "animation",
-      "id": 114204,
-      "title": "The Anime「幻想水浒传」",
-      "officialTitle": "The Anime「幻想水滸傳」",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000144043.JPG",
-      "japaneseTitle": "幻想水滸伝",
-      "originalTitle": "幻想水滸伝",
+      "id": 114206,
+      "title": "黑色五叶草 Season 2",
+      "officialTitle": "黑色五葉草 Season 2",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/46/0000146146.JPG",
+      "japaneseTitle": "ブラッククローバー 2nd Season",
+      "originalTitle": "ブラッククローバー 2nd Season",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144043",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146146",
       "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114204",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114206",
       "date": "2026/10",
       "episodes": 12,
       "bilingual": false,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114204"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114206"
     },
     {
       "classification": {
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -1077,8 +1077,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "戀愛"
         ],
         "types": [],
@@ -1163,8 +1163,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -1190,8 +1190,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "感人",
           "戰爭"
         ],
@@ -1473,8 +1473,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "黑暗"
         ],
         "types": [],
@@ -1699,8 +1699,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "魔法",
           "奇幻",
+          "魔法",
           "校園",
           "戀愛",
           "戰爭",
@@ -2121,8 +2121,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -2179,8 +2179,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力"
         ],
         "types": [],
@@ -2627,8 +2627,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "溫馨",
           "親情"
         ],
@@ -2795,8 +2795,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "校園",
           "喜劇"
         ],
@@ -2991,8 +2991,8 @@
       "classification": {
         "attributes": [
           "料理",
-          "推理",
-          "職場"
+          "職場",
+          "推理"
         ],
         "types": [],
         "audiences": []
@@ -3134,8 +3134,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -3218,8 +3218,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "時間穿越",
           "血腥暴力"
         ],
@@ -3650,8 +3650,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力"
         ],
         "types": [],
@@ -3997,8 +3997,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "戰爭"
         ],
@@ -4361,8 +4361,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "戰爭"
         ],
@@ -4419,8 +4419,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "勵志",
           "溫馨",
           "感人"
@@ -4645,8 +4645,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": [
@@ -4876,8 +4876,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "戀愛",
           "溫馨",
           "黑暗"
@@ -4995,8 +4995,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "黑暗"
         ],
         "types": [],
@@ -5052,8 +5052,8 @@
           "奇幻",
           "戀愛",
           "溫馨",
-          "推理",
-          "職場"
+          "職場",
+          "推理"
         ],
         "types": [],
         "audiences": []
@@ -5080,8 +5080,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -5136,8 +5136,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [
           "雙語"
@@ -5251,8 +5251,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "戀愛",
           "職場",
           "BL"
@@ -5449,8 +5449,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -5534,8 +5534,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "戰爭",
           "血腥暴力",
           "黑暗"
@@ -5619,8 +5619,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -6040,8 +6040,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -6452,8 +6452,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "戀愛"
         ],
         "types": [],
@@ -6567,8 +6567,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -6622,8 +6622,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -6704,8 +6704,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -7017,8 +7017,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "料理"
         ],
         "types": [],
@@ -7078,8 +7078,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": [
@@ -7606,8 +7606,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "戀愛"
         ],
         "types": [],
@@ -7635,8 +7635,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力"
         ],
         "types": [],
@@ -7663,8 +7663,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -8105,8 +8105,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "校園"
         ],
         "types": [],
@@ -8133,8 +8133,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -8418,8 +8418,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -8656,8 +8656,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "黑暗"
         ],
         "types": [],
@@ -8768,8 +8768,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "校園"
         ],
         "types": [],
@@ -9006,8 +9006,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "親情"
         ],
         "types": [],
@@ -9146,8 +9146,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "戰爭",
           "靈異神怪"
         ],
@@ -9613,8 +9613,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "校園",
           "喜劇",
           "戀愛"
@@ -9700,8 +9700,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "悠閒"
         ],
         "types": [],
@@ -9951,8 +9951,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -10010,8 +10010,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -10063,8 +10063,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "戀愛"
         ],
         "types": [],
@@ -10091,8 +10091,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "溫馨"
         ],
         "types": [],
@@ -10181,8 +10181,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -10385,8 +10385,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -10612,8 +10612,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "校園",
           "喜劇"
         ],
@@ -10784,8 +10784,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -10866,8 +10866,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -10894,8 +10894,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力"
         ],
         "types": [],
@@ -11170,8 +11170,8 @@
     {
       "classification": {
         "attributes": [
-          "推理",
           "職場",
+          "推理",
           "懸疑"
         ],
         "types": [],
@@ -11199,8 +11199,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -11226,8 +11226,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "職場"
         ],
@@ -11256,8 +11256,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -11283,8 +11283,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -11492,8 +11492,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -11546,8 +11546,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "魔法",
           "奇幻",
+          "魔法",
           "科幻",
           "職場"
         ],
@@ -11605,8 +11605,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -11798,8 +11798,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -12101,8 +12101,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "校園",
           "溫馨"
         ],
@@ -12303,8 +12303,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "戀愛"
         ],
         "types": [],
@@ -12388,8 +12388,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "悠閒"
         ],
@@ -12419,8 +12419,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "時間穿越",
           "血腥暴力"
         ],
@@ -12476,8 +12476,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力",
           "黑暗"
         ],
@@ -12505,8 +12505,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -12533,8 +12533,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "感人",
           "戰爭"
         ],
@@ -12563,8 +12563,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -12650,8 +12650,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [
           "電影",
@@ -13034,8 +13034,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "戀愛"
         ],
         "types": [],
@@ -13315,8 +13315,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力"
         ],
         "types": [],
@@ -13398,8 +13398,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -13675,8 +13675,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "黑暗"
         ],
         "types": [],
@@ -13731,8 +13731,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -13845,8 +13845,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "勵志"
         ],
@@ -14014,8 +14014,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -14303,8 +14303,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -14417,8 +14417,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -14558,8 +14558,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "戀愛"
         ],
@@ -14614,8 +14614,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "感人",
           "戰爭"
         ],
@@ -14818,8 +14818,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "科幻",
           "校園"
         ],
@@ -15012,8 +15012,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "戀愛"
         ],
@@ -15266,8 +15266,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -15321,8 +15321,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -15376,8 +15376,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "戰爭"
         ],
@@ -15659,8 +15659,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "黑暗"
         ],
         "types": [],
@@ -15914,8 +15914,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "校園"
         ],
         "types": [],
@@ -16000,8 +16000,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -16054,8 +16054,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "校園",
           "喜劇"
         ],
@@ -16139,8 +16139,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力"
         ],
         "types": [],
@@ -16167,8 +16167,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -16223,8 +16223,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "戀愛"
         ],
         "types": [],
@@ -16443,8 +16443,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "職場"
         ],
         "types": [],
@@ -16498,8 +16498,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -16554,8 +16554,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "校園",
           "喜劇"
         ],
@@ -16857,8 +16857,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "戰爭"
         ],
@@ -17114,8 +17114,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "校園",
           "時間穿越"
         ],
@@ -17253,8 +17253,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "戰爭"
         ],
@@ -17308,8 +17308,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -17335,8 +17335,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力",
           "黑暗"
         ],
@@ -17624,8 +17624,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力"
         ],
         "types": [],
@@ -17730,8 +17730,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "戀愛"
         ],
         "types": [],
@@ -17759,8 +17759,8 @@
         "attributes": [
           "動作",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "血腥暴力"
         ],
@@ -17873,8 +17873,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "校園"
         ],
         "types": [],
@@ -18111,8 +18111,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "溫馨",
           "親情"
@@ -18329,8 +18329,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "勵志",
           "溫馨",
           "感人"
@@ -18418,8 +18418,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [
           "電影",
@@ -18687,8 +18687,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "校園"
         ],
         "types": [],
@@ -18822,8 +18822,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "校園",
           "黑暗"
         ],
@@ -19298,8 +19298,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -19353,8 +19353,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -19409,8 +19409,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力"
         ],
         "types": [],
@@ -20310,8 +20310,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "校園",
           "喜劇"
         ],
@@ -20582,8 +20582,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "校園",
           "喜劇"
         ],
@@ -20611,8 +20611,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "戀愛",
           "溫馨"
         ],
@@ -21380,32 +21380,6 @@
         "audiences": []
       },
       "contentType": "animation",
-      "id": 113204,
-      "title": "狩火之王",
-      "officialTitle": "狩火之王",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/80/0000114480.JPG",
-      "japaneseTitle": "火狩りの王",
-      "originalTitle": "火狩りの王",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/318599",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113204",
-      "date": "2023/01",
-      "episodes": 10,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113204"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "冒險",
-          "奇幻"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
       "id": 113194,
       "title": "真・进化果实～不知不觉踏上胜利的人生～",
       "officialTitle": "真・進化果實～不知不覺踏上勝利的人生～",
@@ -21421,6 +21395,32 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113194"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "冒險",
+          "奇幻"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113204,
+      "title": "狩火之王",
+      "officialTitle": "狩火之王",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/80/0000114480.JPG",
+      "japaneseTitle": "火狩りの王",
+      "originalTitle": "火狩りの王",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/318599",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113204",
+      "date": "2023/01",
+      "episodes": 10,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113204"
     },
     {
       "classification": {
@@ -21891,8 +21891,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "校園"
         ],
         "types": [],
@@ -22661,8 +22661,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "戰爭"
         ],
@@ -22776,8 +22776,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "科幻"
         ],
         "types": [
@@ -23297,8 +23297,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -23351,8 +23351,8 @@
         "attributes": [
           "動作",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "校園",
           "喜劇",
           "血腥暴力"
@@ -23412,8 +23412,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "溫馨"
         ],
         "types": [],
@@ -23471,8 +23471,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -23607,8 +23607,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -24087,8 +24087,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -24423,8 +24423,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -24449,8 +24449,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "校園",
           "戀愛"
         ],
@@ -25481,8 +25481,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -25681,8 +25681,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "校園"
         ],
         "types": [],
@@ -25709,8 +25709,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -25737,8 +25737,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力"
         ],
         "types": [],
@@ -26449,8 +26449,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -26558,8 +26558,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -26912,8 +26912,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -27158,8 +27158,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "科幻",
           "校園"
         ],
@@ -27216,8 +27216,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "懸疑"
         ],
         "types": [],
@@ -27455,8 +27455,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "科幻"
         ],
         "types": [
@@ -27731,8 +27731,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -28285,8 +28285,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [
           "電影"
@@ -28470,8 +28470,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "戰爭"
         ],
         "types": [
@@ -28699,8 +28699,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -29253,8 +29253,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "戰爭"
         ],
         "types": [
@@ -29374,8 +29374,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -29572,8 +29572,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -29762,8 +29762,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "悠閒"
         ],
@@ -30467,8 +30467,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力"
         ],
         "types": [],
@@ -30695,8 +30695,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "時間穿越"
         ],
         "types": [],
@@ -30977,8 +30977,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "戰爭"
         ],
@@ -31008,8 +31008,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -31241,8 +31241,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "戰爭"
         ],
         "types": [
@@ -31671,8 +31671,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -31867,8 +31867,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -31921,8 +31921,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力",
           "黑暗"
         ],
@@ -32332,8 +32332,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力",
           "黑暗"
         ],
@@ -32588,8 +32588,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "時間穿越",
           "血腥暴力"
         ],
@@ -32616,8 +32616,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "靈異神怪"
         ],
         "types": [],
@@ -32675,8 +32675,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "科幻"
         ],
         "types": [
@@ -32705,8 +32705,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "校園"
         ],
         "types": [],
@@ -33063,8 +33063,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -33755,8 +33755,8 @@
     {
       "classification": {
         "attributes": [
-          "推理",
-          "職場"
+          "職場",
+          "推理"
         ],
         "types": [],
         "audiences": []
@@ -34029,8 +34029,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "時間穿越",
           "血腥暴力"
         ],
@@ -34087,8 +34087,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [
           "電影"
@@ -34178,8 +34178,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "科幻"
         ],
         "types": [
@@ -34517,8 +34517,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -34696,8 +34696,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [
@@ -34918,8 +34918,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "溫馨"
         ],
         "types": [],
@@ -35584,8 +35584,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力",
           "黑暗"
         ],
@@ -35615,8 +35615,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "溫馨"
         ],
@@ -35842,8 +35842,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力"
         ],
         "types": [],
@@ -36090,8 +36090,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [
           "電影"
@@ -36146,8 +36146,8 @@
     {
       "classification": {
         "attributes": [
-          "推理",
           "職場",
+          "推理",
           "懸疑"
         ],
         "types": [],
@@ -36175,8 +36175,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "科幻"
         ],
         "types": [
@@ -36205,8 +36205,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "超能力",
           "科幻",
           "校園"
@@ -36407,8 +36407,8 @@
           "動作",
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇",
           "戰爭"
         ],
@@ -36694,8 +36694,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -36862,8 +36862,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -37682,8 +37682,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -37791,8 +37791,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "勵志"
         ],
         "types": [],
@@ -37983,8 +37983,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "戰爭"
         ],
         "types": [],
@@ -38211,8 +38211,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "血腥暴力",
           "黑暗"
         ],
@@ -38803,8 +38803,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [
           "電影"
@@ -39371,8 +39371,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -39643,8 +39643,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -39797,8 +39797,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "科幻"
         ],
         "types": [
@@ -39940,8 +39940,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -40383,8 +40383,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "親情",
           "靈異神怪"
         ],
@@ -40964,8 +40964,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -41604,8 +41604,8 @@
     {
       "classification": {
         "attributes": [
-          "推理",
           "職場",
+          "推理",
           "懸疑"
         ],
         "types": [],
@@ -41786,8 +41786,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -41841,8 +41841,8 @@
         "attributes": [
           "冒險",
           "異世界",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -42724,8 +42724,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -42866,8 +42866,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [],
         "audiences": []
@@ -44515,8 +44515,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -44627,8 +44627,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "科幻"
         ],
         "types": [
@@ -45349,8 +45349,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "科幻"
         ],
         "types": [],
@@ -45437,8 +45437,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "黑暗"
         ],
         "types": [
@@ -45748,8 +45748,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "喜劇"
         ],
         "types": [],
@@ -46003,8 +46003,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "超能力",
           "科幻",
           "校園"
@@ -46176,8 +46176,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "超能力",
           "科幻",
           "校園"
@@ -46376,8 +46376,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "黑暗"
         ],
         "types": [
@@ -46434,8 +46434,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "黑暗"
         ],
         "types": [
@@ -46644,8 +46644,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "科幻"
         ],
         "types": [
@@ -47503,8 +47503,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [
           "電影"
@@ -47875,8 +47875,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "黑暗"
         ],
         "types": [],
@@ -47999,8 +47999,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "超能力",
           "科幻",
           "校園"
@@ -48690,8 +48690,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "超能力",
           "科幻",
           "校園"
@@ -49217,8 +49217,8 @@
       "classification": {
         "attributes": [
           "冒險",
-          "魔法",
           "奇幻",
+          "魔法",
           "超能力",
           "科幻",
           "校園"
@@ -49273,8 +49273,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "勵志"
         ],
         "types": [
@@ -49785,8 +49785,8 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
           "奇幻",
+          "魔法",
           "勵志"
         ],
         "types": [
@@ -50860,8 +50860,8 @@
         "attributes": [
           "動作",
           "冒險",
-          "魔法",
-          "奇幻"
+          "奇幻",
+          "魔法"
         ],
         "types": [
           "電影"
@@ -51979,8 +51979,8 @@
       "classification": {
         "attributes": [
           "戀愛",
-          "推理",
-          "職場"
+          "職場",
+          "推理"
         ],
         "types": [
           "電影"
