@@ -42,13 +42,13 @@
     },
     "titleNote": "中文标题优先使用官方简体中文与 Bangumi 名称；简繁转换仅用于中文标题，日文原名保留来源写法。拉丁字母品牌名称可能保留官方名称。",
     "diagnosis": {
-      "confirmed": 2245,
+      "confirmed": 2241,
       "not-found": 9,
       "candidate-unavailable": 2,
-      "domestic-edition": 5
+      "domestic-edition": 9
     },
-    "lastSuccessfulRefresh": "2026-12-23T04:10:30.898Z",
-    "lastRefreshAttempt": "2026-12-23T04:10:30.898Z",
+    "lastSuccessfulRefresh": "2026-12-23T14:17:54.236Z",
+    "lastRefreshAttempt": "2026-12-23T14:17:54.236Z",
     "refreshStatus": "updated",
     "cachedSources": []
   },
@@ -108407,7 +108407,7 @@
       "release": {
         "status": "aired",
         "confirmed": true,
-        "date": "2022-01-09",
+        "date": "2022-01-10",
         "source": "B站国际版",
         "evidenceUrl": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=1044748&s_locale=zh_CN",
         "checkedAt": "2026-12-23",
@@ -152450,7 +152450,7 @@
       "release": {
         "status": "aired",
         "confirmed": true,
-        "date": "2024-06-10",
+        "date": "2024-06-09",
         "source": "B站国际版",
         "evidenceUrl": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=2105385&s_locale=zh_CN",
         "checkedAt": "2026-12-23",
@@ -190510,7 +190510,7 @@
     },
     {
       "intlId": 1013498,
-      "cnId": 38913,
+      "cnId": null,
       "title": "源神浩劫",
       "regions": [
         "AU",
@@ -190792,18 +190792,14 @@
         "year": 2021,
         "quarter": "summer"
       },
-      "mappingEvidence": {
-        "method": "Official title with complete synopsis or matching episode count and exact publication time; ambiguous editions checked using episode sections, season/SP labels and platform dates",
-        "checkedAt": "2026-12-23",
-        "checkedCandidateCount": 9156,
-        "cnApi": "https://api.bilibili.com/pgc/view/web/season?season_id=38913",
-        "intlApi": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=1013498"
-      },
       "mappingStatus": {
-        "code": "confirmed",
-        "reason": "官方元数据已匹配；实际播放权限另行确认",
+        "code": "domestic-edition",
+        "reason": "ss38913 已排除：用户实测为国区片源。两版均为 52 集，但各集发布时间和封面均不同。东南亚对应 ID 仍待核实，将继续检查其他候选。",
         "checkedAt": "2026-12-23",
-        "candidateIds": []
+        "candidateIds": [],
+        "excludedCnIds": [
+          38913
+        ]
       }
     },
     {
@@ -191103,7 +191099,7 @@
     },
     {
       "intlId": 2120273,
-      "cnId": 38271,
+      "cnId": null,
       "title": "拾忆长安·明月几时有 第二季",
       "regions": [
         "AU",
@@ -191386,23 +191382,19 @@
         "year": 2021,
         "quarter": "spring"
       },
-      "mappingEvidence": {
-        "method": "Official title with complete synopsis or matching episode count and exact publication time; ambiguous editions checked using episode sections, season/SP labels and platform dates",
-        "checkedAt": "2026-12-23",
-        "checkedCandidateCount": 9156,
-        "cnApi": "https://api.bilibili.com/pgc/view/web/season?season_id=38271",
-        "intlApi": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=2120273"
-      },
       "mappingStatus": {
-        "code": "confirmed",
-        "reason": "官方元数据已匹配；实际播放权限另行确认",
+        "code": "domestic-edition",
+        "reason": "ss38271 已排除：用户实测为国区片源。第二季两版均为 13 集，但各集发布时间和封面均不同。东南亚对应 ID 仍待核实，将继续检查其他候选。",
         "checkedAt": "2026-12-23",
-        "candidateIds": []
+        "candidateIds": [],
+        "excludedCnIds": [
+          38271
+        ]
       }
     },
     {
       "intlId": 2119408,
-      "cnId": 28759,
+      "cnId": null,
       "title": "秘宝之国",
       "regions": [
         "AU",
@@ -191686,18 +191678,14 @@
         "year": 2021,
         "quarter": "spring"
       },
-      "mappingEvidence": {
-        "method": "Official title with complete synopsis or matching episode count and exact publication time; ambiguous editions checked using episode sections, season/SP labels and platform dates",
-        "checkedAt": "2026-12-23",
-        "checkedCandidateCount": 9156,
-        "cnApi": "https://api.bilibili.com/pgc/view/web/season?season_id=28759",
-        "intlApi": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=2119408"
-      },
       "mappingStatus": {
-        "code": "confirmed",
-        "reason": "官方元数据已匹配；实际播放权限另行确认",
+        "code": "domestic-edition",
+        "reason": "ss28759 已排除：用户实测为国区片源。两版均为 10 集，但各集发布时间和封面均不同。东南亚对应 ID 仍待核实，将继续检查其他候选。",
         "checkedAt": "2026-12-23",
-        "candidateIds": []
+        "candidateIds": [],
+        "excludedCnIds": [
+          28759
+        ]
       }
     },
     {
@@ -192584,7 +192572,7 @@
     },
     {
       "intlId": 2118715,
-      "cnId": 48519,
+      "cnId": null,
       "title": "神道帝尊",
       "regions": [
         "AU",
@@ -192867,18 +192855,14 @@
         "year": 2024,
         "quarter": "autumn"
       },
-      "mappingEvidence": {
-        "method": "Official title with complete synopsis or matching episode count and exact publication time; ambiguous editions checked using episode sections, season/SP labels and platform dates",
-        "checkedAt": "2026-12-23",
-        "checkedCandidateCount": 9156,
-        "cnApi": "https://api.bilibili.com/pgc/view/web/season?season_id=48519",
-        "intlApi": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=2118715"
-      },
       "mappingStatus": {
-        "code": "confirmed",
-        "reason": "官方元数据已匹配；实际播放权限另行确认",
+        "code": "domestic-edition",
+        "reason": "ss48519 已排除：用户实测为国区片源。两版 48 集发布时间相同，但分集封面和附加内容不同。东南亚对应 ID 仍待核实，将继续检查其他候选。",
         "checkedAt": "2026-12-23",
-        "candidateIds": []
+        "candidateIds": [],
+        "excludedCnIds": [
+          48519
+        ]
       }
     },
     {
