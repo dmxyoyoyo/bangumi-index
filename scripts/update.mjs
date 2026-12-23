@@ -1,7 +1,9 @@
 import {readJson,writeJson,saveCatalog,getJson,today} from './shared.mjs';
+import {clearRejectedMappings} from './mapping.mjs';
 import {setTimeout as delay} from 'node:timers/promises';import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url),{validate,countries}=require('../dist/catalog.js'),c=await readJson('dist/catalog.json'),day=today();
 const excluded=new Set((await readJson('data/excluded-seasons.json',{items:[]})).items.map(x=>x.intlId));c.items=c.items.filter(x=>!excluded.has(x.intlId));
+clearRejectedMappings(c.items,await readJson('data/mapping-exclusions.json'));
 const byId=new Map(c.items.filter(x=>x.intlId).map(x=>[x.intlId,x])),chineseOnly=c.items.filter(x=>!x.intlId),found=new Map(),pages=[];
 const regionHistory=await readJson('data/sea-region-history.json',{});
 const linkedIntlIds=new Set((await readJson('data/user-links.json',[])).map(seed=>seed.intlId).filter(id=>Number.isSafeInteger(id)&&id>0&&!excluded.has(id)));

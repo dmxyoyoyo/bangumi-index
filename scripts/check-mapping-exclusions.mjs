@@ -18,17 +18,30 @@ try{
  assert.equal(candidatesFor(item,metadata,localized,[candidate]).length,1,'Production country alone must not exclude Chinese animation');
  assert.equal(candidatesFor(item,metadata,localized,[candidate],[10]).length,0);
  assert.equal(verifiedOriginalMapping(item,metadata,candidate,verification,[10]),false,'An old manual record cannot override a confirmed edition rejection');
- await save('dist/catalog.json',{meta:{},items:[item]});
+ await save('dist/catalog.json',{meta:{},items:[{...item,cnId:null}]});
  await save('data/cn-metadata.json',{10:candidate});
  await save('data/intl-metadata.json',{1:metadata});
  await save('data/localized-metadata.json',{1:localized});
- await save('data/mapping-verifications.json',{1:verification});
- await save('data/mapping-exclusions.json',{1:{cnIds:[10],checkedAt:'2026-10-21',reason:'用户实测为国区片源。'}});
  const run=async()=>{
   const result=spawnSync(process.execPath,[join(temp,'scripts/diagnose.mjs')],{cwd:temp,encoding:'utf8'});
   assert.equal(result.status,0,result.stderr);
   return JSON.parse(await readFile(join(temp,'dist/catalog.json'),'utf8')).items[0];
  };
+ // A first-time match has no exclusion history. A single localised title and synopsis can identify the wrong edition.
+ await save('data/mapping-exclusions.json',{});
+ await save('data/mapping-verifications.json',{});
+ const episode={available:true,mainCount:48,extraCount:0,firstPublishedAt:1729558800000,firstCover:'a'.repeat(32)};
+ for(const mismatch of [null,{firstPublishedAt:1618452000000},{extraCount:69},{firstCover:'b'.repeat(32)}]){
+  await save('data/mapping-episodes.json',{intl:{1:episode},cn:mismatch?{10:{...episode,...mismatch}}:{}});
+  const pending=await run();
+  assert.equal(pending.cnId,null,'A unique Chinese-language candidate still needs consistent edition evidence');
+  assert.equal(pending.mappingStatus.code,'not-found');
+ }
+ await save('data/mapping-episodes.json',{intl:{1:episode},cn:{10:episode}});
+ assert.equal((await run()).cnId,10,'A verified international edition can still have a Chinese title');
+ await save('data/mapping-episodes.json',{intl:{},cn:{}});
+ await save('data/mapping-exclusions.json',{1:{cnIds:[10],reason:'用户实测为国区片源。'}});
+ await save('data/mapping-verifications.json',{1:verification});
  for(let attempt=0;attempt<2;attempt++){const result=await run();assert.equal(result.cnId,null);assert.equal(result.mappingStatus.code,'domestic-edition');assert.deepEqual(result.mappingStatus.excludedCnIds,[10]);assert.equal(result.mappingEvidence,undefined);}
  await save('data/cn-metadata.json',{10:candidate,20:{...candidate,season_id:20}});
  const pending=await run();assert.equal(pending.cnId,null,'A replacement sharing only work metadata still needs edition evidence');assert.deepEqual(pending.mappingStatus.candidateIds,[20]);
@@ -72,7 +85,7 @@ try{
  const alternateVerified=await run();
  assert.equal(alternateVerified.cnId,40);assert.equal(alternateVerified.mappingStatus.preview,true);assert.deepEqual(alternateVerified.mappingStatus.excludedCnIds,[10]);
  const day=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Shanghai'});
- await save('dist/catalog.json',{meta:{},items:[{...item,cnId:null,historicalRegions:['SG']}]});
+ await save('dist/catalog.json',{meta:{},items:[{...item,mappingEvidence:{method:'stale'},historicalRegions:['SG']}]});
  await save('data/intl-metadata.json',{1:{...metadata,id:1,payPolicy:'FREE',checkedAt:day},3:{id:3,available:false,checkedAt:day},5:{id:5,available:false,checkedAt:day}});
  await save('data/localized-metadata.json',{1:{...localized,checkedAt:day}});
  await save('data/user-links.json',[{id:30,intlId:3},{id:40,intlId:4}]);
@@ -103,6 +116,8 @@ try{
  assert(refreshed.some(x=>x.intlId===5),'An official sitemap entry must be rechecked after a same-day lookup did not return metadata');
  assert(refreshed.some(x=>x.intlId===6&&x.regions.includes('TH')),'A season listed during the same run must be added before the Chinese scan without a manual seed');
  const regionUnknown=refreshed.find(x=>x.intlId===1), regionKnown=refreshed.find(x=>x.intlId===2);
+ assert.equal(regionUnknown.cnId,null,'Rejected pairs must enter discovery on the first refresh');
+ assert.equal(regionUnknown.mappingEvidence,undefined);
  assert.deepEqual(regionUnknown.regions,[],'An empty current list does not inherit historical countries as current');
  assert.deepEqual(regionUnknown.historicalRegions,['ID','TH']);
  assert.deepEqual(regionKnown.regions,['TH']);

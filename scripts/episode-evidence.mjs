@@ -1,4 +1,4 @@
-import {nameKey,previewAssets,isPreviewPage} from './mapping.mjs';
+import {nameKey,coverAsset,previewAssets,isPreviewPage} from './mapping.mjs';
 import {contentQueue,contentReview,episodeIds,addedContent} from './content-recheck.mjs';
 import {readJson,writeJson,getJson,today,SourceError} from './shared.mjs';
 import {setTimeout as delay} from 'node:timers/promises';
@@ -34,6 +34,7 @@ export async function collectEpisodeEvidence({catalog,chinese,metadata={},cache=
      next.intl[id]={available:true,mainCount:main.length,extraCount:extras.reduce((n,section)=>n+section.episodes.length,0),
       firstPublishedAt:Number.isFinite(time)&&time>0?time:null,mainEpisodeIds:episodeIds(main),checkedAt:day,
       contentAttemptAt:day,contentCheckedAt:day,...(previews.length?{previews}:{})};
+     if(!item.cnId&&main[0]?.cover)next.intl[id].firstCover=coverAsset(main[0].cover);
      const change=addedContent(previous,next.intl[id]);
      if(change.episodes||change.previews)changes.push({id,...change});
     }else{
@@ -57,6 +58,7 @@ export async function collectEpisodeEvidence({catalog,chinese,metadata={},cache=
    if(!Array.isArray(main)&&!upcoming||!Array.isArray(j.result?.section))throw new Error('Chinese episode source returned invalid data for '+id);
    const extra=j.result.section.flatMap(x=>{if(!Array.isArray(x.episodes))throw new Error('Chinese episode section returned invalid data');return x.episodes;});
    next.cn[id]={available:true,mainCount:upcoming?0:main.length,extraCount:extra.length,firstPublishedAt:candidate.firstEpisodePublishedAt||null,checkedAt:day};
+   if(main?.[0]?.cover)next.cn[id].firstCover=coverAsset(main[0].cover);
   }
   await pause(1200);
  }

@@ -12,7 +12,9 @@ scripts/bilibili-discovery.mjs 读取 data/bilibili-discovery-sources.json 中�
 
 专栏发现、旧卡片核查和关联季度已纳入每日两次的既有更新。接口失败保留已确认数据及核查进度；出现限流后停止本轮后续补录请求，下次继续。data/bilibili-discovery.json、bilibili-linked.json 和 bilibili-videos.json 保存来源与核查状态。
 
-东南亚目录中，用户实测确认跳转为国区片源的 7 组对应保存在 data/mapping-exclusions.json，归入“已排除国区片源 · 东南亚 ID 待核实”。每天两次更新会同时排除这些错误 ID 的自动匹配与旧人工记录恢复，但继续查找同一国际版作品的其他 SS ID。这些作品的新候选须再核对两端正片集数、额外章节数和首集发布时间，或由人工确认国际版片源后记录，避免只凭同作品标题与简介再次误配。新作品与新核实对应仍自动加入。排除规则只针对具体对应，不以“中国大陆”制作地区作判断。标题显示修正保存在 data/title-overrides.json，后续更新继续生效。
+东南亚目录将用户实测确认的错误配对保存在 data/mapping-exclusions.json。每轮更新先清除被排除的配对，再查找同一国际版作品的其他 SS ID。原国区条目仍保留在哔哩哔哩目录中。
+
+新匹配的国创作品和有误配记录的作品，即使只有一个同名候选，也要核对正片集数、附加内容数量和首集发布时间。两端都能提取首集封面文件标识时，还要核对标识是否一致。预告页须匹配预告封面与发布时间。人工核实的国际版对应在 data/mapping-verifications.json 中标记为 `edition: "international"`，仍受排除名单约束。标题显示修正保存在 data/title-overrides.json，后续更新继续生效。
 
 B站目录提供东南亚 11 国番剧记录、国际版 ID 和已核实的中国版 ss ID。作品中文译名时保留官方名称，无法确认原名语言时如实标注。
 
