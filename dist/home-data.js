@@ -1,1 +1,1 @@
-window.PLATFORM_COUNTS={"sea":2261,"gamer":1937,"bilibili":8109};
+window.PLATFORM_COUNTS={"sea":2275,"gamer":1937,"bilibili":8110};

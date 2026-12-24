@@ -193779,6 +193779,21 @@
       "sourceUrl": "https://api.bilibili.com/pgc/season/index/result",
       "checkedAt": "2026-12-22",
       "verification": "official-index-history"
+    },
+    {
+      "id": 39895,
+      "title": "万圣街",
+      "cover": "http://i0.hdslb.com/bfs/bangumi/image/c37c7cf03403a88cb0c3756842115ef1c0727279.jpg",
+      "type": 4,
+      "sourceType": 4,
+      "mediaId": 28235589,
+      "indexShow": "全24话",
+      "firstEpisode": 429890,
+      "isFinish": true,
+      "historical": true,
+      "sourceUrl": "https://api.bilibili.com/pgc/season/index/result",
+      "checkedAt": "2026-12-24",
+      "verification": "official-index-history"
     }
   ]
 }
