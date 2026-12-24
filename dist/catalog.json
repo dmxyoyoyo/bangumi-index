@@ -33,11 +33,11 @@
           "complete": true
         }
       ],
-      "uniqueIds": 383,
+      "uniqueIds": 382,
       "sitemapIds": 5202,
       "lateIds": 0,
       "metadataChecked": 5045,
-      "unavailable": 1,
+      "unavailable": 2,
       "checkedAt": "2026-12-24"
     },
     "titleNote": "中文标题优先使用官方简体中文与 Bangumi 名称；简繁转换仅用于中文标题，日文原名保留来源写法。拉丁字母品牌名称可能保留官方名称。",
@@ -47,8 +47,8 @@
       "candidate-unavailable": 2,
       "domestic-edition": 9
     },
-    "lastSuccessfulRefresh": "2026-12-23T18:57:24.288Z",
-    "lastRefreshAttempt": "2026-12-23T18:57:24.288Z",
+    "lastSuccessfulRefresh": "2026-12-24T04:06:01.071Z",
+    "lastRefreshAttempt": "2026-12-24T04:06:01.071Z",
     "refreshStatus": "updated",
     "cachedSources": []
   },
@@ -97278,7 +97278,7 @@
       "catalogCheckedAt": "2026-12-17",
       "regionCheckedAt": "2026-12-17",
       "seaTitle": "The Heike Story",
-      "seaTitleSource": "官方国际版",
+      "seaTitleSource": "历史目录",
       "japaneseTitle": "平家物語",
       "originalName": "平家物語",
       "originalNameStatus": "japanese",
@@ -182358,8 +182358,8 @@
         "剧场版「鬼灭之刃」无限城篇」泰配版（泰语配音版）",
         "剧场版「鬼灭之刃」无限城篇」（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-17",
-      "regionCheckedAt": "2026-12-17",
+      "catalogCheckedAt": "2026-12-24",
+      "regionCheckedAt": "2026-12-24",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
