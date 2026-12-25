@@ -1,47 +1,86 @@
 {
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2026-12-26",
   "range": [
-    408456,
-    408956
+    408957,
+    409457
   ],
   "backfillRange": [
-    310959,
-    312865
+    312866,
+    313366
   ],
-  "backfillNext": 312866,
-  "validCandidates": 9586,
-  "added": 10,
-  "missing": 2642,
-  "forwardNext": 408957,
+  "backfillNext": 313367,
+  "validCandidates": 9607,
+  "added": 21,
+  "missing": 2339,
+  "forwardNext": 409458,
   "indexCandidates": 19,
   "requestBudget": 4000,
   "backfillLimit": 2000,
-  "recheckQueued": 129,
+  "recheckQueued": 450,
   "refreshStatus": "updated",
   "refreshWarning": null,
-  "lastAttemptAt": "2026-12-25",
+  "lastAttemptAt": "2026-12-26",
   "publicationRange": null,
   "contentReview": {
-    "day": "2026-12-25",
+    "day": "2026-12-26",
     "total": 2241,
-    "attempted": 2241,
-    "verified": 2228,
+    "attempted": 1175,
+    "verified": 1169,
     "changes": [
       {
-        "id": 324723,
+        "id": 281543,
+        "episodes": 0,
+        "previews": 1
+      },
+      {
+        "id": 350617,
         "episodes": 1,
         "previews": 0
       },
       {
-        "id": 280591,
-        "episodes": 14,
+        "id": 362634,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 381208,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 323880,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 292531,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 292532,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 323905,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 369663,
+        "episodes": 1,
         "previews": 0
       }
     ],
     "warning": null
   },
   "dubRanges": [],
-  "recentRecheck": null,
-  "recentRecheckChecked": 113,
+  "recentRecheck": {
+    "oldest": 396957,
+    "newest": 408956,
+    "offset": 1634
+  },
+  "recentRecheckChecked": 1200,
   "backfillThrough": 388592
 }

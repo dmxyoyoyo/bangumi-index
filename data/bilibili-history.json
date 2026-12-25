@@ -193794,6 +193794,21 @@
       "sourceUrl": "https://api.bilibili.com/pgc/season/index/result",
       "checkedAt": "2026-12-24",
       "verification": "official-index-history"
+    },
+    {
+      "id": 411160,
+      "title": "我叫白小飞·黑小飞觉醒",
+      "cover": "https://i0.hdslb.com/bfs/bangumi/image/15e0c0bb80e94a5c441a8802456dcb99740727a2.png",
+      "type": 2,
+      "sourceType": 4,
+      "mediaId": 576091078,
+      "indexShow": "2026年12月28日上映",
+      "firstEpisode": 9306784,
+      "isFinish": false,
+      "historical": true,
+      "sourceUrl": "https://api.bilibili.com/pgc/season/index/result",
+      "checkedAt": "2026-12-25",
+      "verification": "official-index-history"
     }
   ]
 }
