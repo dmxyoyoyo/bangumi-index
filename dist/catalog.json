@@ -34,9 +34,9 @@
         }
       ],
       "uniqueIds": 397,
-      "sitemapIds": 5202,
+      "sitemapIds": 5232,
       "lateIds": 0,
-      "metadataChecked": 5059,
+      "metadataChecked": 5089,
       "unavailable": 1,
       "checkedAt": "2026-12-25"
     },
@@ -47,8 +47,8 @@
       "candidate-unavailable": 2,
       "domestic-edition": 9
     },
-    "lastSuccessfulRefresh": "2026-12-24T18:56:48.365Z",
-    "lastRefreshAttempt": "2026-12-24T18:56:48.365Z",
+    "lastSuccessfulRefresh": "2026-12-25T03:58:51.007Z",
+    "lastRefreshAttempt": "2026-12-25T03:58:51.007Z",
     "refreshStatus": "updated",
     "cachedSources": []
   },
@@ -80777,7 +80777,7 @@
       "release": {
         "status": "aired",
         "confirmed": true,
-        "date": "1999-10-20",
+        "date": "1999-10-19",
         "source": "B站国际版",
         "evidenceUrl": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=37976&s_locale=zh_CN",
         "checkedAt": "2026-12-25",
@@ -108475,7 +108475,7 @@
       "release": {
         "status": "aired",
         "confirmed": true,
-        "date": "2022-01-10",
+        "date": "2022-01-09",
         "source": "B站国际版",
         "evidenceUrl": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=1044832&s_locale=zh_CN",
         "checkedAt": "2026-12-25",
@@ -163304,8 +163304,8 @@
         "关于我转生变成史莱姆这档事 第四季",
         "Tensei shitara Slime Datta Ken 4th Season"
       ],
-      "catalogCheckedAt": "2026-12-18",
-      "regionCheckedAt": "2026-12-18",
+      "catalogCheckedAt": "2026-12-25",
+      "regionCheckedAt": "2026-12-25",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -168052,8 +168052,8 @@
         "Người vợ đầu bếp đáng yêu",
         "萌妻食神"
       ],
-      "catalogCheckedAt": "2026-12-18",
-      "regionCheckedAt": "2026-12-18",
+      "catalogCheckedAt": "2026-12-25",
+      "regionCheckedAt": "2026-12-25",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -180989,8 +180989,8 @@
         "容易对付的恶魔大人",
         "Kanan-sama wa Akumade Choroi"
       ],
-      "catalogCheckedAt": "2026-12-18",
-      "regionCheckedAt": "2026-12-18",
+      "catalogCheckedAt": "2026-12-25",
+      "regionCheckedAt": "2026-12-25",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -181061,8 +181061,8 @@
         "The Angel Next Door Spoils Me Rotten Season 2",
         "邻家的天使同学2期"
       ],
-      "catalogCheckedAt": "2026-12-18",
-      "regionCheckedAt": "2026-12-18",
+      "catalogCheckedAt": "2026-12-25",
+      "regionCheckedAt": "2026-12-25",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -181864,8 +181864,8 @@
         "被追放的转生重骑士用游戏知识开无双",
         "被放逐的重骑士用游戏知识开无双"
       ],
-      "catalogCheckedAt": "2026-12-18",
-      "regionCheckedAt": "2026-12-18",
+      "catalogCheckedAt": "2026-12-25",
+      "regionCheckedAt": "2026-12-25",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -186243,7 +186243,7 @@
       "nameSourceUrl": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=2455766&s_locale=zh_CN",
       "release": {
         "status": "aired",
-        "confirmed": false,
+        "confirmed": true,
         "date": "2026-12-24",
         "source": "B站国际版",
         "evidenceUrl": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=2455766&s_locale=zh_CN",
