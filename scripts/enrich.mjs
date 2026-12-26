@@ -11,6 +11,18 @@ const excluded=new Set((await readJson('data/excluded-seasons.json',{items:[]}))
 const intl=await readJson('data/intl-metadata.json',await readJson('research/intl-metadata.json',{}));
 const zh=await readJson('data/localized-metadata.json',await readJson('research/localized-metadata.json',{}));
 const cn=await readJson('data/cn-metadata.json',await readJson('research/cn-metadata.json',{}));
+// Bootstrap only missing season data. Never replace a later response or an unavailable flag.
+for(const seed of await readJson('data/cn-preview-seeds.json',[])){
+ const record=cn[seed.season_id]??=seed;
+ if(seed.alternateTitles){
+  const item=c.items.find(x=>x.cnId===seed.season_id);
+  if(item)item.aliases=[...new Set([...(item.aliases||[]),...seed.alternateTitles])];
+ }
+ for(const pv of record.previews||[]){
+  const known=seed.previews.find(x=>x.id===pv.id&&x.asset===pv.asset&&x.publishedAt===pv.publishedAt);
+  if(known?.bvid&&!pv.bvid)pv.bvid=known.bvid;
+ }
+}
 const dump=await readJson('research/bangumi-anime.json',null),saved=await readJson('data/bangumi-subjects.json',{}),manual=await readJson('data/title-overrides.json',{});
 export function key(text){return String(text||'').normalize('NFKC').toLowerCase().replace(/&amp;/g,'&').replace(/[\p{P}\p{S}\p{Z}\s]/gu,'');}
 function aliases(s){const block=s.infobox?.match(/\|别名\s*=\s*\{([\s\S]*?)\}/)?.[1]||'';return [...block.matchAll(/\[([^\]\r\n]+)\]/g)].map(x=>x[1].split('|').at(-1).trim());}

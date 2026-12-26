@@ -57,7 +57,8 @@ export function previewAssets(sections=[]){
   ).map(ep=>{
    const id=episodeId(ep),asset=coverAsset(ep.cover);
   const time=ep.pub_time?Number(ep.pub_time)*1000:Date.parse(ep.publish_time);
-   return {asset,publishedAt:Number.isFinite(time)&&time>0?time:null,...(id?{id}:{})};
+   const bvid=/^BV[0-9A-Za-z]{10}$/.test(ep.bvid)?ep.bvid:null;
+   return {asset,publishedAt:Number.isFinite(time)&&time>0?time:null,...(id?{id}:{}),...(bvid?{bvid}:{})};
   });
  });
 }

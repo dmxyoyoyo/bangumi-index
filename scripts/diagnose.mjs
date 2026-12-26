@@ -57,6 +57,9 @@ for(const item of c.items){const candidates=matches.get(item.intlId)||[],officia
  else{code='not-found';reason='已检查的中国版候选中没有标题与完整简介均一致的条目；可能尚未同步、未覆盖对应 ID，或两端简介不同。';}
  item.mappingStatus={code,reason,checkedAt:day,candidateIds:associated&&!item.cnId?[associated.season_id]:(candidates.length?candidates:sameName).map(x=>x.season_id)};
  if(preview)item.mappingStatus.preview=true;
+ // A sequel trailer may be attached to an existing season with full episodes.
+ const pvs=(cnById.get(item.cnId)?.previews||[]).filter(p=>p.id&&matchesPreviews([p],episodes.intl[item.intlId]?.previews)).sort((a,b)=>b.publishedAt-a.publishedAt);
+ if(pvs.length)item.mappingStatus.previewEpisodes=pvs.map(({id,bvid})=>bvid?{id,bvid}:{id});
  if(excludedIds(item).length)item.mappingStatus.excludedCnIds=excludedIds(item);
 }
 Catalog.validate(c.items);c.meta.mappingNote='未开播、接口未返回、版本歧义与尚未找到对应项分别标注；开播状态不等于中国版可播放状态。';c.meta.diagnosis=c.items.reduce((a,x)=>(a[x.mappingStatus.code]=(a[x.mappingStatus.code]||0)+1,a),{});await saveCatalog(c);

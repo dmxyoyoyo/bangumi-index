@@ -53,14 +53,15 @@ if('${stage}'==='episode-evidence'&&internationalOnly)await writeFile('data/mapp
  warning:process.env.TEST_CACHED==='intl'?'Rate-limited':null
 }}));
 if('${stage}'==='refresh-cn')await writeFile('data/cn-discovery.json',JSON.stringify({refreshStatus:process.env.TEST_CACHED==='cn'?'cached':'updated',
- recentRecheckChecked:1200,contentReview:{total:1,attempted:1,verified:1,changes:[{id:278118,episodes:1,previews:0}]}
+ requested:3960,lookaheadChecked:750,neighboursChecked:240,recentRecheckChecked:1200,contentReview:{total:1,attempted:1,verified:1,changes:[{id:278118,episodes:1,previews:0}]}
 }));
 if('${stage}'==='diagnose'&&process.env.TEST_CACHED==='healthy'){
  const catalog=JSON.parse(await readFile('dist/catalog.json','utf8'));
  catalog.items.find(item=>item.intlId===2).cnId=381208;
  await writeFile('dist/catalog.json',JSON.stringify(catalog));
 }
-if('${stage}'==='bilibili')await writeFile('dist/bilibili-catalog.json',JSON.stringify({meta:{refreshStatus:process.argv.includes('--skip-chinese')||process.env.TEST_CACHED==='directory'?'cached':'updated'}}));
+if('${stage}'==='gamer')await writeFile('dist/gamer-catalog.json',JSON.stringify({meta:{records:25,lastSuccessfulRefresh:'2026-10-24T17:00:00Z'}}));
+if('${stage}'==='bilibili')await writeFile('dist/bilibili-catalog.json',JSON.stringify({meta:{records:50,lastSuccessfulRefresh:'2026-10-25',refreshStatus:process.argv.includes('--skip-chinese')||process.env.TEST_CACHED==='directory'?'cached':'updated'}}));
 if('${stage}'==='check'&&process.env.TEST_CHECK_FAIL==='1')process.exit(1);`);
  const lastSuccess='2026-10-23T01:00:00Z',initial={meta:{lastSuccessfulRefresh:lastSuccess},items:[
   {intlId:1,cnId:278118,title:'已收录番剧'},{intlId:2,cnId:null,title:'今早发现'},{intlId:3,cnId:null,title:'继续待核实'}
@@ -77,6 +78,9 @@ if('${stage}'==='check'&&process.env.TEST_CHECK_FAIL==='1')process.exit(1);`);
   assert.equal(catalog.meta.refreshStatus,mode==='healthy'?'updated':'partial');
   const summary=await readFile(join(temp,'summary.md'),'utf8');
   assert(summary.includes('已收录番剧（ss278118）新增正片 1 集'));
+  assert(summary.includes('巴哈姆特动画疯（25 条）已同步，最近成功日期 2026-10-25'));
+  assert(summary.includes('哔哩哔哩国区目录（50 条）'+(['cn','directory'].includes(mode)?'沿用上次数据':'已同步')));
+  assert.equal(summary.includes('本轮查询 3960 个国区季号'),mode!=='cn');
   if(mode==='healthy'){
    assert.notEqual(catalog.meta.lastSuccessfulRefresh,lastSuccess);assert.deepEqual(catalog.meta.cachedSources,[]);
    assert(summary.includes('本轮复查 1200')&&summary.includes('今早发现 → ss381208')&&summary.includes('继续待核实（3）'));

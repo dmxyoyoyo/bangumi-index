@@ -37,18 +37,24 @@ const cachedSources=[];
 if(!offline){
  if(skipChinese)cachedSources.push('中国版 ID 补查');
  if(episodeEvidence.intlContentReview?.warning)cachedSources.push('东南亚国际版分集检查');
- if((await readJson('dist/bilibili-catalog.json')).meta.refreshStatus==='cached')cachedSources.push('哔哩哔哩国区目录');
+ const domestic=(await readJson('dist/bilibili-catalog.json')).meta;
+ if(domestic.refreshStatus==='cached')cachedSources.push('哔哩哔哩国区目录');
  c.meta.lastRefreshAttempt=new Date().toISOString();c.meta.refreshStatus=cachedSources.length?'partial':'updated';c.meta.cachedSources=cachedSources;
  if(!cachedSources.length)c.meta.lastSuccessfulRefresh=c.meta.lastRefreshAttempt;
  c.meta.updatedAt=today();await saveCatalog(c);
  if(cachedSources.length)console.warn('::warning::本轮已通过数据检查，但以下来源沿用缓存：'+cachedSources.join('、')+'。未改写上次完整更新时间。');
  if(summaryPath){
   let summary='## 番剧目录更新结果\n\n'+(cachedSources.length?'本轮部分更新成功，以下来源沿用上次数据：'+cachedSources.join('、')+'。下次定时任务会继续尝试。':'三个平台的必需来源均已更新并通过数据检查。')+'\n\n东南亚记录：'+c.items.length+'；已核实 ID：'+c.items.filter(x=>x.cnId).length+'。\n';
+  const gamer=(await readJson('dist/gamer-catalog.json')).meta;
+  summary+='- 哔哩哔哩国区目录（'+domestic.records+' 条）'+(domestic.refreshStatus==='cached'?'沿用上次数据':'已同步')+'，最近成功日期 '+domestic.lastSuccessfulRefresh.slice(0,10)+'\n';
+  summary+='- 巴哈姆特动画疯（'+gamer.records+' 条）已同步，最近成功日期 '+new Date(gamer.lastSuccessfulRefresh).toLocaleDateString('sv-SE',{timeZone:'Asia/Shanghai'})+'\n';
+  summary+='- Bilibili 东南亚目录已同步，国区季号'+(skipChinese?'沿用上次数据':'已检查')+'，国际版分集'+(episodeEvidence.intlContentReview?.warning?'部分沿用上次数据':'已检查')+'。\n';
   const summaryTitle=value=>value?.replace(/\s+/g,' ').replace(/[\\[\]<>]/g,'\\$&')||'番剧';
   const matched=c.items.filter(item=>item.intlId&&item.cnId&&previousMappings.get(item.intlId)!==item.cnId);
   const pending=c.items.filter(item=>item.intlId&&!item.cnId).sort((a,b)=>
    (b.firstSeenAt||b.release?.date||'').localeCompare(a.firstSeenAt||a.release?.date||''));
   summary+='\n### 东南亚条目国区季号匹配\n\n';
+  if(!skipChinese)summary+='本轮查询 '+cnDiscovery.requested+' 个国区季号，包含向前抽查 '+cnDiscovery.lookaheadChecked+' 个，命中后追加检查相邻季号 '+cnDiscovery.neighboursChecked+' 个。\n\n';
   if(!skipChinese)summary+='本轮复查 '+(cnDiscovery.recentRecheckChecked||0)+' 个近期未返回的季号。\n\n';
   summary+='本轮新确认或修正 '+matched.length+' 条，待匹配 '+pending.length+' 条。\n';
   for(const item of matched.slice(0,20))summary+='- '+summaryTitle(item.title)+' → ss'+item.cnId+'\n';

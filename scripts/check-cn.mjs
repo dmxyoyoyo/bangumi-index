@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import Catalog from '../dist/catalog.js';
 import {readFile} from 'node:fs/promises';
 import {collectChinese,collectIndexSeeds} from './refresh-cn.mjs';
 import {normalizeOfficialDate,normalizePremiereDate,classifyRelease} from './release.mjs';
@@ -92,6 +93,29 @@ assert.equal(gapScan.cache[401185]?.previews?.[0]?.id,8949596,'Look further ahea
 assert.equal(gapScan.discovery.recentRecheckChecked,1200);
 assert.equal(gapScan.discovery.forwardNext,gapScan.discovery.range[1]+1);
 assert(gapRequests.length<=4000&&new Set(gapRequests).size===gapRequests.length);
+// A batch of trailers can appear thousands of IDs beyond the ongoing scan.
+const futureRequests=[],firstFuture=389120,secondFuture=389201;
+const farBatch={cache:{370000:{season_id:370000,title:'Older anime',type:1}},day,pause:async()=>{},
+ catalog:{items:[{intlId:73,firstSeenAt:day,title:'New anime',release:{status:'upcoming'}}]},metadata:{73:{title:'New anime'}},
+ request:async value=>{
+  if(value.includes('/index/result'))return {code:0,data:{list:[],has_next:0}};
+  const id=Number(new URL(value).searchParams.get('season_id'));futureRequests.push(id);
+  return [firstFuture,secondFuture].includes(id)?{code:0,result:{season_id:id,type:1,title:'New anime',episodes:[],section:[{title:'PV',episodes:[{id:56789}]}]}}:{code:-404};
+ }};
+const far=await collectChinese({...farBatch,discovery:{forwardNext:380000}});
+assert(far.cache[firstFuture]&&far.cache[secondFuture],'A distant public preview leads to nearby releases without a manual entry');
+assert(far.discovery.lookaheadChecked>0&&far.discovery.neighboursChecked>0);
+assert(futureRequests.length===far.discovery.requested&&futureRequests.length<=4000&&new Set(futureRequests).size===futureRequests.length);
+const nextFar=await collectChinese({...farBatch,cache:far.cache,discovery:far.discovery});
+assert.equal(nextFar.discovery.range[0],far.discovery.range[1]+1,'A distant preview must not skip the intervening seasons');
+assert.notEqual(nextFar.discovery.lookaheadOffset,far.discovery.lookaheadOffset);
+const existingSeason={title:'Existing',cnId:22,mappingStatus:{previewEpisodes:[{id:3001},{id:3000,bvid:'BV1AbCdEfGhJ'}]}};
+for(const q of ['ep3000','https://www.bilibili.com/bangumi/play/ep3000?from=x','BV1AbCdEfGhJ','https://www.bilibili.com/video/BV1AbCdEfGhJ/?from=x']){
+ assert.deepEqual(Catalog.filter([existingSeason],{query:q}),[existingSeason]);
+ assert.equal(Catalog.previewFor(existingSeason,q).id,3000,'The exact requested PV wins over a newer trailer on the same page');
+}
+assert.equal(Catalog.previewFor(existingSeason,'ss22').id,3001);
+assert.equal(Catalog.filter([existingSeason],{query:'ep300'}).length,0);
 const previewTime=Date.parse('2026-10-10T10:00:00+08:00'),asset='0123456789abcdef0123456789abcdef';
 const intlPreview={intlId:90,title:'New Original Anime',release:{status:'upcoming'}},previewId=370626;
 const previewScan=await collectChinese({

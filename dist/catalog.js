@@ -5,8 +5,14 @@ const origins={all:'全部',japan:'日本',china:'中国',other:'其他'};
 const Filters=typeof module!=='undefined'&&module.exports?require('./sea-filters.js'):root.SeaFilters;
 function clean(text){return String(text||'').normalize('NFKC').toLocaleLowerCase().replace(/\s+/g,' ').trim();}
 function chineseLink(item){return Number.isSafeInteger(item.cnId)&&item.cnId>0?'https://www.bilibili.com/bangumi/play/ss'+item.cnId:null;}
+function previewId(q){return clean(q).match(/(?:^|\/)(ep\d+|bv[0-9a-z]{10})(?=[/?#]|$)/)?.[1];}
+function previewFor(item,id){
+ const previews=item.mappingStatus?.previewEpisodes;
+ return id?previews?.find(p=>'ep'+p.id===id||p.bvid?.toLowerCase()===id):previews?.[0];
+}
 function filter(items,options={}){
  const q=clean(options.query),ss=q.match(/(?:^ss|\/ss)(\d+)/),sea=q.match(/bilibili\.tv\/(?:[a-z]{2}\/)?(?:play|media)\/(\d+)/);
+ const preview=previewId(q);
  const result=items.filter(item=>{
   if(options.origin&&options.origin!=='all'&&item.originCategory!==options.origin)return false;
   if(options.region&&!(item.regions||[]).includes(options.region))return false;
@@ -16,6 +22,7 @@ function filter(items,options={}){
   if(['upcoming','aired','unknown'].includes(options.status)&&item.release?.status!==options.status)return false;
   if(ss)return item.cnId===Number(ss[1])||item.mappingStatus?.code==='candidate-unavailable'&&item.mappingStatus.candidateIds?.includes(Number(ss[1]));
   if(sea)return item.intlId===Number(sea[1]);
+  if(preview)return Boolean(previewFor(item,preview));
   return !q||clean([item.title,item.seaTitle,item.japaneseTitle,item.originalName,item.officialTitle,Filters.searchText(item),...item.aliases||[],item.intlId,item.cnId,...(item.mappingStatus?.code==='candidate-unavailable'?item.mappingStatus.candidateIds||[]:[])].filter(Boolean).join(' ')).includes(q);
  });
  const sort=options.sort||'mapped';
@@ -33,7 +40,7 @@ function validate(items){
  }
  return true;
 }
-const api={countries,origins,filter,chineseLink,validate};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.Catalog=api;
+const api={countries,origins,filter,chineseLink,validate,previewFor:(item,query)=>previewFor(item,previewId(query))};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.Catalog=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
 
 
