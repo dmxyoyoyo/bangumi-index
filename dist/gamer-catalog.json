@@ -4,7 +4,7 @@
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 70,
     "records": 1937,
-    "lastSuccessfulRefresh": "2026-12-26T05:27:22.927Z",
+    "lastSuccessfulRefresh": "2026-12-26T17:47:37.519Z",
     "titleNote": "主标题优先精确匹配的 Bangumi 中文名，其余使用动画疯官方译名并转换为简体；下方保留官方繁体名，日文原名来自巴哈姆特 ACG 资料或 Bangumi 精确匹配，保留原文写法并支持检索。非日本作品展示其原文名称；资料不足时显示日文原名待核实。"
   },
   "items": [
@@ -65,33 +65,6 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "冒險",
-          "奇幻"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114203,
-      "title": "朱色假面",
-      "officialTitle": "朱色假面",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/57/0000146157.JPG",
-      "japaneseTitle": "朱色の仮面",
-      "originalTitle": "朱色の仮面",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146157",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114203",
-      "date": "2026/10",
-      "episodes": 11,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114203"
-    },
-    {
-      "classification": {
-        "attributes": [
           "戀愛",
           "歷史",
           "黑暗"
@@ -115,6 +88,33 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114200"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "冒險",
+          "奇幻"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114203,
+      "title": "朱色假面",
+      "officialTitle": "朱色假面",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/57/0000146157.JPG",
+      "japaneseTitle": "朱色の仮面",
+      "originalTitle": "朱色の仮面",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146157",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114203",
+      "date": "2026/10",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114203"
     },
     {
       "classification": {
@@ -604,33 +604,6 @@
     {
       "classification": {
         "attributes": [
-          "校園",
-          "喜劇",
-          "青春"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114209,
-      "title": "学生会也有洞！",
-      "officialTitle": "學生會也有洞！",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144986.JPG",
-      "japaneseTitle": "生徒会にも穴はある！",
-      "originalTitle": "生徒会にも穴はある！",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/554779",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/554779",
-      "date": "2026/10",
-      "episodes": 11,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114209"
-    },
-    {
-      "classification": {
-        "attributes": [
           "冒險",
           "異世界",
           "奇幻",
@@ -711,6 +684,33 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114181"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "校園",
+          "喜劇",
+          "青春"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114209,
+      "title": "学生会也有洞！",
+      "officialTitle": "學生會也有洞！",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144986.JPG",
+      "japaneseTitle": "生徒会にも穴はある！",
+      "originalTitle": "生徒会にも穴はある！",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/554779",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/554779",
+      "date": "2026/10",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114209"
     },
     {
       "classification": {
@@ -801,33 +801,6 @@
     {
       "classification": {
         "attributes": [
-          "冒險",
-          "異世界",
-          "科幻"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114212,
-      "title": "一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活",
-      "officialTitle": "一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/83/0000143583.JPG",
-      "japaneseTitle": "目覚めたら最強装備と宇宙船持ちだったので 、一戸建て目指して傭兵として自由に生きたい",
-      "originalTitle": "目覚めたら最強装備と宇宙船持ちだったので 、一戸建て目指して傭兵として自由に生きたい",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/536270",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114212",
-      "date": "2026/10",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114212"
-    },
-    {
-      "classification": {
-        "attributes": [
           "動作",
           "機甲",
           "科幻"
@@ -912,6 +885,33 @@
     {
       "classification": {
         "attributes": [
+          "冒險",
+          "異世界",
+          "科幻"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114212,
+      "title": "一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活",
+      "officialTitle": "一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/83/0000143583.JPG",
+      "japaneseTitle": "目覚めたら最強装備と宇宙船持ちだったので 、一戸建て目指して傭兵として自由に生きたい",
+      "originalTitle": "目覚めたら最強装備と宇宙船持ちだったので 、一戸建て目指して傭兵として自由に生きたい",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/536270",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114212",
+      "date": "2026/10",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114212"
+    },
+    {
+      "classification": {
+        "attributes": [
           "喜劇",
           "悠閒"
         ],
@@ -967,33 +967,6 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "冒險",
-          "奇幻"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114206,
-      "title": "黑色五叶草 Season 2",
-      "officialTitle": "黑色五葉草 Season 2",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/46/0000146146.JPG",
-      "japaneseTitle": "ブラッククローバー 2nd Season",
-      "originalTitle": "ブラッククローバー 2nd Season",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146146",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114206",
-      "date": "2026/10",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114206"
-    },
-    {
-      "classification": {
-        "attributes": [
           "科幻",
           "喜劇"
         ],
@@ -1045,6 +1018,33 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114204"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "冒險",
+          "奇幻"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114206,
+      "title": "黑色五叶草 Season 2",
+      "officialTitle": "黑色五葉草 Season 2",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/46/0000146146.JPG",
+      "japaneseTitle": "ブラッククローバー 2nd Season",
+      "originalTitle": "ブラッククローバー 2nd Season",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146146",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114206",
+      "date": "2026/10",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114206"
     },
     {
       "classification": {
@@ -3019,8 +3019,8 @@
       "classification": {
         "attributes": [
           "料理",
-          "職場",
-          "推理"
+          "推理",
+          "職場"
         ],
         "types": [],
         "audiences": []
@@ -3790,6 +3790,33 @@
     {
       "classification": {
         "attributes": [
+          "魔法",
+          "親情",
+          "偶像"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114028,
+      "title": "魔法姊妹露露特莉莉",
+      "officialTitle": "魔法姊妹露露特莉莉",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144286.JPG",
+      "japaneseTitle": "魔法の姉妹ルルットリリィ",
+      "originalTitle": "魔法の姉妹ルルットリリィ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/501796",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114028",
+      "date": "2026/04",
+      "episodes": 25,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114028"
+    },
+    {
+      "classification": {
+        "attributes": [
           "動作",
           "冒險",
           "奇幻",
@@ -3816,33 +3843,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114038"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "魔法",
-          "親情",
-          "偶像"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114028,
-      "title": "魔法姊妹露露特莉莉",
-      "officialTitle": "魔法姊妹露露特莉莉",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144286.JPG",
-      "japaneseTitle": "魔法の姉妹ルルットリリィ",
-      "originalTitle": "魔法の姉妹ルルットリリィ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/501796",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114028",
-      "date": "2026/04",
-      "episodes": 25,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114028"
     },
     {
       "classification": {
@@ -4967,8 +4967,8 @@
           "奇幻",
           "戀愛",
           "溫馨",
-          "職場",
-          "推理"
+          "推理",
+          "職場"
         ],
         "types": [],
         "audiences": []
@@ -5450,8 +5450,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": []
@@ -9755,37 +9755,36 @@
     {
       "classification": {
         "attributes": [
-          "科幻",
-          "戀愛",
-          "懸疑"
+          "動作",
+          "冒險"
         ],
         "types": [],
         "audiences": []
       },
       "contentType": "animation",
-      "id": 113764,
-      "title": "九龙大众浪漫",
-      "officialTitle": "九龍大眾浪漫",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/56/0000141856.JPG",
-      "japaneseTitle": "九龍ジェネリックロマンス",
-      "originalTitle": "九龍ジェネリックロマンス",
+      "id": 113851,
+      "title": "真･武士传 YAIBA",
+      "officialTitle": "真･武士傳 YAIBA",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/20/0000139420.JPG",
+      "japaneseTitle": "真・侍伝 YAIBA",
+      "originalTitle": "真・侍伝 YAIBA",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/518090",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/518090",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=139420",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113851",
       "date": "2025/04",
-      "episodes": 13,
+      "episodes": 24,
       "bilingual": false,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113764"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113851"
     },
     {
       "classification": {
         "attributes": [
           "勵志",
           "溫馨",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": [
@@ -9812,28 +9811,29 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "冒險"
+          "科幻",
+          "戀愛",
+          "懸疑"
         ],
         "types": [],
         "audiences": []
       },
       "contentType": "animation",
-      "id": 113851,
-      "title": "真･武士传 YAIBA",
-      "officialTitle": "真･武士傳 YAIBA",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/20/0000139420.JPG",
-      "japaneseTitle": "真・侍伝 YAIBA",
-      "originalTitle": "真・侍伝 YAIBA",
+      "id": 113764,
+      "title": "九龙大众浪漫",
+      "officialTitle": "九龍大眾浪漫",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/56/0000141856.JPG",
+      "japaneseTitle": "九龍ジェネリックロマンス",
+      "originalTitle": "九龍ジェネリックロマンス",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=139420",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113851",
+      "originalSourceUrl": "https://bgm.tv/subject/518090",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/518090",
       "date": "2025/04",
-      "episodes": 24,
+      "episodes": 13,
       "bilingual": false,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113851"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113764"
     },
     {
       "classification": {
@@ -10640,6 +10640,33 @@
     {
       "classification": {
         "attributes": [
+          "冒險",
+          "奇幻",
+          "勵志"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113709,
+      "title": "FARMAGIA 魔农传记",
+      "officialTitle": "FARMAGIA 魔農傳記",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/04/0000142404.JPG",
+      "japaneseTitle": "ファーマギア",
+      "originalTitle": "ファーマギア",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=142404",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113709",
+      "date": "2025/01",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113709"
+    },
+    {
+      "classification": {
+        "attributes": [
           "校園",
           "戀愛",
           "青春",
@@ -10664,33 +10691,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113706"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "冒險",
-          "奇幻",
-          "勵志"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113709,
-      "title": "FARMAGIA 魔农传记",
-      "officialTitle": "FARMAGIA 魔農傳記",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/04/0000142404.JPG",
-      "japaneseTitle": "ファーマギア",
-      "originalTitle": "ファーマギア",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=142404",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113709",
-      "date": "2025/01",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113709"
     },
     {
       "classification": {
@@ -11170,8 +11170,8 @@
     {
       "classification": {
         "attributes": [
-          "職場",
           "推理",
+          "職場",
           "懸疑"
         ],
         "types": [],
@@ -11826,8 +11826,8 @@
         "attributes": [
           "溫馨",
           "悠閒",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": []
@@ -13504,32 +13504,6 @@
     {
       "classification": {
         "attributes": [
-          "運動",
-          "競技"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113593,
-      "title": "卡片战斗!! 先导者 Divinez 第二季",
-      "officialTitle": "卡片戰鬥!! 先導者 Divinez 第二季",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/36/0000138936.JPG",
-      "japaneseTitle": "カードファイト!! ヴァンガード Divinez Season2",
-      "originalTitle": "カードファイト!! ヴァンガード Divinez Season2",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/440879",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113593",
-      "date": "2024/07",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113593"
-    },
-    {
-      "classification": {
-        "attributes": [
           "科幻",
           "特攝"
         ],
@@ -13557,6 +13531,32 @@
       "bilingual": true,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113574"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "運動",
+          "競技"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113593,
+      "title": "卡片战斗!! 先导者 Divinez 第二季",
+      "officialTitle": "卡片戰鬥!! 先導者 Divinez 第二季",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/36/0000138936.JPG",
+      "japaneseTitle": "カードファイト!! ヴァンガード Divinez Season2",
+      "originalTitle": "カードファイト!! ヴァンガード Divinez Season2",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/440879",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113593",
+      "date": "2024/07",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113593"
     },
     {
       "classification": {
@@ -13645,34 +13645,6 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "溫馨",
-          "料理",
-          "職場"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113592,
-      "title": "拉面赤猫",
-      "officialTitle": "拉麵赤貓",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/47/0000136647.JPG",
-      "japaneseTitle": "ラーメン赤猫",
-      "originalTitle": "ラーメン赤猫",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/467243",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113592",
-      "date": "2024/07",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113592"
-    },
-    {
-      "classification": {
-        "attributes": [
           "冒險",
           "異世界",
           "魔法",
@@ -13698,6 +13670,34 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113569"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "喜劇",
+          "溫馨",
+          "料理",
+          "職場"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113592,
+      "title": "拉面赤猫",
+      "officialTitle": "拉麵赤貓",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/47/0000136647.JPG",
+      "japaneseTitle": "ラーメン赤猫",
+      "originalTitle": "ラーメン赤猫",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/467243",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113592",
+      "date": "2024/07",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113592"
     },
     {
       "classification": {
@@ -14733,8 +14733,8 @@
           "戀愛",
           "溫馨",
           "悠閒",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": []
@@ -14928,6 +14928,34 @@
     {
       "classification": {
         "attributes": [
+          "勵志",
+          "溫馨",
+          "運動",
+          "競技"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113508,
+      "title": "蜻蛉高球",
+      "officialTitle": "蜻蛉高球",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/18/0000137918.JPG",
+      "japaneseTitle": "オーイ！とんぼ",
+      "originalTitle": "オーイ！とんぼ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/433072",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/433072",
+      "date": "2024/04",
+      "episodes": 26,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113508"
+    },
+    {
+      "classification": {
+        "attributes": [
           "科幻",
           "運動",
           "競技"
@@ -14979,34 +15007,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113525"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "勵志",
-          "溫馨",
-          "運動",
-          "競技"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113508,
-      "title": "蜻蛉高球",
-      "officialTitle": "蜻蛉高球",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/18/0000137918.JPG",
-      "japaneseTitle": "オーイ！とんぼ",
-      "originalTitle": "オーイ！とんぼ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/433072",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/433072",
-      "date": "2024/04",
-      "episodes": 26,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113508"
     },
     {
       "classification": {
@@ -16412,6 +16412,35 @@
     {
       "classification": {
         "attributes": [
+          "推理",
+          "懸疑"
+        ],
+        "types": [
+          "電影",
+          "雙語"
+        ],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113609,
+      "title": "名侦探柯南 vs. 怪盗基德",
+      "officialTitle": "名偵探柯南 vs. 怪盜基德",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000137538.JPG",
+      "japaneseTitle": "名探偵コナン vs. 怪盗キッド",
+      "originalTitle": "名探偵コナン vs. 怪盗キッド",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/467955",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113609",
+      "date": "2024/01",
+      "episodes": 1,
+      "bilingual": true,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113609"
+    },
+    {
+      "classification": {
+        "attributes": [
           "冒險",
           "異世界",
           "魔法",
@@ -16492,35 +16521,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113438"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "推理",
-          "懸疑"
-        ],
-        "types": [
-          "電影",
-          "雙語"
-        ],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113609,
-      "title": "名侦探柯南 vs. 怪盗基德",
-      "officialTitle": "名偵探柯南 vs. 怪盜基德",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000137538.JPG",
-      "japaneseTitle": "名探偵コナン vs. 怪盗キッド",
-      "originalTitle": "名探偵コナン vs. 怪盗キッド",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/467955",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113609",
-      "date": "2024/01",
-      "episodes": 1,
-      "bilingual": true,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113609"
     },
     {
       "classification": {
@@ -16700,8 +16700,8 @@
         "attributes": [
           "校園",
           "溫馨",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [
           "電影",
@@ -17484,8 +17484,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": [
@@ -18631,8 +18631,8 @@
           "奇幻",
           "喜劇",
           "勵志",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": []
@@ -20483,21 +20483,21 @@
         "audiences": []
       },
       "contentType": "animation",
-      "id": 113241,
-      "title": "勇者死了！",
-      "officialTitle": "勇者死了！",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000128843.JPG",
-      "japaneseTitle": "勇者が死んだ！",
-      "originalTitle": "勇者が死んだ！",
+      "id": 113350,
+      "title": "魔法少女毁灭者",
+      "officialTitle": "魔法少女毀滅者",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/98/0000119698.JPG",
+      "japaneseTitle": "魔法少女マジカルデストロイヤーズ",
+      "originalTitle": "魔法少女マジカルデストロイヤーズ",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/379639",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/379639",
+      "originalSourceUrl": "https://bgm.tv/subject/349039",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113350",
       "date": "2023/04",
       "episodes": 12,
       "bilingual": false,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113241"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113350"
     },
     {
       "classification": {
@@ -20537,21 +20537,21 @@
         "audiences": []
       },
       "contentType": "animation",
-      "id": 113350,
-      "title": "魔法少女毁灭者",
-      "officialTitle": "魔法少女毀滅者",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/98/0000119698.JPG",
-      "japaneseTitle": "魔法少女マジカルデストロイヤーズ",
-      "originalTitle": "魔法少女マジカルデストロイヤーズ",
+      "id": 113241,
+      "title": "勇者死了！",
+      "officialTitle": "勇者死了！",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000128843.JPG",
+      "japaneseTitle": "勇者が死んだ！",
+      "originalTitle": "勇者が死んだ！",
       "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/349039",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113350",
+      "originalSourceUrl": "https://bgm.tv/subject/379639",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/379639",
       "date": "2023/04",
       "episodes": 12,
       "bilingual": false,
       "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113350"
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113241"
     },
     {
       "classification": {
@@ -24167,38 +24167,6 @@
     {
       "classification": {
         "attributes": [
-          "冒險",
-          "喜劇",
-          "溫馨"
-        ],
-        "types": [
-          "電影",
-          "雙語"
-        ],
-        "audiences": [
-          "闔家觀賞"
-        ]
-      },
-      "contentType": "animation",
-      "id": 113430,
-      "title": "电影版残念生物事典",
-      "officialTitle": "電影版殘念生物事典",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/54/0000116954.JPG",
-      "japaneseTitle": "ざんねんないきもの事典",
-      "originalTitle": "ざんねんないきもの事典",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=116954",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113430",
-      "date": "2022/07",
-      "episodes": 1,
-      "bilingual": true,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113430"
-    },
-    {
-      "classification": {
-        "attributes": [
           "動作",
           "冒險",
           "歷史"
@@ -24251,6 +24219,38 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113123"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "冒險",
+          "喜劇",
+          "溫馨"
+        ],
+        "types": [
+          "電影",
+          "雙語"
+        ],
+        "audiences": [
+          "闔家觀賞"
+        ]
+      },
+      "contentType": "animation",
+      "id": 113430,
+      "title": "电影版残念生物事典",
+      "officialTitle": "電影版殘念生物事典",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/54/0000116954.JPG",
+      "japaneseTitle": "ざんねんないきもの事典",
+      "originalTitle": "ざんねんないきもの事典",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=116954",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113430",
+      "date": "2022/07",
+      "episodes": 1,
+      "bilingual": true,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113430"
     },
     {
       "classification": {
@@ -33781,8 +33781,8 @@
     {
       "classification": {
         "attributes": [
-          "職場",
-          "推理"
+          "推理",
+          "職場"
         ],
         "types": [],
         "audiences": []
@@ -36177,8 +36177,8 @@
     {
       "classification": {
         "attributes": [
-          "職場",
           "推理",
+          "職場",
           "懸疑"
         ],
         "types": [],
@@ -37594,8 +37594,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [
           "電影"
@@ -41074,8 +41074,8 @@
         "attributes": [
           "溫馨",
           "料理",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": [
@@ -41604,8 +41604,8 @@
     {
       "classification": {
         "attributes": [
-          "職場",
           "推理",
+          "職場",
           "懸疑"
         ],
         "types": [],
@@ -44204,33 +44204,6 @@
     {
       "classification": {
         "attributes": [
-          "校園",
-          "戀愛",
-          "懸疑"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 66581,
-      "title": "寻找失去的未来",
-      "officialTitle": "尋找失去的未來",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000066581.JPG",
-      "japaneseTitle": "失われた未来を求めて",
-      "originalTitle": "失われた未来を求めて",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/91985",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=66581",
-      "date": "2014/10",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=66581"
-    },
-    {
-      "classification": {
-        "attributes": [
           "推理",
           "懸疑"
         ],
@@ -44255,6 +44228,33 @@
       "bilingual": true,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=112584"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "校園",
+          "戀愛",
+          "懸疑"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 66581,
+      "title": "寻找失去的未来",
+      "officialTitle": "尋找失去的未來",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000066581.JPG",
+      "japaneseTitle": "失われた未来を求めて",
+      "originalTitle": "失われた未来を求めて",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/91985",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=66581",
+      "date": "2014/10",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=66581"
     },
     {
       "classification": {
@@ -48317,8 +48317,8 @@
           "冒險",
           "戀愛",
           "勵志",
-          "親情",
           "感人",
+          "親情",
           "時間穿越"
         ],
         "types": [
@@ -48778,8 +48778,8 @@
     {
       "classification": {
         "attributes": [
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": []
@@ -49385,8 +49385,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [],
         "audiences": []
@@ -50045,8 +50045,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [
           "電影"
@@ -50250,6 +50250,33 @@
     {
       "classification": {
         "attributes": [
+          "懸疑",
+          "靈異神怪",
+          "黑暗"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 112577,
+      "title": "地狱少女 二笼",
+      "officialTitle": "地獄少女 二籠",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000000653.JPG",
+      "japaneseTitle": "地獄少女 二籠",
+      "originalTitle": "地獄少女 二籠",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=653",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/1261",
+      "date": "2006/10",
+      "episodes": 26,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112577"
+    },
+    {
+      "classification": {
+        "attributes": [
           "冒險",
           "奇幻",
           "超能力"
@@ -50275,33 +50302,6 @@
       "bilingual": true,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=16040"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "懸疑",
-          "靈異神怪",
-          "黑暗"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 112577,
-      "title": "地狱少女 二笼",
-      "officialTitle": "地獄少女 二籠",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000000653.JPG",
-      "japaneseTitle": "地獄少女 二籠",
-      "originalTitle": "地獄少女 二籠",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=653",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/1261",
-      "date": "2006/10",
-      "episodes": 26,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=112577"
     },
     {
       "classification": {
@@ -51979,8 +51979,8 @@
       "classification": {
         "attributes": [
           "戀愛",
-          "職場",
-          "推理"
+          "推理",
+          "職場"
         ],
         "types": [
           "電影"
@@ -52038,8 +52038,8 @@
           "冒險",
           "喜劇",
           "勵志",
-          "親情",
           "感人",
+          "親情",
           "時間穿越",
           "歷史",
           "戰爭"
@@ -52389,8 +52389,8 @@
           "冒險",
           "喜劇",
           "勵志",
-          "親情",
-          "感人"
+          "感人",
+          "親情"
         ],
         "types": [
           "電影"
