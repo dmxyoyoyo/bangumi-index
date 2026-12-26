@@ -4,7 +4,7 @@
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 70,
     "records": 1937,
-    "lastSuccessfulRefresh": "2026-12-25T18:32:42.022Z"
+    "lastSuccessfulRefresh": "2026-12-26T03:42:22.262Z"
   },
   "items": [
     {
@@ -537,7 +537,7 @@
         "vipTime": "3000-10-10 00:00:00",
         "newArrival": false
       },
-      "score": 4.7
+      "score": 4.6
     },
     {
       "acgSn": 143583,
@@ -654,25 +654,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 146146,
-      "animeSn": 114206,
-      "videoSn": 51777,
-      "title": "黑色五葉草 Season 2",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/46/0000146146.JPG",
-      "dateInfo": "年份：2026/10",
-      "totalEpisode": 12,
-      "popular": 949627,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 5
-    },
-    {
       "acgSn": 149012,
       "animeSn": 114201,
       "videoSn": 51764,
@@ -709,6 +690,25 @@
         "newArrival": false
       },
       "score": 4.2
+    },
+    {
+      "acgSn": 146146,
+      "animeSn": 114206,
+      "videoSn": 51777,
+      "title": "黑色五葉草 Season 2",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/46/0000146146.JPG",
+      "dateInfo": "年份：2026/10",
+      "totalEpisode": 12,
+      "popular": 949627,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 5
     },
     {
       "acgSn": 144110,
@@ -1555,7 +1555,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150959.JPG",
       "dateInfo": "年份：2026/07",
-      "totalEpisode": 25,
+      "totalEpisode": 26,
       "popular": 57662,
       "highlightTag": {
         "bilingual": false,
@@ -2638,7 +2638,7 @@
       "flag": 0,
       "cover": "https://p2.bahamut.com.tw/B/ACG/c/89/0000141989.JPG",
       "dateInfo": "年份：2026/04",
-      "totalEpisode": 37,
+      "totalEpisode": 38,
       "popular": 270471,
       "highlightTag": {
         "bilingual": false,
@@ -3523,25 +3523,6 @@
       "score": 3.9
     },
     {
-      "acgSn": 144293,
-      "animeSn": 113937,
-      "videoSn": 46987,
-      "title": "午夜的傾心旋律",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/93/0000144293.JPG",
-      "dateInfo": "年份：2026/01",
-      "totalEpisode": 12,
-      "popular": 646351,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 142210,
       "animeSn": 113947,
       "videoSn": 46988,
@@ -3552,6 +3533,25 @@
       "dateInfo": "年份：2026/01",
       "totalEpisode": 13,
       "popular": 712264,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
+    },
+    {
+      "acgSn": 144293,
+      "animeSn": 113937,
+      "videoSn": 46987,
+      "title": "午夜的傾心旋律",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/93/0000144293.JPG",
+      "dateInfo": "年份：2026/01",
+      "totalEpisode": 12,
+      "popular": 646351,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
@@ -4321,25 +4321,6 @@
       "score": 4.7
     },
     {
-      "acgSn": 143057,
-      "animeSn": 113886,
-      "videoSn": 45530,
-      "title": "我的英雄學院 FINAL SEASON",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/57/0000143057.JPG",
-      "dateInfo": "年份：2025/10",
-      "totalEpisode": 13,
-      "popular": 2867348,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 5
-    },
-    {
       "acgSn": 138499,
       "animeSn": 113889,
       "videoSn": 45595,
@@ -4357,6 +4338,25 @@
         "newArrival": false
       },
       "score": 4.6
+    },
+    {
+      "acgSn": 143057,
+      "animeSn": 113886,
+      "videoSn": 45530,
+      "title": "我的英雄學院 FINAL SEASON",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/57/0000143057.JPG",
+      "dateInfo": "年份：2025/10",
+      "totalEpisode": 13,
+      "popular": 2867348,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 5
     },
     {
       "acgSn": 142537,
@@ -9660,25 +9660,6 @@
       "score": 4.6
     },
     {
-      "acgSn": 118719,
-      "animeSn": 113517,
-      "videoSn": 37832,
-      "title": "為美好的世界獻上祝福！3",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/19/0000118719.JPG",
-      "dateInfo": "年份：2024/04",
-      "totalEpisode": 13,
-      "popular": 4151316,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 5
-    },
-    {
       "acgSn": 125370,
       "animeSn": 113499,
       "videoSn": 37834,
@@ -9696,6 +9677,25 @@
         "newArrival": false
       },
       "score": 4.9
+    },
+    {
+      "acgSn": 118719,
+      "animeSn": 113517,
+      "videoSn": 37832,
+      "title": "為美好的世界獻上祝福！3",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/19/0000118719.JPG",
+      "dateInfo": "年份：2024/04",
+      "totalEpisode": 13,
+      "popular": 4151316,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 5
     },
     {
       "acgSn": 129330,
@@ -9717,25 +9717,6 @@
       "score": 4.8
     },
     {
-      "acgSn": 133068,
-      "animeSn": 113497,
-      "videoSn": 37828,
-      "title": "花野井同學與戀愛病",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/68/0000133068.JPG",
-      "dateInfo": "年份：2024/04",
-      "totalEpisode": 12,
-      "popular": 351767,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.5
-    },
-    {
       "acgSn": 131277,
       "animeSn": 113522,
       "videoSn": 37925,
@@ -9753,6 +9734,25 @@
         "newArrival": false
       },
       "score": 3.6
+    },
+    {
+      "acgSn": 133068,
+      "animeSn": 113497,
+      "videoSn": 37828,
+      "title": "花野井同學與戀愛病",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/68/0000133068.JPG",
+      "dateInfo": "年份：2024/04",
+      "totalEpisode": 12,
+      "popular": 351767,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.5
     },
     {
       "acgSn": 134578,
@@ -15132,25 +15132,6 @@
       "score": 4.3
     },
     {
-      "acgSn": 127810,
-      "animeSn": 113331,
-      "videoSn": 34789,
-      "title": "文豪野犬 第四季",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/10/0000127810.JPG",
-      "dateInfo": "年份：2023/01",
-      "totalEpisode": 13,
-      "popular": 643562,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
       "acgSn": 126352,
       "animeSn": 113187,
       "videoSn": 32328,
@@ -15180,6 +15161,25 @@
       "dateInfo": "年份：2023/01",
       "totalEpisode": 12,
       "popular": 1281635,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
+    },
+    {
+      "acgSn": 127810,
+      "animeSn": 113331,
+      "videoSn": 34789,
+      "title": "文豪野犬 第四季",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/10/0000127810.JPG",
+      "dateInfo": "年份：2023/01",
+      "totalEpisode": 13,
+      "popular": 643562,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
@@ -24271,25 +24271,6 @@
       "score": 4.8
     },
     {
-      "acgSn": 94804,
-      "animeSn": 112438,
-      "videoSn": 17334,
-      "title": "Re：從零開始的異世界生活 Memory Snow",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/04/0000094804.JPG",
-      "dateInfo": "年份：2018/10",
-      "totalEpisode": 1,
-      "popular": 291300,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 94032,
       "animeSn": 94032,
       "videoSn": 10852,
@@ -24300,6 +24281,25 @@
       "dateInfo": "年份：2018/10",
       "totalEpisode": 13,
       "popular": 6649314,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
+    },
+    {
+      "acgSn": 94804,
+      "animeSn": 112438,
+      "videoSn": 17334,
+      "title": "Re：從零開始的異世界生活 Memory Snow",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/04/0000094804.JPG",
+      "dateInfo": "年份：2018/10",
+      "totalEpisode": 1,
+      "popular": 291300,
       "highlightTag": {
         "bilingual": false,
         "edition": "",

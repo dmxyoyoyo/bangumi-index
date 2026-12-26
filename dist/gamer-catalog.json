@@ -4,7 +4,7 @@
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 70,
     "records": 1937,
-    "lastSuccessfulRefresh": "2026-12-25T18:32:42.022Z",
+    "lastSuccessfulRefresh": "2026-12-26T03:42:22.262Z",
     "titleNote": "主标题优先精确匹配的 Bangumi 中文名，其余使用动画疯官方译名并转换为简体；下方保留官方繁体名，日文原名来自巴哈姆特 ACG 资料或 Bangumi 精确匹配，保留原文写法并支持检索。非日本作品展示其原文名称；资料不足时显示日文原名待核实。"
   },
   "items": [
@@ -120,8 +120,8 @@
       "classification": {
         "attributes": [
           "校園",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -547,8 +547,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -604,8 +604,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -882,8 +882,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -967,33 +967,6 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "冒險",
-          "奇幻"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114206,
-      "title": "黑色五叶草 Season 2",
-      "officialTitle": "黑色五葉草 Season 2",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/46/0000146146.JPG",
-      "japaneseTitle": "ブラッククローバー 2nd Season",
-      "originalTitle": "ブラッククローバー 2nd Season",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146146",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114206",
-      "date": "2026/10",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114206"
-    },
-    {
-      "classification": {
-        "attributes": [
           "科幻",
           "喜劇"
         ],
@@ -1045,6 +1018,33 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114204"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "冒險",
+          "奇幻"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114206,
+      "title": "黑色五叶草 Season 2",
+      "officialTitle": "黑色五葉草 Season 2",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/46/0000146146.JPG",
+      "japaneseTitle": "ブラッククローバー 2nd Season",
+      "originalTitle": "ブラッククローバー 2nd Season",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146146",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114206",
+      "date": "2026/10",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114206"
     },
     {
       "classification": {
@@ -1245,8 +1245,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "BL"
         ],
@@ -1360,8 +1360,8 @@
       "classification": {
         "attributes": [
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -1413,8 +1413,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -1639,8 +1639,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "悠閒",
           "運動"
@@ -1785,8 +1785,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
           "校園",
+          "喜劇",
           "悠閒"
         ],
         "types": [
@@ -1874,8 +1874,8 @@
           "異世界",
           "奇幻",
           "喜劇",
-          "悠閒",
-          "料理"
+          "料理",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -1928,8 +1928,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -2066,8 +2066,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -2313,7 +2313,7 @@
       "nameSource": "动画疯官方译名（简体转换）",
       "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114111",
       "date": "2026/07",
-      "episodes": 25,
+      "episodes": 26,
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114111"
@@ -2377,8 +2377,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -2487,8 +2487,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -2767,8 +2767,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -2797,8 +2797,8 @@
         "attributes": [
           "魔法",
           "奇幻",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -2823,9 +2823,9 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
+          "溫馨",
           "料理",
-          "溫馨"
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -2850,8 +2850,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "職場"
         ],
@@ -2880,8 +2880,8 @@
         "attributes": [
           "動作",
           "超能力",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "親情"
         ],
@@ -2909,8 +2909,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -2936,8 +2936,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -3046,8 +3046,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "悠閒",
           "溫馨",
+          "悠閒",
           "GL"
         ],
         "types": [],
@@ -3074,8 +3074,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -3303,8 +3303,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -3442,8 +3442,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -3474,8 +3474,8 @@
         "attributes": [
           "異世界",
           "魔法",
-          "悠閒",
-          "料理"
+          "料理",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -3562,8 +3562,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -3621,8 +3621,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -3735,9 +3735,9 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "料理",
           "溫馨",
+          "料理",
+          "悠閒",
           "靈異神怪"
         ],
         "types": [],
@@ -3849,8 +3849,8 @@
         "attributes": [
           "冒險",
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "音樂",
           "靈異神怪"
         ],
@@ -3929,7 +3929,7 @@
       "nameSource": "动画疯官方译名（简体转换）",
       "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114053",
       "date": "2026/04",
-      "episodes": 37,
+      "episodes": 38,
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114053"
@@ -3937,8 +3937,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春",
           "感人"
@@ -4135,8 +4135,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春",
           "BL"
@@ -4450,8 +4450,8 @@
         "attributes": [
           "奇幻",
           "喜劇",
-          "料理",
-          "溫馨"
+          "溫馨",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -4559,8 +4559,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -4759,8 +4759,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "勵志",
           "溫馨"
@@ -4790,8 +4790,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "偶像"
         ],
@@ -5250,34 +5250,6 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "校園",
-          "戀愛",
-          "青春"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113937,
-      "title": "午夜的倾心旋律",
-      "officialTitle": "午夜的傾心旋律",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/93/0000144293.JPG",
-      "japaneseTitle": "真夜中ハートチューン",
-      "originalTitle": "真夜中ハートチューン",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/544109",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/544109",
-      "date": "2026/01",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113937"
-    },
-    {
-      "classification": {
-        "attributes": [
           "異世界",
           "魔法",
           "奇幻",
@@ -5304,6 +5276,34 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113947"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "校園",
+          "喜劇",
+          "戀愛",
+          "青春"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113937,
+      "title": "午夜的倾心旋律",
+      "officialTitle": "午夜的傾心旋律",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/93/0000144293.JPG",
+      "japaneseTitle": "真夜中ハートチューン",
+      "originalTitle": "真夜中ハートチューン",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/544109",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/544109",
+      "date": "2026/01",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113937"
     },
     {
       "classification": {
@@ -5393,8 +5393,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -5476,8 +5476,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -5645,8 +5645,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -5787,8 +5787,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -5818,8 +5818,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -5844,8 +5844,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "溫馨"
         ],
         "types": [],
@@ -5954,8 +5954,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -6009,8 +6009,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -6176,8 +6176,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -6285,8 +6285,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -6422,34 +6422,6 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "超能力",
-          "校園",
-          "勵志"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113886,
-      "title": "我的英雄学院 FINAL SEASON",
-      "officialTitle": "我的英雄學院 FINAL SEASON",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/57/0000143057.JPG",
-      "japaneseTitle": "僕のヒーローアカデミア FINAL SEASON",
-      "originalTitle": "僕のヒーローアカデミア FINAL SEASON",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=143057",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113886",
-      "date": "2025/10",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113886"
-    },
-    {
-      "classification": {
-        "attributes": [
           "冒險",
           "異世界",
           "魔法",
@@ -6475,6 +6447,34 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113889"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "超能力",
+          "校園",
+          "勵志"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113886,
+      "title": "我的英雄学院 FINAL SEASON",
+      "officialTitle": "我的英雄學院 FINAL SEASON",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/57/0000143057.JPG",
+      "japaneseTitle": "僕のヒーローアカデミア FINAL SEASON",
+      "originalTitle": "僕のヒーローアカデミア FINAL SEASON",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=143057",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113886",
+      "date": "2025/10",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113886"
     },
     {
       "classification": {
@@ -6648,8 +6648,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
           "料理",
+          "悠閒",
           "職場"
         ],
         "types": [],
@@ -6675,8 +6675,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -6903,8 +6903,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "料理",
           "溫馨",
+          "料理",
           "靈異神怪"
         ],
         "types": [],
@@ -6959,8 +6959,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春",
           "溫馨"
@@ -7354,8 +7354,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -7498,8 +7498,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "料理"
+          "料理",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -7746,8 +7746,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "悠閒",
           "運動"
@@ -7803,8 +7803,8 @@
       "classification": {
         "attributes": [
           "青春",
-          "悠閒",
-          "料理"
+          "料理",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -7885,8 +7885,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -7911,8 +7911,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -7967,8 +7967,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "悠閒"
         ],
@@ -8104,8 +8104,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -8415,8 +8415,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春",
           "溫馨"
@@ -9089,8 +9089,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": [
@@ -9119,9 +9119,9 @@
         "attributes": [
           "校園",
           "青春",
-          "悠閒",
+          "溫馨",
           "料理",
-          "溫馨"
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -9368,8 +9368,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -9474,8 +9474,8 @@
       "classification": {
         "attributes": [
           "科幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [
@@ -9644,8 +9644,8 @@
         "attributes": [
           "魔法",
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -9838,8 +9838,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -9977,8 +9977,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -10585,8 +10585,8 @@
           "奇幻",
           "喜劇",
           "戀愛",
-          "悠閒",
-          "料理"
+          "料理",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -10614,8 +10614,8 @@
           "異世界",
           "魔法",
           "奇幻",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -10695,8 +10695,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春",
           "勵志",
@@ -11003,8 +11003,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -11031,8 +11031,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -11459,8 +11459,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -11602,8 +11602,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "溫馨",
           "靈異神怪"
@@ -11824,8 +11824,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
           "溫馨",
+          "悠閒",
           "感人",
           "親情"
         ],
@@ -11854,8 +11854,8 @@
         "attributes": [
           "喜劇",
           "戀愛",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -11908,8 +11908,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "悠閒"
         ],
@@ -12739,8 +12739,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "勵志",
           "音樂"
@@ -12921,8 +12921,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -13315,8 +13315,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "悠閒"
         ],
         "types": [],
@@ -13561,8 +13561,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春",
           "職場"
@@ -13590,8 +13590,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -13675,8 +13675,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "料理",
           "溫馨",
+          "料理",
           "職場"
         ],
         "types": [],
@@ -13787,8 +13787,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -14040,8 +14040,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
           "溫馨",
+          "悠閒",
           "親情"
         ],
         "types": [
@@ -14069,8 +14069,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "勵志",
           "音樂"
@@ -14218,8 +14218,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
           "溫馨",
+          "悠閒",
           "BL"
         ],
         "types": [],
@@ -14386,6 +14386,35 @@
     {
       "classification": {
         "attributes": [
+          "動作",
+          "奇幻",
+          "校園",
+          "喜劇",
+          "戀愛"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113499,
+      "title": "约会大作战 DATE A LIVE V",
+      "officialTitle": "約會大作戰 DATE A LIVE V",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000125370.JPG",
+      "japaneseTitle": "デート・ア・ライブ V",
+      "originalTitle": "デート・ア・ライブ V",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=125370",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113499",
+      "date": "2024/04",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113499"
+    },
+    {
+      "classification": {
+        "attributes": [
           "冒險",
           "異世界",
           "魔法",
@@ -14415,37 +14444,8 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "奇幻",
-          "喜劇",
           "校園",
-          "戀愛"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113499,
-      "title": "约会大作战 DATE A LIVE V",
-      "officialTitle": "約會大作戰 DATE A LIVE V",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000125370.JPG",
-      "japaneseTitle": "デート・ア・ライブ V",
-      "originalTitle": "デート・ア・ライブ V",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=125370",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113499",
-      "date": "2024/04",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113499"
-    },
-    {
-      "classification": {
-        "attributes": [
           "喜劇",
-          "校園",
           "青春",
           "偶像",
           "職場"
@@ -14469,33 +14469,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113498"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "校園",
-          "戀愛",
-          "溫馨"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113497,
-      "title": "花野井同学和相思病",
-      "officialTitle": "花野井同學與戀愛病",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/68/0000133068.JPG",
-      "japaneseTitle": "花野井くんと恋の病",
-      "originalTitle": "花野井くんと恋の病",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/439850",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/439850",
-      "date": "2024/04",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113497"
     },
     {
       "classification": {
@@ -14527,8 +14500,35 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "戀愛",
+          "溫馨"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113497,
+      "title": "花野井同学和相思病",
+      "officialTitle": "花野井同學與戀愛病",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/68/0000133068.JPG",
+      "japaneseTitle": "花野井くんと恋の病",
+      "originalTitle": "花野井くんと恋の病",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/439850",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/439850",
+      "date": "2024/04",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113497"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "校園",
+          "喜劇",
           "青春",
           "運動",
           "競技"
@@ -14701,8 +14701,8 @@
         "attributes": [
           "動作",
           "超能力",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "親情"
         ],
@@ -14731,8 +14731,8 @@
         "attributes": [
           "喜劇",
           "戀愛",
-          "悠閒",
           "溫馨",
+          "悠閒",
           "感人",
           "親情"
         ],
@@ -14899,11 +14899,11 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -15158,8 +15158,8 @@
           "科幻",
           "喜劇",
           "戀愛",
-          "悠閒",
-          "料理"
+          "料理",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -15211,9 +15211,9 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
+          "溫馨",
           "料理",
-          "溫馨"
+          "悠閒"
         ],
         "types": [],
         "audiences": [
@@ -15406,8 +15406,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
           "溫馨",
+          "悠閒",
           "親情"
         ],
         "types": [
@@ -15550,8 +15550,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
           "溫馨",
+          "悠閒",
           "親情"
         ],
         "types": [],
@@ -15913,8 +15913,8 @@
       "classification": {
         "attributes": [
           "超能力",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -15943,8 +15943,8 @@
         "attributes": [
           "奇幻",
           "喜劇",
-          "料理",
-          "溫馨"
+          "溫馨",
+          "料理"
         ],
         "types": [],
         "audiences": [
@@ -15972,8 +15972,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -16056,8 +16056,8 @@
         "attributes": [
           "魔法",
           "奇幻",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -16166,8 +16166,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -16276,8 +16276,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
           "溫馨",
+          "悠閒",
           "競技"
         ],
         "types": [],
@@ -16583,8 +16583,8 @@
         "attributes": [
           "魔法",
           "奇幻",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": [
@@ -17003,8 +17003,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "音樂"
         ],
@@ -17199,8 +17199,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -17395,8 +17395,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -17899,8 +17899,8 @@
         "attributes": [
           "異世界",
           "魔法",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "GL"
         ],
@@ -18851,8 +18851,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -19270,8 +19270,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -20312,8 +20312,8 @@
         "attributes": [
           "魔法",
           "奇幻",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -20584,8 +20584,8 @@
         "attributes": [
           "魔法",
           "奇幻",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -20722,8 +20722,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -20995,8 +20995,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [
@@ -21053,8 +21053,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -21561,8 +21561,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "靈異神怪"
         ],
@@ -21727,8 +21727,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -22107,8 +22107,8 @@
         "attributes": [
           "異世界",
           "魔法",
-          "悠閒",
-          "料理"
+          "料理",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -22355,8 +22355,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "親情"
         ],
         "types": [],
@@ -22461,32 +22461,6 @@
     {
       "classification": {
         "attributes": [
-          "動作",
-          "超能力"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113331,
-      "title": "文豪野犬 第四季",
-      "officialTitle": "文豪野犬 第四季",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/10/0000127810.JPG",
-      "japaneseTitle": "文豪ストレイドッグス 第4シーズン",
-      "originalTitle": "文豪ストレイドッグス 第4シーズン",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/356413",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/356413",
-      "date": "2023/01",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113331"
-    },
-    {
-      "classification": {
-        "attributes": [
           "冒險",
           "異世界",
           "奇幻",
@@ -22539,6 +22513,32 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113188"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "動作",
+          "超能力"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113331,
+      "title": "文豪野犬 第四季",
+      "officialTitle": "文豪野犬 第四季",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/10/0000127810.JPG",
+      "japaneseTitle": "文豪ストレイドッグス 第4シーズン",
+      "originalTitle": "文豪ストレイドッグス 第4シーズン",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/356413",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/356413",
+      "date": "2023/01",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113331"
     },
     {
       "classification": {
@@ -22839,8 +22839,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "電影"
@@ -23033,8 +23033,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "勵志",
           "音樂"
@@ -23147,8 +23147,8 @@
         "attributes": [
           "冒險",
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "靈異神怪"
         ],
         "types": [
@@ -23177,8 +23177,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -23353,8 +23353,8 @@
           "異世界",
           "魔法",
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "血腥暴力"
         ],
         "types": [],
@@ -24282,8 +24282,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -24336,8 +24336,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -24779,9 +24779,9 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
+          "溫馨",
           "料理",
-          "溫馨"
+          "悠閒"
         ],
         "types": [
           "電影"
@@ -24929,8 +24929,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -25016,8 +25016,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -25372,8 +25372,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [
           "泡麵番"
@@ -25427,8 +25427,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -25508,8 +25508,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -25735,9 +25735,9 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "料理",
           "溫馨",
+          "料理",
+          "悠閒",
           "親情",
           "職場"
         ],
@@ -25902,8 +25902,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -26041,8 +26041,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [
@@ -26773,8 +26773,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -26938,8 +26938,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -27365,8 +27365,8 @@
       "classification": {
         "attributes": [
           "科幻",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "電影"
@@ -27975,8 +27975,8 @@
         "attributes": [
           "異世界",
           "奇幻",
-          "料理",
-          "溫馨"
+          "溫馨",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -28284,8 +28284,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
           "溫馨",
+          "悠閒",
           "靈異神怪"
         ],
         "types": [
@@ -28558,8 +28558,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -28585,8 +28585,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -29315,8 +29315,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -29403,8 +29403,8 @@
         "attributes": [
           "冒險",
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "靈異神怪"
         ],
         "types": [
@@ -29432,8 +29432,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -30094,8 +30094,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -30266,8 +30266,8 @@
       "classification": {
         "attributes": [
           "科幻",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "電影"
@@ -30351,8 +30351,8 @@
     {
       "classification": {
         "attributes": [
-          "料理",
-          "溫馨"
+          "溫馨",
+          "料理"
         ],
         "types": [],
         "audiences": [
@@ -30435,8 +30435,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
           "校園",
+          "喜劇",
           "悠閒"
         ],
         "types": [
@@ -30805,9 +30805,9 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
+          "溫馨",
           "料理",
-          "溫馨"
+          "悠閒"
         ],
         "types": [],
         "audiences": [
@@ -30944,8 +30944,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -31589,8 +31589,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -32923,8 +32923,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -33004,8 +33004,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -33361,8 +33361,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -34262,8 +34262,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "料理"
         ],
         "types": [],
@@ -34373,8 +34373,8 @@
         "attributes": [
           "冒險",
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "靈異神怪"
         ],
         "types": [
@@ -34434,8 +34434,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -34544,8 +34544,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -34666,8 +34666,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "OVA"
@@ -34836,8 +34836,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -34945,8 +34945,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "運動"
         ],
         "types": [],
@@ -35150,8 +35150,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -35317,8 +35317,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -35343,8 +35343,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -35643,8 +35643,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -35783,8 +35783,8 @@
       "classification": {
         "attributes": [
           "科幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -36087,6 +36087,34 @@
     {
       "classification": {
         "attributes": [
+          "冒險",
+          "奇幻",
+          "血腥暴力",
+          "黑暗"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 94032,
+      "title": "哥布林杀手",
+      "officialTitle": "哥布林殺手",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/32/0000094032.JPG",
+      "japaneseTitle": "ゴブリンスレイヤー",
+      "originalTitle": "ゴブリンスレイヤー",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/238006",
+      "nameSource": "Bangumi",
+      "nameSourceUrl": "https://bgm.tv/subject/238006",
+      "date": "2018/10",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=94032"
+    },
+    {
+      "classification": {
+        "attributes": [
           "動作",
           "冒險",
           "異世界",
@@ -36114,34 +36142,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=112438"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "冒險",
-          "奇幻",
-          "血腥暴力",
-          "黑暗"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 94032,
-      "title": "哥布林杀手",
-      "officialTitle": "哥布林殺手",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/32/0000094032.JPG",
-      "japaneseTitle": "ゴブリンスレイヤー",
-      "originalTitle": "ゴブリンスレイヤー",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/238006",
-      "nameSource": "Bangumi",
-      "nameSourceUrl": "https://bgm.tv/subject/238006",
-      "date": "2018/10",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=94032"
     },
     {
       "classification": {
@@ -36663,8 +36663,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春",
           "悠閒",
           "運動"
@@ -36720,8 +36720,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -37390,8 +37390,8 @@
       "classification": {
         "attributes": [
           "異世界",
-          "料理",
           "溫馨",
+          "料理",
           "靈異神怪"
         ],
         "types": [],
@@ -37622,8 +37622,8 @@
     {
       "classification": {
         "attributes": [
-          "料理",
-          "溫馨"
+          "溫馨",
+          "料理"
         ],
         "types": [],
         "audiences": [
@@ -37821,8 +37821,8 @@
       "classification": {
         "attributes": [
           "校園",
-          "悠閒",
           "溫馨",
+          "悠閒",
           "親情"
         ],
         "types": [],
@@ -37851,8 +37851,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -38010,9 +38010,9 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
+          "溫馨",
           "料理",
-          "溫馨"
+          "悠閒"
         ],
         "types": [],
         "audiences": [
@@ -38241,8 +38241,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -38297,10 +38297,10 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
-          "悠閒",
-          "溫馨"
+          "喜劇",
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -38604,8 +38604,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "料理"
         ],
         "types": [],
@@ -38831,8 +38831,8 @@
     {
       "classification": {
         "attributes": [
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "泡麵番"
@@ -39113,8 +39113,8 @@
         "attributes": [
           "異世界",
           "奇幻",
-          "料理",
-          "溫馨"
+          "溫馨",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -40077,8 +40077,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "悠閒"
         ],
         "types": [],
@@ -40159,8 +40159,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -40246,8 +40246,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
           "校園",
+          "喜劇",
           "勵志"
         ],
         "types": [
@@ -40935,8 +40935,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -41072,8 +41072,8 @@
     {
       "classification": {
         "attributes": [
-          "料理",
           "溫馨",
+          "料理",
           "感人",
           "親情"
         ],
@@ -41417,8 +41417,8 @@
       "classification": {
         "attributes": [
           "魔法",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -41469,8 +41469,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -41578,8 +41578,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -42055,8 +42055,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
           "校園",
+          "喜劇",
           "勵志"
         ],
         "types": [
@@ -42175,8 +42175,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -42510,8 +42510,8 @@
       "classification": {
         "attributes": [
           "科幻",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [
           "電影"
@@ -42782,8 +42782,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -42836,10 +42836,10 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
-          "悠閒",
-          "溫馨"
+          "喜劇",
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -43746,8 +43746,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
           "校園",
+          "喜劇",
           "勵志"
         ],
         "types": [
@@ -43828,8 +43828,8 @@
     {
       "classification": {
         "attributes": [
-          "料理",
-          "溫馨"
+          "溫馨",
+          "料理"
         ],
         "types": [],
         "audiences": []
@@ -44435,8 +44435,8 @@
       "classification": {
         "attributes": [
           "奇幻",
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -44542,8 +44542,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "職場"
         ],
@@ -44767,8 +44767,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "悠閒",
-          "溫馨"
+          "溫馨",
+          "悠閒"
         ],
         "types": [],
         "audiences": []
@@ -45320,8 +45320,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -46032,8 +46032,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -46321,8 +46321,8 @@
         "attributes": [
           "喜劇",
           "勵志",
-          "悠閒",
           "溫馨",
+          "悠閒",
           "親情"
         ],
         "types": [],
@@ -46913,8 +46913,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [
@@ -46997,8 +46997,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
@@ -47678,8 +47678,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "青春"
         ],
         "types": [],
@@ -47818,8 +47818,8 @@
       "classification": {
         "attributes": [
           "魔法",
-          "喜劇",
           "校園",
+          "喜劇",
           "溫馨"
         ],
         "types": [
@@ -48028,8 +48028,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -49273,8 +49273,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛"
         ],
         "types": [],
@@ -50222,8 +50222,8 @@
       "classification": {
         "attributes": [
           "動作",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [
           "雙語"
@@ -50562,8 +50562,8 @@
     {
       "classification": {
         "attributes": [
-          "喜劇",
           "校園",
+          "喜劇",
           "戀愛",
           "青春"
         ],
@@ -52712,8 +52712,8 @@
       "classification": {
         "attributes": [
           "科幻",
-          "喜劇",
-          "校園"
+          "校園",
+          "喜劇"
         ],
         "types": [],
         "audiences": []
