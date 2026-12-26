@@ -3,7 +3,7 @@
     "checkedAt": "2026-12-26",
     "partial": true,
     "rateLimited": false,
-    "failedSources": 2
+    "failedSources": 4
   },
   "pages": {
     "https://www.bilibili.com/read/cv14759616": {
@@ -461,107 +461,279 @@
       "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
       "opusId": "984809853218193431",
       "title": "2022年10月b站仅限港澳台放送番剧传送门合集（两边都有的不计入）",
-      "seasons": [],
-      "videos": [],
-      "media": [],
-      "cards": [],
-      "legacyVideos": [
+      "seasons": [
         {
-          "aid": 986355236,
-          "expectedTitle": "b站除了大陆区有番剧之外，港澳台区也有，只是很可惜的是很多人还不知道这个区的存在，叔叔就已经放弃了港澳台区，但是以前在那边买的还有很多，这里我列出了22年10月中仅限港澳台放送的b站番剧（两边都有的不计入）",
+          "id": 43060,
+          "title": "鏈鋸人（僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 865737524,
-          "expectedTitle": "b站除了大陆区有番剧之外，港澳台区也有，只是很可惜的是很多人还不知道这个区的存在，叔叔就已经放弃了港澳台区，但是以前在那边买的还有很多，这里我列出了22年10月中仅限港澳台放送的b站番剧（两边都有的不计入）",
+          "id": 44816,
+          "title": "鏈鋸人 粵配版（僅限港澳地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 473526433,
-          "expectedTitle": "b站除了大陆区有番剧之外，港澳台区也有，只是很可惜的是很多人还不知道这个区的存在，叔叔就已经放弃了港澳台区，但是以前在那边买的还有很多，这里我列出了22年10月中仅限港澳台放送的b站番剧（两边都有的不计入）",
+          "id": 43175,
+          "title": "我想成為影之強者！（僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 645968276,
-          "expectedTitle": "b站除了大陆区有番剧之外，港澳台区也有，只是很可惜的是很多人还不知道这个区的存在，叔叔就已经放弃了港澳台区，但是以前在那边买的还有很多，这里我列出了22年10月中仅限港澳台放送的b站番剧（两边都有的不计入）",
+          "id": 43177,
+          "title": "機動戰士鋼彈 水星的魔女（僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 943965983,
-          "expectedTitle": "这个b站买内地版权了，但是没有过审，就只能在港澳台放送了",
+          "id": 43281,
+          "title": "BLEACH 死神 千年血戰篇（僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 688531424,
-          "expectedTitle": "这个b站买内地版权了，但是没有过审，就只能在港澳台放送了",
+          "id": 43061,
+          "title": "秋葉原冥途戰爭（僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 473980803,
-          "expectedTitle": "这个b站买内地版权了，但是没有过审，就只能在港澳台放送了",
+          "id": 43174,
+          "title": "戀愛FLOPS（僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 773455020,
-          "expectedTitle": "这个b站买内地版权了，但是没有过审，就只能在港澳台放送了",
+          "id": 43103,
+          "title": "轉生就是劍（僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 603452802,
-          "expectedTitle": "这个b站买内地版权了，但是没有过审，就只能在港澳台放送了",
+          "id": 43171,
+          "title": "宇崎學妹想要玩！第二季（僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 646101099,
-          "expectedTitle": "这个b站买内地版权了，但是没有过审，就只能在港澳台放送了",
+          "id": 43176,
+          "title": "不道德公會（僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 473806125,
-          "expectedTitle": "这个b站买内地版权了，但是没有过审，就只能在港澳台放送了",
+          "id": 43267,
+          "title": "夫婦以上，戀人未滿。（僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 858532454,
-          "expectedTitle": "这个b站买内地版权了，但是没有过审，就只能在港澳台放送了",
+          "id": 43278,
+          "title": "後宮之烏",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 432799136,
-          "expectedTitle": "这个b站买内地版权了，但是没有过审，就只能在港澳台放送了",
+          "id": 43772,
+          "title": "總之就是很可愛～制服～（僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 901066799,
-          "expectedTitle": "这个b站买内地版权了，但是没有过审，就只能在港澳台放送了",
+          "id": 43170,
+          "title": "菜鳥鍊金術師開店營業中（僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 388434805,
-          "expectedTitle": "这个b站买内地版权了，但是没有过审，就只能在港澳台放送了",
+          "id": 43104,
+          "title": "我家師傅沒有尾巴（僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 388902844,
-          "expectedTitle": "这个b站买内地版权了，但是没有过审，就只能在港澳台放送了",
+          "id": 43184,
+          "title": "四人各有小秘密（僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 474046656,
-          "expectedTitle": "这个b站买内地版权了，但是没有过审，就只能在港澳台放送了",
+          "id": 43064,
+          "title": "她來自煩星（僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 781847283,
-          "expectedTitle": "这个b站买内地版权了，但是没有过审，就只能在港澳台放送了",
+          "id": 44952,
+          "title": "輝夜姬想讓人告白-永不結束的初吻 - （僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         },
         {
-          "aid": 993860266,
-          "expectedTitle": "这个b站买内地版权了，但是没有过审，就只能在港澳台放送了",
+          "id": 44862,
+          "title": "天使降臨我身邊 劇場版（僅限港澳台地區）",
           "sourceUrl": "https://www.bilibili.com/opus/984809853218193431"
         }
       ],
+      "videos": [],
+      "media": [],
+      "cards": [
+        {
+          "id": 43060,
+          "title": "鏈鋸人（僅限港澳台地區）",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/300e6d42bbfa633f45d69bca6240f014c0d9de5b.png",
+          "indexShow": "大会员 已完结, 全12话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 44816,
+          "title": "鏈鋸人 粵配版（僅限港澳地區）",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/01cebc96aae42b161086d38e0c1822f939827c2d.png",
+          "indexShow": "大会员 已完结, 全12话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 43175,
+          "title": "我想成為影之強者！（僅限港澳台地區）",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/f51209a66f693cd4964cf91a50d11924172e6121.png",
+          "indexShow": "已完结, 全20话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 43177,
+          "title": "機動戰士鋼彈 水星的魔女（僅限港澳台地區）",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/4d5d9052290f78eac9e1e02507be5ee34608d797.png",
+          "indexShow": "已完结, 全24话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 43281,
+          "title": "BLEACH 死神 千年血戰篇（僅限港澳台地區）",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/ccacbb3392c5aee06768d38104794fab56e87ccd.png",
+          "indexShow": "大会员 已完结, 全52话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 43061,
+          "title": "秋葉原冥途戰爭（僅限港澳台地區）",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/e2f4aca725e4f90ab4f16a7c772e46cc9aff1f9b.png",
+          "indexShow": "独家 已完结, 全12话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 43174,
+          "title": "戀愛FLOPS（僅限港澳台地區）",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/b19fc8df9ea1df922bf1e0ed327425d6a9af3f9d.png",
+          "indexShow": "独家 已完结, 全12话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 43103,
+          "title": "轉生就是劍（僅限港澳台地區）",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/500462758e6a1d6279e3f828d0729dd00c8517d2.png",
+          "indexShow": "已完结, 全12话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 43171,
+          "title": "宇崎學妹想要玩！第二季（僅限港澳台地區）",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/2dd252cb48b59a4a8ce6ac606c78dd0a97ba758b.png",
+          "indexShow": "独家 已完结, 全13话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 43176,
+          "title": "不道德公會（僅限港澳台地區）",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/df358e300a91d1aac7fea6f56d15cdef2ed99b6b.png",
+          "indexShow": "大会员 已完结, 全12话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 43267,
+          "title": "夫婦以上，戀人未滿。（僅限港澳台地區）",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/eddab327275e162d624da3fdd55ce4bcef6aef05.png",
+          "indexShow": "已完结, 全12话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 43278,
+          "title": "後宮之烏",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/16e1a353eaa6a0af34860808b6be538e8cb35a06.png",
+          "indexShow": "已完结, 全13话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 43772,
+          "title": "總之就是很可愛～制服～（僅限港澳台地區）",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/e62d2071d3c4436f3dfac397ffe0123b3904ca07.png",
+          "indexShow": "独家 已完结, 全1话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 43170,
+          "title": "菜鳥鍊金術師開店營業中（僅限港澳台地區）",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/2d8f428cc21644363bbf1d62304588bf231dd05b.png",
+          "indexShow": "大会员 已完结, 全12话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 43104,
+          "title": "我家師傅沒有尾巴（僅限港澳台地區）",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/4a7072d0f4f6acb207f5b65a2f02b34cbd6eb452.png",
+          "indexShow": "已完结, 全13话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 43184,
+          "title": "四人各有小秘密（僅限港澳台地區）",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/b04d43c6d5f985d64201541833d1d4ae8edbaf92.png",
+          "indexShow": "独家 已完结, 全11话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 43064,
+          "title": "她來自煩星（僅限港澳台地區）",
+          "cover": "http://i0.hdslb.com/bfs/bangumi/image/4469f3f598d86ca20f454beb5a9c54fc1623ea8a.png",
+          "indexShow": "已完结, 全46话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 44952,
+          "title": "輝夜姬想讓人告白-永不結束的初吻 - （僅限港澳台地區）",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/2a9a51fc8ca1c57a9526f4008c408e5c56083d12.png",
+          "indexShow": "大会员 已完结, 全4话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        },
+        {
+          "id": 44862,
+          "title": "天使降臨我身邊 劇場版（僅限港澳台地區）",
+          "cover": "https://i0.hdslb.com/bfs/bangumi/image/7be89bb6697261792a109028f2b13789c19d4b5a.png",
+          "indexShow": "大会员 已完结, 全1话",
+          "historical": true,
+          "sourceUrl": "https://www.bilibili.com/opus/984809853218193431",
+          "verification": "official-ogv-card"
+        }
+      ],
+      "legacyVideos": [],
       "relatedArticles": [],
       "checkedAt": "2026-12-26"
     },

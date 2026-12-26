@@ -33,7 +33,7 @@
           "complete": true
         }
       ],
-      "uniqueIds": 397,
+      "uniqueIds": 396,
       "sitemapIds": 5243,
       "lateIds": 0,
       "metadataChecked": 5100,
@@ -42,14 +42,14 @@
     },
     "titleNote": "中文标题优先使用官方简体中文与 Bangumi 名称；简繁转换仅用于中文标题，日文原名保留来源写法。拉丁字母品牌名称可能保留官方名称。",
     "diagnosis": {
-      "confirmed": 2241,
+      "confirmed": 2247,
       "not-found": 23,
       "candidate-unavailable": 2,
       "domestic-edition": 9,
-      "upcoming": 10
+      "upcoming": 4
     },
-    "lastSuccessfulRefresh": "2026-12-26T03:50:15.673Z",
-    "lastRefreshAttempt": "2026-12-26T03:50:15.673Z",
+    "lastSuccessfulRefresh": "2026-12-26T05:31:21.429Z",
+    "lastRefreshAttempt": "2026-12-26T05:31:21.429Z",
     "refreshStatus": "updated",
     "cachedSources": []
   },
@@ -59047,7 +59047,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 5760383,
+            "bvid": "BV1gNuF6GERr"
+          }
+        ]
       },
       "originCategory": "china",
       "originCategorySource": "官方制作地区",
@@ -76341,7 +76347,12 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 5035006
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -140449,7 +140460,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 5194140,
+            "bvid": "BV1bWuM6wE66"
+          }
+        ]
       },
       "originCategory": "china",
       "originCategorySource": "官方制作地区",
@@ -160225,7 +160242,17 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 8021014,
+            "bvid": "BV1P8sq6yE8z"
+          },
+          {
+            "id": 5439228,
+            "bvid": "BV1uuu36uEcP"
+          }
+        ]
       },
       "originCategory": "china",
       "originCategorySource": "官方制作地区",
@@ -164016,7 +164043,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 6488522,
+            "bvid": "BV1bvaV6BEUT"
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -164551,6 +164584,16 @@
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 8021022,
+            "bvid": "BV1Fzsq6BEeC"
+          },
+          {
+            "id": 6423765,
+            "bvid": "BV1JvaA6ZExH"
+          }
+        ],
         "excludedCnIds": [
           119021
         ]
@@ -164948,7 +164991,12 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 5339168
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -165433,7 +165481,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 9407661,
+            "bvid": "BV1j2STzZEqA"
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -165517,7 +165571,12 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 5279966
+          }
+        ]
       },
       "originCategory": "china",
       "originCategorySource": "官方制作地区",
@@ -165904,7 +165963,12 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 5567617
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -166451,7 +166515,15 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 9128211
+          },
+          {
+            "id": 8021016
+          }
+        ]
       },
       "originCategory": "china",
       "originCategorySource": "官方制作地区",
@@ -166920,7 +166992,12 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 8021015
+          }
+        ]
       },
       "originCategory": "china",
       "originCategorySource": "官方制作地区",
@@ -167163,6 +167240,12 @@
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 8021020,
+            "bvid": "BV1G5sq6REAX"
+          }
+        ],
         "excludedCnIds": [
           118958
         ]
@@ -172841,7 +172924,12 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 5371180
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -173461,7 +173549,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 6527476,
+            "bvid": "BV1ayaH6eEmt"
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -173528,7 +173622,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 6527517,
+            "bvid": "BV1YyaH6eEnE"
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -173604,7 +173704,12 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 6434659
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -175596,7 +175701,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 6428277,
+            "bvid": "BV1V9aN6WE36"
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -177228,7 +177339,12 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 5371292
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -177371,7 +177487,12 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 6513552
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -177434,7 +177555,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 6527450,
+            "bvid": "BV1XyaH6eESC"
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -177510,7 +177637,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 6527423,
+            "bvid": "BV1VyaH6vE49"
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -177569,7 +177702,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 6527490,
+            "bvid": "BV1ayaH6eEUB"
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -177637,7 +177776,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 6529327,
+            "bvid": "BV1ovaH66E1W"
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -179655,7 +179800,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 9405701,
+            "bvid": "BV15BUfzwEzL"
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -180782,7 +180933,9 @@
         "マリッジトキシン",
         "婚姻毒素",
         "Marriagetoxin",
-        "Marriage Toxin"
+        "Marriage Toxin",
+        "婚姻剧毒 第二季",
+        "MARRIAGETOXIN Season 2"
       ],
       "catalogCheckedAt": "2026-12-20",
       "regionCheckedAt": "2026-12-20",
@@ -180814,7 +180967,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 9406584,
+            "bvid": "BV1LvUfzPEQq"
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -182040,7 +182199,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 6428264,
+            "bvid": "BV1V9aN6WE8x"
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -182859,7 +183024,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 6549462,
+            "bvid": "BV1mJaZ64EFG"
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -182933,7 +183104,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 6527627,
+            "bvid": "BV1YCaH6NECW"
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -182994,7 +183171,13 @@
         "code": "confirmed",
         "reason": "官方元数据已匹配；实际播放权限另行确认",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [],
+        "previewEpisodes": [
+          {
+            "id": 6590171,
+            "bvid": "BV1EdHs6tE17"
+          }
+        ]
       },
       "originCategory": "japan",
       "originCategorySource": "官方制作地区",
@@ -183837,7 +184020,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8021088,
+            "bvid": "BV1V3sq6oE8Q"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -184138,7 +184327,17 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8664951,
+            "bvid": "BV1DQkvzkEDq"
+          },
+          {
+            "id": 8021026,
+            "bvid": "BV1g7sq6XEMQ"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -184442,7 +184641,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8021081,
+            "bvid": "BV1Vgsq6tESK"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -184747,7 +184952,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8021082,
+            "bvid": "BV1GVsq6xEy8"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -185051,7 +185262,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8021028,
+            "bvid": "BV1egsq6tEjZ"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -185355,7 +185572,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8021017,
+            "bvid": "BV1KNsB6DEf9"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -185659,7 +185882,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8021019,
+            "bvid": "BV1Mpsq6JEcs"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -185965,7 +186194,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8021021,
+            "bvid": "BV1Mpsq6JEPd"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -186268,7 +186503,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8021023,
+            "bvid": "BV1N4sq62E4q"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -186575,7 +186816,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8021027,
+            "bvid": "BV1Fzsq6BEKz"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -186879,7 +187126,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8021079,
+            "bvid": "BV1cBsq6uEu5"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -187184,7 +187437,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8021080,
+            "bvid": "BV1FBsq6uEkF"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -187488,7 +187747,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8021086,
+            "bvid": "BV1V3sq6oEwZ"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -187792,7 +188057,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8021018,
+            "bvid": "BV1BWsB6qEHr"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -188096,7 +188367,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8021024,
+            "bvid": "BV1Kxsq67EGq"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -188401,7 +188678,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8021025,
+            "bvid": "BV1g7sq6XEtr"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -188706,7 +188989,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8021083,
+            "bvid": "BV1V3sq6oEnv"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -189017,7 +189306,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8022869,
+            "bvid": "BV11MsB6mEXq"
+          }
+        ]
       }
     },
     {
@@ -189321,7 +189616,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8022870,
+            "bvid": "BV1wvsq63EBC"
+          }
+        ]
       }
     },
     {
@@ -189625,7 +189926,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8022871,
+            "bvid": "BV1cisq66ETZ"
+          }
+        ]
       }
     },
     {
@@ -189929,7 +190236,17 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 9077009,
+            "bvid": "BV11SUez2EQN"
+          },
+          {
+            "id": 8023627,
+            "bvid": "BV1gnyJziEFo"
+          }
+        ]
       }
     },
     {
@@ -190506,7 +190823,13 @@
         "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
         "candidateIds": [],
-        "preview": true
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 8949596,
+            "bvid": "BV1g2UPzMEsG"
+          }
+        ]
       },
       "mappingEvidence": {
         "method": "Official title and synopsis with matching PV cover asset and publication time",
@@ -197698,7 +198021,7 @@
     },
     {
       "intlId": 2477624,
-      "cnId": null,
+      "cnId": 419266,
       "title": "入间同学入魔了！ if Episode of 魔手党",
       "regions": [
         "ID",
@@ -197749,15 +198072,31 @@
         "quarter": "winter"
       },
       "mappingStatus": {
-        "code": "upcoming",
-        "reason": "官方页面标为未开播；当前未找到唯一中国版对应项，将继续检查。",
+        "code": "confirmed",
+        "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [
+          419266
+        ],
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 9406009,
+            "bvid": "BV1bTUfzpEeM"
+          }
+        ]
+      },
+      "mappingEvidence": {
+        "method": "Official title and synopsis with matching PV cover asset and publication time",
+        "checkedAt": "2026-12-26",
+        "checkedCandidateCount": 9692,
+        "cnApi": "https://api.bilibili.com/pgc/view/web/season?season_id=419266",
+        "intlApi": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=2477624"
       }
     },
     {
       "intlId": 2478052,
-      "cnId": null,
+      "cnId": 419326,
       "title": "我与悠兄！",
       "regions": [
         "TH"
@@ -197808,15 +198147,31 @@
         "quarter": "winter"
       },
       "mappingStatus": {
-        "code": "upcoming",
-        "reason": "官方页面标为未开播；当前未找到唯一中国版对应项，将继续检查。",
+        "code": "confirmed",
+        "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [
+          419326
+        ],
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 9407972,
+            "bvid": "BV1g1Ufz4Eif"
+          }
+        ]
+      },
+      "mappingEvidence": {
+        "method": "Official title and synopsis with matching PV cover asset and publication time",
+        "checkedAt": "2026-12-26",
+        "checkedCandidateCount": 9692,
+        "cnApi": "https://api.bilibili.com/pgc/view/web/season?season_id=419326",
+        "intlApi": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=2478052"
       }
     },
     {
       "intlId": 2483168,
-      "cnId": null,
+      "cnId": 419264,
       "title": "游戏世界转生〈地职〉～玩家从〈New Game〉游玩【地下城就职指南】～",
       "regions": [
         "ID",
@@ -197868,10 +198223,26 @@
         "quarter": "winter"
       },
       "mappingStatus": {
-        "code": "upcoming",
-        "reason": "官方页面标为未开播；当前未找到唯一中国版对应项，将继续检查。",
+        "code": "confirmed",
+        "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [
+          419264
+        ],
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 9405981,
+            "bvid": "BV1YfUZzZEiP"
+          }
+        ]
+      },
+      "mappingEvidence": {
+        "method": "Official title and synopsis with matching PV cover asset and publication time",
+        "checkedAt": "2026-12-26",
+        "checkedCandidateCount": 9692,
+        "cnApi": "https://api.bilibili.com/pgc/view/web/season?season_id=419264",
+        "intlApi": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=2483168"
       }
     },
     {
@@ -197935,7 +198306,7 @@
     },
     {
       "intlId": 2483288,
-      "cnId": null,
+      "cnId": 419325,
       "title": "蝙蝠杀手",
       "regions": [
         "TH",
@@ -197986,10 +198357,26 @@
         "quarter": "winter"
       },
       "mappingStatus": {
-        "code": "upcoming",
-        "reason": "官方页面标为未开播；当前未找到唯一中国版对应项，将继续检查。",
+        "code": "confirmed",
+        "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [
+          419325
+        ],
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 9407878,
+            "bvid": "BV1YZUZzbEUr"
+          }
+        ]
+      },
+      "mappingEvidence": {
+        "method": "Official title and synopsis with matching PV cover asset and publication time",
+        "checkedAt": "2026-12-26",
+        "checkedCandidateCount": 9692,
+        "cnApi": "https://api.bilibili.com/pgc/view/web/season?season_id=419325",
+        "intlApi": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=2483288"
       }
     },
     {
@@ -198112,7 +198499,7 @@
     },
     {
       "intlId": 2483437,
-      "cnId": null,
+      "cnId": 419350,
       "title": "在遍地都是丧尸的世界里唯独我不被袭击",
       "regions": [
         "SG",
@@ -198168,15 +198555,31 @@
         "quarter": "winter"
       },
       "mappingStatus": {
-        "code": "upcoming",
-        "reason": "官方页面标为未开播；当前未找到唯一中国版对应项，将继续检查。",
+        "code": "confirmed",
+        "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [
+          419350
+        ],
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 9409495,
+            "bvid": "BV1QwUfzdE7j"
+          }
+        ]
+      },
+      "mappingEvidence": {
+        "method": "Official title and synopsis with matching PV cover asset and publication time",
+        "checkedAt": "2026-12-26",
+        "checkedCandidateCount": 9692,
+        "cnApi": "https://api.bilibili.com/pgc/view/web/season?season_id=419350",
+        "intlApi": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=2483437"
       }
     },
     {
       "intlId": 2477764,
-      "cnId": null,
+      "cnId": 419286,
       "title": "异世界小白玩家\n－用 HP1 展开最强最快的迷宫攻略－",
       "regions": [
         "ID",
@@ -198227,10 +198630,26 @@
         "quarter": "winter"
       },
       "mappingStatus": {
-        "code": "upcoming",
-        "reason": "官方页面标为未开播；当前未找到唯一中国版对应项，将继续检查。",
+        "code": "confirmed",
+        "reason": "国区待播页已核实，正片尚未开播",
         "checkedAt": "2026-12-26",
-        "candidateIds": []
+        "candidateIds": [
+          419286
+        ],
+        "preview": true,
+        "previewEpisodes": [
+          {
+            "id": 9406219,
+            "bvid": "BV15iUfzYEDE"
+          }
+        ]
+      },
+      "mappingEvidence": {
+        "method": "Official title and synopsis with matching PV cover asset and publication time",
+        "checkedAt": "2026-12-26",
+        "checkedCandidateCount": 9692,
+        "cnApi": "https://api.bilibili.com/pgc/view/web/season?season_id=419286",
+        "intlApi": "https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id=2477764"
       }
     }
   ]
