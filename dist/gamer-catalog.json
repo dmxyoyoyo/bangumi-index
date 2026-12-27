@@ -4,7 +4,7 @@
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 70,
     "records": 1937,
-    "lastSuccessfulRefresh": "2026-12-26T17:47:37.519Z",
+    "lastSuccessfulRefresh": "2026-12-27T03:18:58.194Z",
     "titleNote": "主标题优先精确匹配的 Bangumi 中文名，其余使用动画疯官方译名并转换为简体；下方保留官方繁体名，日文原名来自巴哈姆特 ACG 资料或 Bangumi 精确匹配，保留原文写法并支持检索。非日本作品展示其原文名称；资料不足时显示日文原名待核实。"
   },
   "items": [
@@ -855,36 +855,6 @@
     {
       "classification": {
         "attributes": [
-          "溫馨",
-          "悠閒"
-        ],
-        "types": [
-          "泡麵番"
-        ],
-        "audiences": [
-          "闔家觀賞"
-        ]
-      },
-      "contentType": "animation",
-      "id": 114219,
-      "title": "小狸猫和小狐狸",
-      "officialTitle": "小狸貓和小狐狸",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000153870.JPG",
-      "japaneseTitle": "タヌキとキツネ",
-      "originalTitle": "タヌキとキツネ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153870",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114219",
-      "date": "2026/10",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114219"
-    },
-    {
-      "classification": {
-        "attributes": [
           "冒險",
           "異世界",
           "科幻"
@@ -908,6 +878,36 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114212"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "溫馨",
+          "悠閒"
+        ],
+        "types": [
+          "泡麵番"
+        ],
+        "audiences": [
+          "闔家觀賞"
+        ]
+      },
+      "contentType": "animation",
+      "id": 114219,
+      "title": "小狸猫和小狐狸",
+      "officialTitle": "小狸貓和小狐狸",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000153870.JPG",
+      "japaneseTitle": "タヌキとキツネ",
+      "originalTitle": "タヌキとキツネ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153870",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114219",
+      "date": "2026/10",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114219"
     },
     {
       "classification": {
@@ -3790,33 +3790,6 @@
     {
       "classification": {
         "attributes": [
-          "魔法",
-          "親情",
-          "偶像"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 114028,
-      "title": "魔法姊妹露露特莉莉",
-      "officialTitle": "魔法姊妹露露特莉莉",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144286.JPG",
-      "japaneseTitle": "魔法の姉妹ルルットリリィ",
-      "originalTitle": "魔法の姉妹ルルットリリィ",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/501796",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114028",
-      "date": "2026/04",
-      "episodes": 25,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114028"
-    },
-    {
-      "classification": {
-        "attributes": [
           "動作",
           "冒險",
           "奇幻",
@@ -3843,6 +3816,33 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=114038"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "魔法",
+          "親情",
+          "偶像"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 114028,
+      "title": "魔法姊妹露露特莉莉",
+      "officialTitle": "魔法姊妹露露特莉莉",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144286.JPG",
+      "japaneseTitle": "魔法の姉妹ルルットリリィ",
+      "originalTitle": "魔法の姉妹ルルットリリィ",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/501796",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=114028",
+      "date": "2026/04",
+      "episodes": 25,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=114028"
     },
     {
       "classification": {
@@ -5450,8 +5450,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "感人",
-          "親情"
+          "親情",
+          "感人"
         ],
         "types": [],
         "audiences": []
@@ -9783,8 +9783,8 @@
         "attributes": [
           "勵志",
           "溫馨",
-          "感人",
-          "親情"
+          "親情",
+          "感人"
         ],
         "types": [],
         "audiences": [
@@ -11826,8 +11826,8 @@
         "attributes": [
           "溫馨",
           "悠閒",
-          "感人",
-          "親情"
+          "親情",
+          "感人"
         ],
         "types": [],
         "audiences": []
@@ -13504,6 +13504,32 @@
     {
       "classification": {
         "attributes": [
+          "運動",
+          "競技"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113593,
+      "title": "卡片战斗!! 先导者 Divinez 第二季",
+      "officialTitle": "卡片戰鬥!! 先導者 Divinez 第二季",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/36/0000138936.JPG",
+      "japaneseTitle": "カードファイト!! ヴァンガード Divinez Season2",
+      "originalTitle": "カードファイト!! ヴァンガード Divinez Season2",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/440879",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113593",
+      "date": "2024/07",
+      "episodes": 13,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113593"
+    },
+    {
+      "classification": {
+        "attributes": [
           "科幻",
           "特攝"
         ],
@@ -13531,32 +13557,6 @@
       "bilingual": true,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113574"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "運動",
-          "競技"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113593,
-      "title": "卡片战斗!! 先导者 Divinez 第二季",
-      "officialTitle": "卡片戰鬥!! 先導者 Divinez 第二季",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/36/0000138936.JPG",
-      "japaneseTitle": "カードファイト!! ヴァンガード Divinez Season2",
-      "originalTitle": "カードファイト!! ヴァンガード Divinez Season2",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/440879",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113593",
-      "date": "2024/07",
-      "episodes": 13,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113593"
     },
     {
       "classification": {
@@ -13645,6 +13645,34 @@
     {
       "classification": {
         "attributes": [
+          "喜劇",
+          "溫馨",
+          "料理",
+          "職場"
+        ],
+        "types": [],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113592,
+      "title": "拉面赤猫",
+      "officialTitle": "拉麵赤貓",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/47/0000136647.JPG",
+      "japaneseTitle": "ラーメン赤猫",
+      "originalTitle": "ラーメン赤猫",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/467243",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113592",
+      "date": "2024/07",
+      "episodes": 12,
+      "bilingual": false,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113592"
+    },
+    {
+      "classification": {
+        "attributes": [
           "冒險",
           "異世界",
           "魔法",
@@ -13670,34 +13698,6 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113569"
-    },
-    {
-      "classification": {
-        "attributes": [
-          "喜劇",
-          "溫馨",
-          "料理",
-          "職場"
-        ],
-        "types": [],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113592,
-      "title": "拉面赤猫",
-      "officialTitle": "拉麵赤貓",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/47/0000136647.JPG",
-      "japaneseTitle": "ラーメン赤猫",
-      "originalTitle": "ラーメン赤猫",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/467243",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113592",
-      "date": "2024/07",
-      "episodes": 12,
-      "bilingual": false,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113592"
     },
     {
       "classification": {
@@ -14733,8 +14733,8 @@
           "戀愛",
           "溫馨",
           "悠閒",
-          "感人",
-          "親情"
+          "親情",
+          "感人"
         ],
         "types": [],
         "audiences": []
@@ -16412,35 +16412,6 @@
     {
       "classification": {
         "attributes": [
-          "推理",
-          "懸疑"
-        ],
-        "types": [
-          "電影",
-          "雙語"
-        ],
-        "audiences": []
-      },
-      "contentType": "animation",
-      "id": 113609,
-      "title": "名侦探柯南 vs. 怪盗基德",
-      "officialTitle": "名偵探柯南 vs. 怪盜基德",
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000137538.JPG",
-      "japaneseTitle": "名探偵コナン vs. 怪盗キッド",
-      "originalTitle": "名探偵コナン vs. 怪盗キッド",
-      "originalStatus": "japanese",
-      "originalSourceUrl": "https://bgm.tv/subject/467955",
-      "nameSource": "动画疯官方译名（简体转换）",
-      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113609",
-      "date": "2024/01",
-      "episodes": 1,
-      "bilingual": true,
-      "edition": "",
-      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113609"
-    },
-    {
-      "classification": {
-        "attributes": [
           "冒險",
           "異世界",
           "魔法",
@@ -16521,6 +16492,35 @@
       "bilingual": false,
       "edition": "",
       "url": "https://ani.gamer.com.tw/animeRef.php?sn=113438"
+    },
+    {
+      "classification": {
+        "attributes": [
+          "推理",
+          "懸疑"
+        ],
+        "types": [
+          "電影",
+          "雙語"
+        ],
+        "audiences": []
+      },
+      "contentType": "animation",
+      "id": 113609,
+      "title": "名侦探柯南 vs. 怪盗基德",
+      "officialTitle": "名偵探柯南 vs. 怪盜基德",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000137538.JPG",
+      "japaneseTitle": "名探偵コナン vs. 怪盗キッド",
+      "originalTitle": "名探偵コナン vs. 怪盗キッド",
+      "originalStatus": "japanese",
+      "originalSourceUrl": "https://bgm.tv/subject/467955",
+      "nameSource": "动画疯官方译名（简体转换）",
+      "nameSourceUrl": "https://ani.gamer.com.tw/animeRef.php?sn=113609",
+      "date": "2024/01",
+      "episodes": 1,
+      "bilingual": true,
+      "edition": "",
+      "url": "https://ani.gamer.com.tw/animeRef.php?sn=113609"
     },
     {
       "classification": {
@@ -16700,8 +16700,8 @@
         "attributes": [
           "校園",
           "溫馨",
-          "感人",
-          "親情"
+          "親情",
+          "感人"
         ],
         "types": [
           "電影",
@@ -17484,8 +17484,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "感人",
-          "親情"
+          "親情",
+          "感人"
         ],
         "types": [],
         "audiences": [
@@ -18631,8 +18631,8 @@
           "奇幻",
           "喜劇",
           "勵志",
-          "感人",
-          "親情"
+          "親情",
+          "感人"
         ],
         "types": [],
         "audiences": []
@@ -37594,8 +37594,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "感人",
-          "親情"
+          "親情",
+          "感人"
         ],
         "types": [
           "電影"
@@ -41074,8 +41074,8 @@
         "attributes": [
           "溫馨",
           "料理",
-          "感人",
-          "親情"
+          "親情",
+          "感人"
         ],
         "types": [],
         "audiences": [
@@ -48317,8 +48317,8 @@
           "冒險",
           "戀愛",
           "勵志",
-          "感人",
           "親情",
+          "感人",
           "時間穿越"
         ],
         "types": [
@@ -48778,8 +48778,8 @@
     {
       "classification": {
         "attributes": [
-          "感人",
-          "親情"
+          "親情",
+          "感人"
         ],
         "types": [],
         "audiences": []
@@ -49385,8 +49385,8 @@
       "classification": {
         "attributes": [
           "溫馨",
-          "感人",
-          "親情"
+          "親情",
+          "感人"
         ],
         "types": [],
         "audiences": []
@@ -50045,8 +50045,8 @@
       "classification": {
         "attributes": [
           "喜劇",
-          "感人",
-          "親情"
+          "親情",
+          "感人"
         ],
         "types": [
           "電影"
@@ -52038,8 +52038,8 @@
           "冒險",
           "喜劇",
           "勵志",
-          "感人",
           "親情",
+          "感人",
           "時間穿越",
           "歷史",
           "戰爭"
@@ -52389,8 +52389,8 @@
           "冒險",
           "喜劇",
           "勵志",
-          "感人",
-          "親情"
+          "親情",
+          "感人"
         ],
         "types": [
           "電影"
