@@ -1,7 +1,7 @@
 {
   "meta": {
     "checkedAt": "2026-12-28",
-    "checked": 60,
+    "checked": 10,
     "partial": true,
     "rateLimited": false,
     "pending": 35
@@ -1738,7 +1738,7 @@
       "seasonId": 46180
     },
     "ss:103646": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "seasonId": 103646
     },
@@ -2083,7 +2083,7 @@
       "seasonId": 43102
     },
     "ss:43889": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "seasonId": 43889
     },
@@ -2108,22 +2108,22 @@
       "seasonId": 43912
     },
     "ss:43907": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "seasonId": 43907
     },
     "ss:43908": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "seasonId": 43908
     },
     "ss:43909": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "seasonId": 43909
     },
     "ss:43910": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "seasonId": 43910
     },
@@ -2148,17 +2148,17 @@
       "seasonId": 37794
     },
     "ss:43904": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "seasonId": 43904
     },
     "ss:43906": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "seasonId": 43906
     },
     "ss:43905": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "seasonId": 43905
     },
@@ -3416,6 +3416,11 @@
       "checkedAt": "2026-12-22",
       "status": "verified",
       "seasonId": 391666
+    },
+    "ss:419387": {
+      "checkedAt": "2026-12-28",
+      "status": "verified",
+      "seasonId": 419387
     }
   },
   "items": [
@@ -12567,7 +12572,7 @@
       "indexShow": "已完结, 全12话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=103646",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -14931,7 +14936,7 @@
       "indexShow": "已完结, 全1话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43889",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -15166,7 +15171,7 @@
       "indexShow": "已完结, 全1话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43907",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -15226,7 +15231,7 @@
       "indexShow": "已完结, 全1话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43908",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -15286,7 +15291,7 @@
       "indexShow": "已完结, 全1话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43909",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -15346,7 +15351,7 @@
       "indexShow": "已完结, 全1话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43910",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -15614,7 +15619,7 @@
       "indexShow": "已完结, 全1话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43904",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -15658,7 +15663,7 @@
       "indexShow": "已完结, 全13话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43906",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -15702,7 +15707,7 @@
       "indexShow": "已完结, 全1话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=43905",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -17621,6 +17626,29 @@
           "title": "第三季 中文配音"
         }
       ]
+    },
+    {
+      "id": 419387,
+      "mediaId": 584320642,
+      "title": "小蜘蛛卢卡斯 第一季 中文配音",
+      "cover": "https://i0.hdslb.com/bfs/bangumi/image/9d7edb6aa4afda8f43ff62670fc67d4dddbde27c.jpg",
+      "type": 1,
+      "areas": [
+        {
+          "id": 3,
+          "name": "美国"
+        }
+      ],
+      "japaneseTitle": "",
+      "date": "2017-11-05",
+      "releaseDate": "2017-11-05",
+      "indexShow": "连载中",
+      "historical": true,
+      "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=419387",
+      "checkedAt": "2026-12-28",
+      "verification": "official-simple-season",
+      "episodeIds": [],
+      "seasons": []
     }
   ]
 }

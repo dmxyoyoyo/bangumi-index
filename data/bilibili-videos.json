@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-28",
     "sources": [
       {
         "id": 962219,
@@ -20,8 +20,8 @@
     "warning": "官方视频核查中断，保留已确认结果，下次继续",
     "officialAccount": "https://space.bilibili.com/928123",
     "scope": "官方公开合集、专栏视频线索与已确认正片链接；投稿总目录仍可能遗漏隐藏视频",
-    "legacyPartial": true,
-    "legacyRateLimited": true,
+    "legacyPartial": false,
+    "legacyRateLimited": false,
     "rateLimited": true
   },
   "checks": {
@@ -6281,7 +6281,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep317962",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1vi4y1b7hp": {
@@ -6296,7 +6296,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318363",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1bT4y15711": {
@@ -6311,7 +6311,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318169",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1Yk4y197Gd": {
@@ -6326,7 +6326,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318038",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1F64y1u7eg": {
@@ -6341,7 +6341,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318401",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1X64y1M7iG": {
@@ -6356,7 +6356,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep317633",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV18a4y1x7K7": {
@@ -6371,7 +6371,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318284",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1bQ4y1M7DW": {
@@ -6386,7 +6386,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318339",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1gi4y1n7Zv": {
@@ -6401,7 +6401,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318376",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1fK411L71D": {
@@ -6416,7 +6416,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318304",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1uk4y1o7Y4": {
@@ -6431,7 +6431,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318388",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1Sa4y1t72Z": {
@@ -6446,7 +6446,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318127",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1TZ4y1x7D5": {
@@ -6461,7 +6461,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318210",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1e54y1d7tf": {
@@ -6476,7 +6476,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318113",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1ag4y187vG": {
@@ -6491,7 +6491,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318023",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1fK4y1r7sT": {
@@ -6506,7 +6506,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep320385",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1ET4y1G78X": {
@@ -6521,7 +6521,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318011",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1x54y1d7wj": {
@@ -6536,7 +6536,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep317424",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1ia4y1t7jN": {
@@ -6551,7 +6551,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318063",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1vp4y1176a": {
@@ -6566,7 +6566,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318197",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1qK4y1C7YE": {
@@ -6581,7 +6581,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318157",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV12K4y1C7oT": {
@@ -6596,7 +6596,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318413",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1Mi4y187kJ": {
@@ -6611,7 +6611,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318272",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1HT4y1E7Ba": {
@@ -6626,7 +6626,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep330849",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1FV41167BH": {
@@ -6641,7 +6641,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep330491",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1Mk4y1R735": {
@@ -6656,7 +6656,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318867",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1Pk4y1B7PS": {
@@ -6671,7 +6671,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep330681",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1ac411h7Fa": {
@@ -6686,7 +6686,7 @@
       "redirectUrl": "https://www.bilibili.com/bangumi/play/ep318259",
       "parts": [],
       "available": true,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "sourceUrl": "https://www.bilibili.com/read/mobile?id=6211078"
     },
     "BV1rs411Z7uZ": {
@@ -8472,7 +8472,7 @@
       "bvid": "BV1Nc411W7Pc"
     },
     "285139680": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1ac411h7Fa"
     },
@@ -8502,7 +8502,7 @@
       "bvid": "BV1pZ4y1j7Rc"
     },
     "370204471": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1TZ4y1x7D5"
     },
@@ -8522,7 +8522,7 @@
       "bvid": "BV17d4y17721"
     },
     "413682564": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1FV41167BH"
     },
@@ -8587,7 +8587,7 @@
       "bvid": "BV1aT411x7GC"
     },
     "497715774": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1fK411L71D"
     },
@@ -8617,17 +8617,17 @@
       "bvid": "BV1xu411b7c6"
     },
     "540011313": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1gi4y1n7Zv"
     },
     "540074561": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1vi4y1b7hp"
     },
     "540154190": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1Mi4y187kJ"
     },
@@ -8642,12 +8642,12 @@
       "bvid": "BV14v4y1v7Zq"
     },
     "582546669": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1X64y1M7iG"
     },
     "582573927": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1F64y1u7eg"
     },
@@ -8702,17 +8702,17 @@
       "bvid": "BV1ch4y1f7Gh"
     },
     "667633346": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1ia4y1t7jN"
     },
     "667678569": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1Sa4y1t72Z"
     },
     "667715682": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV18a4y1x7K7"
     },
@@ -8732,7 +8732,7 @@
       "bvid": "BV1rm4y137rz"
     },
     "710062138": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1bQ4y1M7DW"
     },
@@ -8742,22 +8742,22 @@
       "bvid": "BV16D4y1p7vR"
     },
     "752589821": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1uk4y1o7Y4"
     },
     "752639653": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1Yk4y197Gd"
     },
     "752720959": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1Mk4y1R735"
     },
     "753775803": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1Pk4y1B7PS"
     },
@@ -8807,22 +8807,22 @@
       "bvid": "BV1dg4y1u7u5"
     },
     "837637931": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1wg4y187pq"
     },
     "837736319": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1ag4y187vG"
     },
     "840117091": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1x54y1d7wj"
     },
     "840145520": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1e54y1d7tf"
     },
@@ -8857,17 +8857,17 @@
       "bvid": "BV1UV4y1a7nA"
     },
     "882544745": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1qK4y1C7YE"
     },
     "882578682": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV12K4y1C7oT"
     },
     "882751136": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1fK4y1r7sT"
     },
@@ -8887,17 +8887,17 @@
       "bvid": "BV1DP4y1C7Tn"
     },
     "925076431": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1bT4y15711"
     },
     "925173542": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1ET4y1G78X"
     },
     "926359246": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1HT4y1E7Ba"
     },
@@ -8917,7 +8917,7 @@
       "bvid": "BV1JH4y1f7cQ"
     },
     "967558534": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "status": "verified",
       "bvid": "BV1vp4y1176a"
     },
