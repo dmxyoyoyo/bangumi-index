@@ -1,7 +1,7 @@
 {
   "meta": {
     "checkedAt": "2026-12-29",
-    "checked": 60,
+    "checked": 3,
     "partial": true,
     "rateLimited": false,
     "pending": 35
@@ -3413,7 +3413,7 @@
       "seasonId": 396182
     },
     "ss:391666": {
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-29",
       "status": "verified",
       "seasonId": 391666
     },
@@ -3421,6 +3421,16 @@
       "checkedAt": "2026-12-28",
       "status": "verified",
       "seasonId": 419387
+    },
+    "ss:391668": {
+      "checkedAt": "2026-12-29",
+      "status": "verified",
+      "seasonId": 391668
+    },
+    "ss:387622": {
+      "checkedAt": "2026-12-29",
+      "status": "verified",
+      "seasonId": 387622
     }
   },
   "items": [
@@ -17601,7 +17611,7 @@
       "indexShow": "已完结, 全26话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=391666",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-29",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -17620,6 +17630,10 @@
         {
           "id": 6180,
           "title": "第二季 中文配音"
+        },
+        {
+          "id": 391668,
+          "title": "第三季"
         },
         {
           "id": 6181,
@@ -17646,6 +17660,77 @@
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=419387",
       "checkedAt": "2026-12-28",
+      "verification": "official-simple-season",
+      "episodeIds": [],
+      "seasons": []
+    },
+    {
+      "id": 391668,
+      "mediaId": 556609371,
+      "title": "变形金刚：领袖之证 第三季",
+      "cover": "https://i0.hdslb.com/bfs/bangumi/image/8ab37bbb3951d6f49f78b7015f8ee5e7cc6747e7.jpg",
+      "type": 1,
+      "areas": [
+        {
+          "id": 3,
+          "name": "美国"
+        }
+      ],
+      "japaneseTitle": "",
+      "date": "2013-03-22",
+      "releaseDate": "2013-03-22",
+      "indexShow": "已完结, 全13话",
+      "historical": true,
+      "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=391668",
+      "checkedAt": "2026-12-29",
+      "verification": "official-simple-season",
+      "episodeIds": [],
+      "seasons": [
+        {
+          "id": 391664,
+          "title": "第一季"
+        },
+        {
+          "id": 6179,
+          "title": "第一季 中文配音"
+        },
+        {
+          "id": 391666,
+          "title": "第二季"
+        },
+        {
+          "id": 6180,
+          "title": "第二季 中文配音"
+        },
+        {
+          "id": 391668,
+          "title": "第三季"
+        },
+        {
+          "id": 6181,
+          "title": "第三季 中文配音"
+        }
+      ]
+    },
+    {
+      "id": 387622,
+      "mediaId": 552567446,
+      "title": "金厉害潜水艇",
+      "cover": "https://i0.hdslb.com/bfs/bangumi/image/3ed6e14173584b7b6b630a5a91e5c06d78a0027d.png",
+      "type": 1,
+      "areas": [
+        {
+          "id": 9,
+          "name": "法国"
+        }
+      ],
+      "japaneseTitle": "",
+      "date": "2026-01-11",
+      "releaseDate": "2026-01-11",
+      "indexShow": "每周二、周五11:00更新",
+      "historical": true,
+      "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=387622",
+      "checkedAt": "2026-12-29",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": []
