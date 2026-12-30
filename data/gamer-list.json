@@ -4,7 +4,7 @@
     "officialDirectory": "https://ani.gamer.com.tw/animeList.php",
     "pages": 70,
     "records": 1937,
-    "lastSuccessfulRefresh": "2026-12-30T06:52:45.917Z"
+    "lastSuccessfulRefresh": "2026-12-30T13:29:12.107Z"
   },
   "items": [
     {
@@ -141,6 +141,25 @@
       "score": 4
     },
     {
+      "acgSn": 137069,
+      "animeSn": 114193,
+      "videoSn": 51871,
+      "title": "重生者的魔法一定要特別 第二季",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000137069.JPG",
+      "dateInfo": "年份：2026/10",
+      "totalEpisode": 12,
+      "popular": 458046,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.6
+    },
+    {
       "acgSn": 147362,
       "animeSn": 114220,
       "videoSn": 51868,
@@ -179,23 +198,23 @@
       "score": 3
     },
     {
-      "acgSn": 137069,
-      "animeSn": 114193,
-      "videoSn": 51871,
-      "title": "重生者的魔法一定要特別 第二季",
+      "acgSn": 152891,
+      "animeSn": 114185,
+      "videoSn": 51859,
+      "title": "假面騎士 MY-TH",
       "favorite": false,
       "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000137069.JPG",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000152891.JPG",
       "dateInfo": "年份：2026/10",
       "totalEpisode": 12,
-      "popular": 458046,
+      "popular": 83588,
       "highlightTag": {
-        "bilingual": false,
+        "bilingual": true,
         "edition": "",
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.6
+      "score": 4.8
     },
     {
       "acgSn": 140275,
@@ -217,18 +236,18 @@
       "score": 4.9
     },
     {
-      "acgSn": 152891,
-      "animeSn": 114185,
-      "videoSn": 51859,
-      "title": "假面騎士 MY-TH",
+      "acgSn": 138501,
+      "animeSn": 114194,
+      "videoSn": 51865,
+      "title": "佐佐木與文鳥小嗶 Season 2",
       "favorite": false,
       "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000152891.JPG",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/01/0000138501.JPG",
       "dateInfo": "年份：2026/10",
       "totalEpisode": 12,
-      "popular": 83588,
+      "popular": 498969,
       "highlightTag": {
-        "bilingual": true,
+        "bilingual": false,
         "edition": "",
         "vipTime": "",
         "newArrival": false
@@ -253,25 +272,6 @@
         "newArrival": false
       },
       "score": 4.7
-    },
-    {
-      "acgSn": 138501,
-      "animeSn": 114194,
-      "videoSn": 51865,
-      "title": "佐佐木與文鳥小嗶 Season 2",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/01/0000138501.JPG",
-      "dateInfo": "年份：2026/10",
-      "totalEpisode": 12,
-      "popular": 498969,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
     },
     {
       "acgSn": 151278,
@@ -2554,25 +2554,6 @@
       "score": 4.9
     },
     {
-      "acgSn": 146142,
-      "animeSn": 114038,
-      "videoSn": 48424,
-      "title": "黃泉使者",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/42/0000146142.JPG",
-      "dateInfo": "年份：2026/04",
-      "totalEpisode": 24,
-      "popular": 4724448,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 5
-    },
-    {
       "acgSn": 144286,
       "animeSn": 114028,
       "videoSn": 48445,
@@ -2590,6 +2571,25 @@
         "newArrival": false
       },
       "score": 4.6
+    },
+    {
+      "acgSn": 146142,
+      "animeSn": 114038,
+      "videoSn": 48424,
+      "title": "黃泉使者",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/42/0000146142.JPG",
+      "dateInfo": "年份：2026/04",
+      "totalEpisode": 24,
+      "popular": 4724448,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 5
     },
     {
       "acgSn": 142432,
@@ -2858,25 +2858,6 @@
       "score": 4.8
     },
     {
-      "acgSn": 144718,
-      "animeSn": 114043,
-      "videoSn": 48326,
-      "title": "春夏秋冬代行者 春之舞",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/18/0000144718.JPG",
-      "dateInfo": "年份：2026/03",
-      "totalEpisode": 14,
-      "popular": 871184,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.7
-    },
-    {
       "acgSn": 136024,
       "animeSn": 114046,
       "videoSn": 48329,
@@ -2894,6 +2875,25 @@
         "newArrival": false
       },
       "score": 4.3
+    },
+    {
+      "acgSn": 144718,
+      "animeSn": 114043,
+      "videoSn": 48326,
+      "title": "春夏秋冬代行者 春之舞",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/18/0000144718.JPG",
+      "dateInfo": "年份：2026/03",
+      "totalEpisode": 14,
+      "popular": 871184,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.7
     },
     {
       "acgSn": 147124,
@@ -9052,23 +9052,23 @@
       "score": 4.9
     },
     {
-      "acgSn": 138936,
-      "animeSn": 113593,
-      "videoSn": 38972,
-      "title": "卡片戰鬥!! 先導者 Divinez 第二季",
+      "acgSn": 131185,
+      "animeSn": 113573,
+      "videoSn": 38861,
+      "title": "這個世界漏洞百出",
       "favorite": false,
       "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/36/0000138936.JPG",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/85/0000131185.JPG",
       "dateInfo": "年份：2024/07",
       "totalEpisode": 13,
-      "popular": 42298,
+      "popular": 556147,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4
+      "score": 4.5
     },
     {
       "acgSn": 138702,
@@ -9090,23 +9090,23 @@
       "score": 3.8
     },
     {
-      "acgSn": 131185,
-      "animeSn": 113573,
-      "videoSn": 38861,
-      "title": "這個世界漏洞百出",
+      "acgSn": 138936,
+      "animeSn": 113593,
+      "videoSn": 38972,
+      "title": "卡片戰鬥!! 先導者 Divinez 第二季",
       "favorite": false,
       "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/85/0000131185.JPG",
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/36/0000138936.JPG",
       "dateInfo": "年份：2024/07",
       "totalEpisode": 13,
-      "popular": 556147,
+      "popular": 42298,
       "highlightTag": {
         "bilingual": false,
         "edition": "",
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.5
+      "score": 4
     },
     {
       "acgSn": 134781,
@@ -13707,25 +13707,6 @@
       "score": 4.4
     },
     {
-      "acgSn": 125428,
-      "animeSn": 113242,
-      "videoSn": 33286,
-      "title": "小鳥之翼 第二季",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/28/0000125428.JPG",
-      "dateInfo": "年份：2023/04",
-      "totalEpisode": 12,
-      "popular": 172067,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 126326,
       "animeSn": 113263,
       "videoSn": 33355,
@@ -13743,6 +13724,25 @@
         "newArrival": false
       },
       "score": 3.3
+    },
+    {
+      "acgSn": 125428,
+      "animeSn": 113242,
+      "videoSn": 33286,
+      "title": "小鳥之翼 第二季",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/28/0000125428.JPG",
+      "dateInfo": "年份：2023/04",
+      "totalEpisode": 12,
+      "popular": 172067,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
     },
     {
       "acgSn": 128902,
@@ -17944,25 +17944,6 @@
       "score": 4
     },
     {
-      "acgSn": 121149,
-      "animeSn": 112968,
-      "videoSn": 27383,
-      "title": "佐佐木與宮野",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/49/0000121149.JPG",
-      "dateInfo": "年份：2022/01",
-      "totalEpisode": 13,
-      "popular": 1220597,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 116264,
       "animeSn": 112963,
       "videoSn": 27369,
@@ -17980,6 +17961,25 @@
         "newArrival": false
       },
       "score": 4.3
+    },
+    {
+      "acgSn": 121149,
+      "animeSn": 112968,
+      "videoSn": 27383,
+      "title": "佐佐木與宮野",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/49/0000121149.JPG",
+      "dateInfo": "年份：2022/01",
+      "totalEpisode": 13,
+      "popular": 1220597,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
     },
     {
       "acgSn": 116520,
@@ -18229,25 +18229,6 @@
       "score": 3.9
     },
     {
-      "acgSn": 115286,
-      "animeSn": 112958,
-      "videoSn": 27360,
-      "title": "最遊記 RELOAD -ZEROIN-",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000115286.JPG",
-      "dateInfo": "年份：2022/01",
-      "totalEpisode": 13,
-      "popular": 197191,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.7
-    },
-    {
       "acgSn": 115200,
       "animeSn": 112975,
       "videoSn": 27446,
@@ -18265,6 +18246,25 @@
         "newArrival": false
       },
       "score": 4
+    },
+    {
+      "acgSn": 115286,
+      "animeSn": 112958,
+      "videoSn": 27360,
+      "title": "最遊記 RELOAD -ZEROIN-",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000115286.JPG",
+      "dateInfo": "年份：2022/01",
+      "totalEpisode": 13,
+      "popular": 197191,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.7
     },
     {
       "acgSn": 118940,
@@ -18628,25 +18628,6 @@
       "score": 5
     },
     {
-      "acgSn": 116661,
-      "animeSn": 112850,
-      "videoSn": 25494,
-      "title": "大正處女御伽話",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/61/0000116661.JPG",
-      "dateInfo": "年份：2021/10",
-      "totalEpisode": 12,
-      "popular": 754150,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
       "acgSn": 117066,
       "animeSn": 113042,
       "videoSn": 29076,
@@ -18664,6 +18645,25 @@
         "newArrival": false
       },
       "score": 4.8
+    },
+    {
+      "acgSn": 116661,
+      "animeSn": 112850,
+      "videoSn": 25494,
+      "title": "大正處女御伽話",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/61/0000116661.JPG",
+      "dateInfo": "年份：2021/10",
+      "totalEpisode": 12,
+      "popular": 754150,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
     },
     {
       "acgSn": 117264,
@@ -20186,25 +20186,6 @@
       "score": 4.8
     },
     {
-      "acgSn": 114343,
-      "animeSn": 112647,
-      "videoSn": 22216,
-      "title": "義呆利 World Stars",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000114343.JPG",
-      "dateInfo": "年份：2021/04",
-      "totalEpisode": 15,
-      "popular": 340885,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.8
-    },
-    {
       "acgSn": 129245,
       "animeSn": 113178,
       "videoSn": 32292,
@@ -20222,6 +20203,25 @@
         "newArrival": false
       },
       "score": 2.7
+    },
+    {
+      "acgSn": 114343,
+      "animeSn": 112647,
+      "videoSn": 22216,
+      "title": "義呆利 World Stars",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000114343.JPG",
+      "dateInfo": "年份：2021/04",
+      "totalEpisode": 15,
+      "popular": 340885,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.8
     },
     {
       "acgSn": 115852,
@@ -26969,25 +26969,6 @@
       "score": 4.8
     },
     {
-      "acgSn": 86802,
-      "animeSn": 86802,
-      "videoSn": 7148,
-      "title": "幼女戰記",
-      "favorite": false,
-      "flag": 0,
-      "cover": "https://p2.bahamut.com.tw/B/ACG/c/02/0000086802.JPG",
-      "dateInfo": "年份：2017/01",
-      "totalEpisode": 13,
-      "popular": 5348551,
-      "highlightTag": {
-        "bilingual": false,
-        "edition": "",
-        "vipTime": "",
-        "newArrival": false
-      },
-      "score": 4.9
-    },
-    {
       "acgSn": 84116,
       "animeSn": 84116,
       "videoSn": 7149,
@@ -27005,6 +26986,25 @@
         "newArrival": false
       },
       "score": 4.7
+    },
+    {
+      "acgSn": 86802,
+      "animeSn": 86802,
+      "videoSn": 7148,
+      "title": "幼女戰記",
+      "favorite": false,
+      "flag": 0,
+      "cover": "https://p2.bahamut.com.tw/B/ACG/c/02/0000086802.JPG",
+      "dateInfo": "年份：2017/01",
+      "totalEpisode": 13,
+      "popular": 5348551,
+      "highlightTag": {
+        "bilingual": false,
+        "edition": "",
+        "vipTime": "",
+        "newArrival": false
+      },
+      "score": 4.9
     },
     {
       "acgSn": 84023,
@@ -33369,7 +33369,7 @@
         "vipTime": "",
         "newArrival": false
       },
-      "score": 4.6
+      "score": 4.5
     },
     {
       "acgSn": 38848,

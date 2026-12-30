@@ -1,53 +1,53 @@
 {
   "checkedAt": "2026-12-30",
   "range": [
-    414468,
-    414968
+    414969,
+    415469
   ],
   "backfillRange": [
-    313415,
+    313416,
     313415
   ],
   "backfillNext": 313416,
-  "validCandidates": 9667,
-  "added": 2,
-  "missing": 2548,
-  "forwardNext": 414969,
-  "indexCandidates": 19,
-  "requestBudget": 4000,
+  "validCandidates": 9697,
+  "added": 7,
+  "missing": 2524,
+  "forwardNext": 415470,
+  "indexCandidates": 15,
+  "requestBudget": 3970,
   "backfillLimit": 2000,
   "recheckQueued": 0,
   "refreshStatus": "updated",
   "refreshWarning": null,
   "lastAttemptAt": "2026-12-30",
   "publicationRange": [
-    419187,
-    420411
+    423536,
+    424760
   ],
   "contentReview": {
     "day": "2026-12-30",
-    "total": 2247,
-    "attempted": 1181,
-    "verified": 1175,
-    "changes": [
-      {
-        "id": 370570,
-        "episodes": 2,
-        "previews": 0
-      }
-    ],
+    "total": 2263,
+    "attempted": 2263,
+    "verified": 2250,
+    "changes": [],
     "warning": null
   },
   "dubRanges": [],
   "recentRecheck": {
     "oldest": 402468,
     "newest": 414467,
-    "offset": 1205
+    "offset": 2356
   },
-  "recentRecheckChecked": 1200,
+  "recentRecheckChecked": 1128,
   "backfillThrough": 388592,
-  "requested": 3744,
-  "lookaheadOffset": 8,
-  "lookaheadChecked": 750,
-  "neighboursChecked": 0
+  "requested": 3698,
+  "lookaheadOffset": 9,
+  "lookaheadChecked": 745,
+  "neighboursChecked": 0,
+  "publisher": {
+    "checked": 1,
+    "added": 0,
+    "listed": null,
+    "warning": "投稿接口受限"
+  }
 }
