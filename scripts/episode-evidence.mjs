@@ -44,14 +44,21 @@ export async function collectEpisodeEvidence({catalog,chinese,metadata={},cache=
     await pause(1200);
    }
   }
-  await Promise.all([worker(),worker()]);
+  await worker();
   next.intlContentReview=contentReview(tracked,next.intl,day,changes,warning);
  }
+ if(!skipChinese)delete next.cnWarning;
  const pending=catalog.items.filter(x=>!x.cnId&&Number.isSafeInteger(x.intlId));
  const names=new Set(pending.flatMap(x=>[x.title,x.seaTitle,...(x.aliases||[])]).map(nameKey).filter(Boolean));
  for(const candidate of (skipChinese?[]:Object.values(chinese)).filter(x=>x.available!==false&&names.has(nameKey(x.title)))){const id=candidate.season_id;
-  const j=await request('https://api.bilibili.com/pgc/web/season/section?season_id='+id);
-  if(j.code===-412)throw new Error('Chinese episode source rate-limited');
+  let j;
+  try{
+   j=await request('https://api.bilibili.com/pgc/web/season/section?season_id='+id);
+   if([-352,-412,-429].includes(j.code))throw new SourceError('Chinese episode source rate-limited',{rateLimited:true});
+  }catch(error){
+   if(!(error instanceof SourceError))throw error;
+   next.cnWarning=error.message;break;
+  }
   if(j.code!==0)next.cn[id]={available:false,code:j.code,checkedAt:day};
   else{
    const main=j.result?.main_section?.episodes,upcoming=main===undefined&&isPreviewPage(candidate);

@@ -57,6 +57,8 @@ for(const item of c.items){const candidates=matches.get(item.intlId)||[],officia
  else{code='not-found';reason='已检查的中国版候选中没有标题与完整简介均一致的条目；可能尚未同步、未覆盖对应 ID，或两端简介不同。';}
  item.mappingStatus={code,reason,checkedAt:day,candidateIds:associated&&!item.cnId?[associated.season_id]:(candidates.length?candidates:sameName).map(x=>x.season_id)};
  if(preview)item.mappingStatus.preview=true;
+ const episodesOnPage=cnById.get(item.cnId)?.mainEpisodeIds;
+ if(episodesOnPage?.length)item.mappingStatus.episodeIds=episodesOnPage;
  // A sequel trailer may be attached to an existing season with full episodes.
  const pvs=(cnById.get(item.cnId)?.previews||[]).filter(p=>p.id&&matchesPreviews([p],episodes.intl[item.intlId]?.previews)).sort((a,b)=>b.publishedAt-a.publishedAt);
  if(pvs.length)item.mappingStatus.previewEpisodes=pvs.map(({id,bvid})=>bvid?{id,bvid}:{id});

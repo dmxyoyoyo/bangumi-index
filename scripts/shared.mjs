@@ -14,7 +14,7 @@ export async function getJson(url,options={}){
   let response;
   try{response=await fetch(url,{...options,headers:{'User-Agent':'Mozilla/5.0',Referer:url.includes('api.bilibili.tv')?'https://www.bilibili.tv/en/category?season_type=1,4':'https://www.bilibili.com/',...options.headers},signal:AbortSignal.timeout(30000)});}
   catch(error){if(!networkError(error))throw error;if(attempt===2)throw new SourceError('Source network request failed or timed out');await delay(2000*(attempt+1));continue;}
-  if([412,429].includes(response.status)){await response.body?.cancel();throw new SourceError('Source rate-limited; preserve previous results and retry on the next update.',{rateLimited:true});}
+  if([412,429].includes(response.status)){await response.body?.cancel();throw new SourceError('Source rate-limited (HTTP '+response.status+'); preserve previous results and retry on the next update.',{rateLimited:true});}
   if(response.status>=500&&attempt<2){await response.body?.cancel();await delay(2000*(attempt+1));continue;}
   if(!response.ok){await response.body?.cancel();throw new SourceError('Source HTTP '+response.status);}
   try{return await response.json();}

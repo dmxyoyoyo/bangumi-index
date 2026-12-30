@@ -79,10 +79,10 @@ export async function collectChinese({cache,discovery,catalog,metadata={},seeds=
  const extra=waitingForPreview&&publicationRange&&publicationRange[1]<start?
   Math.min(forwardBatch,Math.max(0,candidateBudget-immediate.size-retryBatch-forwardBatch)):0;
  const forward=Array.from({length:forwardBatch+extra},(_,i)=>start+i),end=forward.at(-1);
- // Sample a different lane beyond the continuous scan, then follow a matching batch of PVs.
+ // Sample a different lane beyond the continuous scan, then follow a matching batch of seasons.
  // A distant hit must never advance forwardNext past the unvisited gap.
  const stride=16,offset=discovery.lookaheadOffset||0,lookahead=new Set();
- if(waitingForPreview&&recentPending.some(x=>age(x.firstSeenAt)>=0&&age(x.firstSeenAt)<=7)){
+ if(recentPending.some(x=>age(x.firstSeenAt)>=0&&age(x.firstSeenAt)<=7)){
   const first=end+1+(offset-(end+1)%stride+stride)%stride;
   const limit=Math.min(750,candidateBudget-forward.length-immediate.size-256-501);
   for(let id=first;id<=end+12000&&lookahead.size<limit;id+=stride){
@@ -110,9 +110,9 @@ export async function collectChinese({cache,discovery,catalog,metadata={},seeds=
  const priority=[...new Set([...required,...rechecks,...forward,...lookahead])],backfillBudget=Math.min(2000,Math.max(0,planned-priority.length));
  // Complete each historical pass against a fixed upper bound before starting over.
  const previousBackfillEnd=Math.min(discovery.backfillThrough??start-1,start-1);
- const previousBackfillNext=discovery.backfillNext??283000;
+ const previousBackfillNext=discovery.backfillNext??272000;
  const restartBackfill=previousBackfillNext>previousBackfillEnd;
- const backfillStart=restartBackfill?283000:previousBackfillNext;
+ const backfillStart=restartBackfill?272000:previousBackfillNext;
  const backfillThrough=restartBackfill?start-1:previousBackfillEnd;
  const backfillEnd=Math.min(backfillStart+backfillBudget-1,backfillThrough);
  const ids=[...priority,...Array.from({length:Math.max(0,backfillEnd-backfillStart+1)},(_,i)=>backfillStart+i).filter(x=>!base.has(x)&&!rechecks.includes(x))],seen=new Set(ids);let cursor=0,done=0,added=0,missing=0,failure=null,requested=0,neighboursChecked=0;
@@ -133,7 +133,7 @@ export async function collectChinese({cache,discovery,catalog,metadata={},seeds=
      const change=addedContent(previous,next[id]);
      if(trackedId&&(change.episodes||change.previews))changes.push({id,...change});
     }
-    if(lookahead.has(id)&&[1,4].includes(s.type)&&previews.length&&pendingNames.has(nameKey(s.title))){
+    if(lookahead.has(id)&&[1,4].includes(s.type)&&(previews.length||s.episodes?.length)&&pendingNames.has(nameKey(s.title))){
      for(let distance=1;distance<=128;distance++)for(const neighbour of [id-distance,id+distance]){
       if(ids.length>=candidateBudget||seen.has(neighbour)||next[neighbour]?.available)continue;
       seen.add(neighbour);ids.push(neighbour);neighboursChecked++;

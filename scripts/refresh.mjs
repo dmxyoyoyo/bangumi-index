@@ -14,19 +14,20 @@ function requireSuccess(...codes){
  const failed=codes.find(code=>code!==0);
  if(failed)process.exit(failed);
 }
-let cnDiscovery={},episodeEvidence={},previousMappings;
+let cnDiscovery={},episodeEvidence={},previousMappings,skipInternational=false;
 if(!offline){
  if(summaryPath)previousMappings=new Map((await readJson('dist/catalog.json')).items.filter(item=>item.intlId&&item.cnId).map(item=>[item.intlId,item.cnId]));
- requireSuccess(await run('update.mjs'));
+ requireSuccess(await run('update.mjs','--allow-partial'));
+ skipInternational=(await readJson('dist/catalog.json')).meta.indexDiscovery?.refreshStatus==='partial';
  requireSuccess(...await Promise.all([
   run('refresh-cn.mjs'),
-  run('episode-evidence.mjs','--international-only')
+  skipInternational?0:run('episode-evidence.mjs','--international-only')
  ]));
  cnDiscovery=await readJson('data/cn-discovery.json');
  requireSuccess(await run('episode-evidence.mjs','--chinese-only',...(cnDiscovery.refreshStatus==='cached'?['--skip-chinese']:[])));
  episodeEvidence=await readJson('data/mapping-episodes.json',{});
 }
-const skipChinese=cnDiscovery.refreshStatus==='cached';
+const skipChinese=cnDiscovery.refreshStatus==='cached'||Boolean(episodeEvidence.cnWarning);
 const platformFlags=offline?['--offline']:[];
 for(const [file,...flags] of [
  ['enrich.mjs',...platformFlags],['diagnose.mjs'],['enrich.mjs','--offline'],
@@ -35,8 +36,10 @@ for(const [file,...flags] of [
 const c=await readJson('dist/catalog.json');
 const cachedSources=[];
 if(!offline){
- if(skipChinese)cachedSources.push('中国版 ID 补查');
- if(episodeEvidence.intlContentReview?.warning)cachedSources.push('东南亚国际版分集检查');
+ if(cnDiscovery.refreshStatus==='cached')cachedSources.push('中国版 ID 补查');
+ else if(episodeEvidence.cnWarning)cachedSources.push('中国版分集检查');
+ if(skipInternational)cachedSources.push('东南亚国际版目录');
+ if(skipInternational||episodeEvidence.intlContentReview?.warning)cachedSources.push('东南亚国际版分集检查');
  const domestic=(await readJson('dist/bilibili-catalog.json')).meta;
  if(domestic.refreshStatus==='cached')cachedSources.push('哔哩哔哩国区目录');
  c.meta.lastRefreshAttempt=new Date().toISOString();c.meta.refreshStatus=cachedSources.length?'partial':'updated';c.meta.cachedSources=cachedSources;
@@ -48,7 +51,7 @@ if(!offline){
   const gamer=(await readJson('dist/gamer-catalog.json')).meta;
   summary+='- 哔哩哔哩国区目录（'+domestic.records+' 条）'+(domestic.refreshStatus==='cached'?'沿用上次数据':'已同步')+'，最近成功日期 '+domestic.lastSuccessfulRefresh.slice(0,10)+'\n';
   summary+='- 巴哈姆特动画疯（'+gamer.records+' 条）已同步，最近成功日期 '+new Date(gamer.lastSuccessfulRefresh).toLocaleDateString('sv-SE',{timeZone:'Asia/Shanghai'})+'\n';
-  summary+='- Bilibili 东南亚目录已同步，国区季号'+(skipChinese?'沿用上次数据':'已检查')+'，国际版分集'+(episodeEvidence.intlContentReview?.warning?'部分沿用上次数据':'已检查')+'。\n';
+  summary+='- Bilibili 东南亚目录'+(skipInternational?'部分沿用上次数据':'已同步')+'，国区季号'+(skipChinese?'沿用上次数据':'已检查')+'，国际版分集'+(skipInternational||episodeEvidence.intlContentReview?.warning?'部分沿用上次数据':'已检查')+'。\n';
   const summaryTitle=value=>value?.replace(/\s+/g,' ').replace(/[\\[\]<>]/g,'\\$&')||'番剧';
   const matched=c.items.filter(item=>item.intlId&&item.cnId&&previousMappings.get(item.intlId)!==item.cnId);
   const pending=c.items.filter(item=>item.intlId&&!item.cnId).sort((a,b)=>
@@ -61,7 +64,7 @@ if(!offline){
   if(matched.length>20)summary+='- 另有 '+(matched.length-20)+' 条已更新至目录。\n';
   if(pending.length)summary+='\n仍待匹配的国际版条目（显示最近 '+Math.min(20,pending.length)+' 条）\n\n';
   for(const item of pending.slice(0,20))summary+='- '+summaryTitle(item.title)+'（'+item.intlId+'）\n';
-  const reviews=[['国际版','intlId',episodeEvidence.intlContentReview],['国区','cnId',cnDiscovery.contentReview]];
+  const reviews=[['国际版','intlId',skipInternational?null:episodeEvidence.intlContentReview],['国区','cnId',cnDiscovery.contentReview]];
   for(const [label,key,review] of reviews){
    if(!review)continue;
    const titles=new Map(c.items.map(item=>[item[key],item.title]));

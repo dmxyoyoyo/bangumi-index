@@ -91,6 +91,9 @@ try{
  await save('data/user-links.json',[{id:30,intlId:3},{id:40,intlId:4}]);
  await save('data/sea-region-history.json',{1:['ID','TH'],2:['PH']});
  const sourceCheck=spawnSync(process.execPath,['--input-type=module','--eval',`
+  import timers from 'node:timers/promises';
+  import {syncBuiltinESMExports} from 'node:module';
+  timers.setTimeout=async()=>{};syncBuiltinESMExports();
   const requests=[];let sitemapReads=0;globalThis.fetch=async value=>{const url=new URL(value);requests.push(url.href);let data;
    if(url.pathname.endsWith('.xml')){
     const original='<loc>https://www.bilibili.tv/en/media/1</loc><loc>https://www.bilibili.tv/en/media/2</loc><loc>https://www.bilibili.tv/en/media/5</loc>';
@@ -122,6 +125,33 @@ try{
  assert.deepEqual(regionUnknown.historicalRegions,['ID','TH']);
  assert.deepEqual(regionKnown.regions,['TH']);
  assert.equal(regionKnown.historicalRegions,undefined,'Current official countries take precedence over the archive');
+ // Interrupted after one verified new season, before the next detail can be read.
+ await save('data/user-links.json',[]);
+ const interrupted=spawnSync(process.execPath,['--input-type=module','-e',`
+  import timers from 'node:timers/promises';
+  import {syncBuiltinESMExports} from 'node:module';
+  timers.setTimeout=async()=>{};syncBuiltinESMExports();
+  process.argv.push('--allow-partial');
+  for(const code of [429,-352,-412,-429]){
+   let stop=false;
+   globalThis.fetch=async value=>{
+    if(stop)throw new Error('Continued after a limit');
+    const url=new URL(value),id=Number(url.searchParams.get('season_id'));
+    if(url.pathname.endsWith('.xml'))return new Response('<loc>https://www.bilibili.tv/en/media/7</loc>');
+    if(!id)return Response.json({code:0,data:{cards:[],has_next:false}});
+    if(id===7&&url.searchParams.get('s_locale')==='en_US')return Response.json({code:0,data:{season:{season_id:7,season_type_enum:1,title:'New series',limit_areas:['ID']}}});
+    stop=true;
+    return code>0?new Response('',{status:code}):Response.json({code});
+   };
+   await import('./scripts/update.mjs?limited='+code);
+   if(!stop)throw new Error('Missing simulated limit');
+  }
+ `],{cwd:temp,encoding:'utf8'});
+ assert.equal(interrupted.status,0,interrupted.stderr);
+ const partial=JSON.parse(await readFile(join(temp,'dist/catalog.json'),'utf8'));
+ assert.equal(partial.meta.indexDiscovery.refreshStatus,'partial');
+ assert(partial.items.some(x=>x.intlId===7));assert(partial.items.length>=refreshed.length);
+ assert.equal(JSON.parse(await readFile(join(temp,'data/localized-metadata.json'),'utf8'))[7],undefined);
  const workflow=await readFile(new URL('.github/workflows/refresh-edgeone.yml',root),'utf8');
  assert(/cron:\s*['"]0 7,19 \* \* \*['"]\s*\n\s*timezone:\s*Asia\/Shanghai/.test(workflow),'Preserve both Beijing-time update starts');
  assert(workflow.includes('run: npm run update'));assert(workflow.includes('makers deploy ./dist'));

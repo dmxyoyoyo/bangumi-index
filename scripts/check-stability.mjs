@@ -33,6 +33,10 @@ const resumed=await collectChinese({cache:cnCache,discovery:failed.discovery,cat
 assert.equal(resumed.discovery.refreshStatus,'updated');assert.equal(resumed.discovery.refreshWarning,null);assert(resumed.discovery.forwardNext>progress.forwardNext);assert(resumed.discovery.backfillNext>progress.backfillNext);
 const evidence=await collectEpisodeEvidence({catalog:{items:[{intlId:1,title:'旧作品'}]},chinese:cnCache,cache:{intl:{},cn:{10:{checkedAt:oldDay,mainCount:2}}},skipChinese:true,pause,request:async url=>{assert(url.startsWith('https://api.bilibili.tv/'),'No further Chinese requests after a failed Chinese stage');return {code:0,data:{sections:[]}};}});
 assert.equal(evidence.cn[10].checkedAt,oldDay);assert.equal(evidence.cn[10].mainCount,2);assert(evidence.intl[1].available);
+const prior={intl:{},cn:{10:{mainCount:8,checkedAt:oldDay}}};
+let cnReads=0;
+const blockedSections=await collectEpisodeEvidence({catalog:{items:[{intlId:1,title:'旧作品'},{intlId:2,title:'另一旧作品'}]},chinese:{...cnCache,11:{season_id:11,title:'另一旧作品'}},cache:prior,skipInternational:true,pause,request:async()=>{cnReads++;return {code:-412};}});
+assert.equal(cnReads,1);assert.deepEqual(blockedSections.cn,prior.cn);assert(blockedSections.cnWarning);
 const originalFetch=globalThis.fetch;
 try{
  for(const status of [412,429]){let count=0;globalThis.fetch=async()=>{count++;return new Response('limited',{status});};await assert.rejects(getJson('https://api.bilibili.com/test'),error=>error instanceof SourceError&&error.rateLimited);assert.equal(count,1);}
@@ -66,13 +70,13 @@ if('${stage}'==='check'&&process.env.TEST_CHECK_FAIL==='1')process.exit(1);`);
  const lastSuccess='2026-10-23T01:00:00Z',initial={meta:{lastSuccessfulRefresh:lastSuccess},items:[
   {intlId:1,cnId:278118,title:'已收录番剧'},{intlId:2,cnId:null,title:'今早发现'},{intlId:3,cnId:null,title:'继续待核实'}
  ]};
- for(const mode of ['cn','directory','intl','healthy','check-failure']){
-  await json('dist/catalog.json',initial);await writeFile(join(temp,'events.jsonl'),'');await writeFile(join(temp,'summary.md'),'');
+ for(const mode of ['cn','directory','intl','metadata','healthy','check-failure']){
+  await json('dist/catalog.json',mode==='metadata'?{...initial,meta:{...initial.meta,indexDiscovery:{refreshStatus:'partial'}}}:initial);await writeFile(join(temp,'events.jsonl'),'');await writeFile(join(temp,'summary.md'),'');
   const result=spawnSync(process.execPath,['scripts/refresh.mjs'],{cwd:temp,encoding:'utf8',env:{...process.env,TEST_CACHED:mode,TEST_CHECK_FAIL:mode==='check-failure'?'1':'0',GITHUB_STEP_SUMMARY:join(temp,'summary.md')}}),catalog=JSON.parse(await readFile(join(temp,'dist/catalog.json'),'utf8')),events=(await readFile(join(temp,'events.jsonl'),'utf8')).trim().split('\n').map(JSON.parse);
   if(mode==='check-failure'){assert.notEqual(result.status,0);assert.deepEqual(catalog,initial);assert.equal(await readFile(join(temp,'summary.md'),'utf8'),'');continue;}
   assert.equal(result.status,0,result.stderr);assert(events.some(x=>x.stage==='gamer'));assert(events.some(x=>x.stage==='check'));
-  assert.equal(events.filter(x=>x.stage==='episode-evidence').length,2);
-  assert.equal(events.find(x=>x.stage==='episode-evidence'&&x.internationalOnly).skip,false);
+  assert.equal(events.filter(x=>x.stage==='episode-evidence').length,mode==='metadata'?1:2);
+  assert.equal(events.some(x=>x.stage==='episode-evidence'&&x.internationalOnly),mode!=='metadata');
   assert.equal(events.find(x=>x.stage==='episode-evidence'&&x.chineseOnly).skip,mode==='cn');
   assert.equal(events.find(x=>x.stage==='bilibili').skip,mode==='cn');
   assert.equal(catalog.meta.refreshStatus,mode==='healthy'?'updated':'partial');
@@ -87,7 +91,7 @@ if('${stage}'==='check'&&process.env.TEST_CHECK_FAIL==='1')process.exit(1);`);
   }
   else{
    assert.equal(catalog.meta.lastSuccessfulRefresh,lastSuccess);
-   assert(catalog.meta.cachedSources.includes(mode==='intl'?'东南亚国际版分集检查':'哔哩哔哩国区目录'));assert(summary.includes('沿用上次数据'));
+   assert(catalog.meta.cachedSources.includes(mode==='metadata'?'东南亚国际版目录':mode==='intl'?'东南亚国际版分集检查':'哔哩哔哩国区目录'));assert(summary.includes('沿用上次数据'));
   }
  }
 }finally{

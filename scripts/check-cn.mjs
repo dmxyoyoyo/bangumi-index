@@ -50,7 +50,7 @@ const dubDiscovery=await collectChinese({
 assert.equal(dubDiscovery.cache[368111]?.firstEpisode,7972032,'A recently premiered dub must be found behind both numeric cursors without a user link');
 assert.equal(dubDiscovery.discovery.publicationRange,null,'The dub must be discoverable after it has already aired');
 assert(dubRequests.length<=4000,'The dub recheck stays within the normal candidate budget');
-const delayedSeasonId=381208,historicalSeasonId=283000,retryRequests=[];
+const delayedSeasonId=381208,historicalSeasonId=272000,retryRequests=[];
 const newlyListed={intlId:2471756,title:'Newly listed anime',firstSeenAt:'2026-11-26'};
 const delayedScan={
  catalog:{items:[newlyListed]},
@@ -109,13 +109,25 @@ assert(futureRequests.length===far.discovery.requested&&futureRequests.length<=4
 const nextFar=await collectChinese({...farBatch,cache:far.cache,discovery:far.discovery});
 assert.equal(nextFar.discovery.range[0],far.discovery.range[1]+1,'A distant preview must not skip the intervening seasons');
 assert.notEqual(nextFar.discovery.lookaheadOffset,far.discovery.lookaheadOffset);
-const existingSeason={title:'Existing',cnId:22,mappingStatus:{previewEpisodes:[{id:3001},{id:3000,bvid:'BV1AbCdEfGhJ'}]}};
+const airedFar=await collectChinese({...farBatch,discovery:{forwardNext:380000},
+ catalog:{items:[{intlId:73,firstSeenAt:day,title:'New anime',release:{status:'aired'}}]},
+ request:async value=>{
+  const result=await farBatch.request(value);
+  if(result.result){delete result.result.section;result.result.episodes=[{id:56790}];}
+  return result;
+ }});
+assert(!!airedFar.cache[firstFuture]&&!!airedFar.cache[secondFuture]&&airedFar.discovery.requested<=4000,'A newly listed complete season must trigger bounded neighbouring checks without a PV');
+const existingSeason={title:'Existing',cnId:22,mappingStatus:{episodeIds:[5011,5012],previewEpisodes:[{id:3001},{id:3000,bvid:'BV1AbCdEfGhJ'}]}};
 for(const q of ['ep3000','https://www.bilibili.com/bangumi/play/ep3000?from=x','BV1AbCdEfGhJ','https://www.bilibili.com/video/BV1AbCdEfGhJ/?from=x']){
  assert.deepEqual(Catalog.filter([existingSeason],{query:q}),[existingSeason]);
  assert.equal(Catalog.previewFor(existingSeason,q).id,3000,'The exact requested PV wins over a newer trailer on the same page');
 }
 assert.equal(Catalog.previewFor(existingSeason,'ss22').id,3001);
 assert.equal(Catalog.filter([existingSeason],{query:'ep300'}).length,0);
+for(const query of ['ep5011','https://www.bilibili.com/bangumi/play/ep5012?from=x']){
+ assert.deepEqual(Catalog.filter([existingSeason],{query}),[existingSeason]);
+ assert.equal(Catalog.previewFor(existingSeason,query),undefined);
+}
 const previewTime=Date.parse('2026-10-10T10:00:00+08:00'),asset='0123456789abcdef0123456789abcdef';
 const intlPreview={intlId:90,title:'New Original Anime',release:{status:'upcoming'}},previewId=370626;
 const previewScan=await collectChinese({

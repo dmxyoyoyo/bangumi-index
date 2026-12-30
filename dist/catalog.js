@@ -22,7 +22,7 @@ function filter(items,options={}){
   if(['upcoming','aired','unknown'].includes(options.status)&&item.release?.status!==options.status)return false;
   if(ss)return item.cnId===Number(ss[1])||item.mappingStatus?.code==='candidate-unavailable'&&item.mappingStatus.candidateIds?.includes(Number(ss[1]));
   if(sea)return item.intlId===Number(sea[1]);
-  if(preview)return Boolean(previewFor(item,preview));
+  if(preview)return Boolean(previewFor(item,preview))||preview.startsWith('ep')&&item.mappingStatus?.episodeIds?.includes(Number(preview.slice(2)));
   return !q||clean([item.title,item.seaTitle,item.japaneseTitle,item.originalName,item.officialTitle,Filters.searchText(item),...item.aliases||[],item.intlId,item.cnId,...(item.mappingStatus?.code==='candidate-unavailable'?item.mappingStatus.candidateIds||[]:[])].filter(Boolean).join(' ')).includes(q);
  });
  const sort=options.sort||'mapped';

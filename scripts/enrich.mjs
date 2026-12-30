@@ -12,6 +12,23 @@ const intl=await readJson('data/intl-metadata.json',await readJson('research/int
 const zh=await readJson('data/localized-metadata.json',await readJson('research/localized-metadata.json',{}));
 const cn=await readJson('data/cn-metadata.json',await readJson('research/cn-metadata.json',{}));
 // Bootstrap only missing season data. Never replace a later response or an unavailable flag.
+const episodeEvidence=await readJson('data/mapping-episodes.json',{intl:{},cn:{}});
+const recovery=await readJson('data/season-recovery.json');
+for(const seed of Object.values(recovery.cn)){
+ const id=seed.season_id,record=cn[id]??=seed;
+ if(recovery.proof[id]&&record.available!==false&&record.firstEpisode===seed.firstEpisode&&record.episodeCount===seed.episodeCount)
+  episodeEvidence.cn[id]??=recovery.proof[id];
+}
+for(const {en,zh:local,episodes} of Object.values(recovery.intl)){
+ const id=en.id;
+ if(excluded.has(id))continue;
+ const meta=intl[id]??=en;
+ zh[id]??=local;
+ episodeEvidence.intl[id]??=episodes;
+ if(meta===en&&!c.items.some(x=>x.intlId===id))
+  c.items.push({intlId:id,cnId:null,title:local.title,officialTitle:en.title,regions:en.regions,regionSource:'official',regionCheckedAt:en.checkedAt,catalogCheckedAt:en.checkedAt,firstSeenAt:en.checkedAt});
+}
+await writeJson('data/mapping-episodes.json',episodeEvidence);
 for(const seed of await readJson('data/cn-preview-seeds.json',[])){
  const record=cn[seed.season_id]??=seed;
  if(seed.alternateTitles){
@@ -34,7 +51,7 @@ for(const s of dump?.items||[]){s.aliases=s.aliases||aliases(s);for(const name o
 function strict(text){return String(text||'').normalize('NFKC').toLowerCase().replace(/\s+/g,'').replace(/[’‘]/g,"'");}
 function findSubject(item,meta,local){const expected=season(item.officialTitle)||season(item.title);for(const title of [base(item.title),base(item.officialTitle),meta?.originName,local?.originName,...(item.aliases||[])]){const found=(index.get(key(title))||index.get(key(simplify(title||'')))||[]).filter(s=>!expected||expected===1||season(s.name_cn+' '+s.name)===expected);const precise=found.filter(s=>[s.name,s.name_cn,...(s.aliases||[])].some(n=>strict(n)===strict(title)));if(precise.length===1)return precise[0];if(found.length===1)return found[0];}return null;}
 const contentOverrides=await readJson('data/content-overrides.json',{});
-const releaseOverrides=await readJson('data/release-overrides.json',{}),episodeEvidence=await readJson('data/mapping-episodes.json',{intl:{},cn:{}});
+const releaseOverrides=await readJson('data/release-overrides.json',{});
 const countries=await readJson('data/bangumi-countries.json',{}),originOverrides=await readJson('data/origin-overrides.json',{});
 const forced=await readJson('data/bangumi-matches.json',{});const selected={};let bgmCount=0,apiLookups=0;
 for(const item of c.items){const meta=intl[item.intlId],local=zh[item.intlId];let subject=(forced[item.intlId]?(saved[item.intlId]?.id===forced[item.intlId]?saved[item.intlId]:subjects.find(s=>s.id===forced[item.intlId])):saved[item.intlId])||findSubject(item,meta,local);
