@@ -1,3 +1,4 @@
+import {collectPublisher,mergePublisherSeeds,postLimit} from './sea-publisher.mjs';
 import {dub,nameKey,previewAssets} from './mapping.mjs';
 import {internationalUpcoming,normalizePremiereDate} from './release.mjs';
 import {contentQueue,contentReview,episodeIds,addedContent} from './content-recheck.mjs';
@@ -5,7 +6,7 @@ import {readJson,writeJson,getJson,getIndexPage,SourceError,today} from './share
 import {setTimeout as delay} from 'node:timers/promises';
 import {fileURLToPath} from 'node:url';
 import {resolve} from 'node:path';
-const candidateBudget=4000,forwardBatch=501,retryBatch=1200;
+const forwardBatch=501,retryBatch=1200;
 export async function collectIndexSeeds({items,metadata={},request=getJson,pause=delay}){
  const pending=items.filter(x=>!x.cnId),names=new Set(pending.flatMap(x=>[x.title,x.seaTitle,...(x.aliases||[])]).map(nameKey).filter(Boolean)),ids=new Set();
  if(!names.size)return [];
@@ -18,7 +19,8 @@ export async function collectIndexSeeds({items,metadata={},request=getJson,pause
  }if(!complete)throw new SourceError('Chinese index pagination incomplete');await pause(1200);}
  return [...ids];
 }
-export async function collectChinese({cache,discovery,catalog,metadata={},seeds=[],links={},day=today(),request=getJson,pause=delay}){
+export async function collectChinese({cache,discovery,catalog,metadata={},seeds=[],links={},day=today(),request=getJson,pause=delay,monitor=false}){
+ const candidateBudget=4000-(monitor?postLimit:0);
  const {tracked,queue}=contentQueue(catalog.items,'cnId',cache,day,item=>
   item.mappingStatus?.preview||item.release?.status==='upcoming'||cache[item.cnId]?.publish?.is_finish===0||metadata[item.intlId]?.isFinished===false);
  const contentIds=new Set(queue),changes=[];
@@ -27,6 +29,9 @@ export async function collectChinese({cache,discovery,catalog,metadata={},seeds=
  const next={...cache},age=v=>v?Math.floor((Date.parse(day)-Date.parse(v))/86400000):Infinity;
  const pendingNames=new Set(catalog.items.filter(x=>!x.cnId).flatMap(x=>[x.title,x.seaTitle,metadata[x.intlId]?.title,...(x.aliases||[])]).map(nameKey).filter(Boolean));
  const pendingIds=new Set(Object.values(cache).filter(x=>pendingNames.has(nameKey(x.title))).map(x=>x.season_id));
+ // Empty scheduled seasons can receive their first preview later the same day.
+ if(monitor)for(const s of Object.values(cache).filter(s=>s.season_id>=272000&&s.available!==false&&[1,4].includes(s.type)&&s.episodeCount===0&&s.publish?.is_started===0&&!s.previews?.length)
+  .sort((a,b)=>(a.checkedAt||'').localeCompare(b.checkedAt||'')||b.season_id-a.season_id).slice(0,24))pendingIds.add(s.season_id);
  const activeLinks=Object.entries(links).filter(([id])=>catalog.items.some(x=>x.intlId===Number(id)&&!x.cnId)).map(([,x])=>x),linkedIds=activeLinks.flatMap(x=>[x.sourceCnId,x.cnId]);
  const related=[...new Set(Object.values(cache).flatMap(x=>x.seasons||[]).map(x=>x.id).filter(x=>Number.isSafeInteger(x)&&x>0&&!cache[x]))];
  const known=Object.values(cache).map(x=>x.season_id),seedIds=seeds.map(x=>x.id).filter(x=>Number.isSafeInteger(x)&&x>0),bridge=catalog.items.filter(x=>x.cnId>=272000).map(x=>x.cnId);
@@ -82,7 +87,7 @@ export async function collectChinese({cache,discovery,catalog,metadata={},seeds=
  // Sample a different lane beyond the continuous scan, then follow a matching batch of seasons.
  // A distant hit must never advance forwardNext past the unvisited gap.
  const stride=16,offset=discovery.lookaheadOffset||0,lookahead=new Set();
- if(recentPending.some(x=>age(x.firstSeenAt)>=0&&age(x.firstSeenAt)<=7)){
+ if(monitor||recentPending.some(x=>age(x.firstSeenAt)>=0&&age(x.firstSeenAt)<=7)){
   const first=end+1+(offset-(end+1)%stride+stride)%stride;
   const limit=Math.min(750,candidateBudget-forward.length-immediate.size-256-501);
   for(let id=first;id<=end+12000&&lookahead.size<limit;id+=stride){
@@ -126,6 +131,7 @@ export async function collectChinese({cache,discovery,catalog,metadata={},seeds=
    }else if(validSeason){if(!previous)added++;
     const previews=previewAssets(s.section);
     next[id]={...previous,season_id:id,title:s.title,cover:s.cover||previous?.cover||null,areas:s.areas||[],evaluate:s.evaluate,jpTitle:s.jp_title,seasonTitle:s.season_title,publish:s.publish,firstEpisode:s.episodes?.[0]?.id||null,firstEpisodePublishedAt:s.episodes?.[0]?.pub_time?Number(s.episodes[0].pub_time)*1000:null,type:s.type,episodeCount:s.episodes?.length||0,episodeTitles:s.episodes?.slice(0,3).map(x=>x.long_title),total:s.total,seasons:s.seasons?.map(x=>({id:x.season_id,title:x.season_title})),available:true,code:0,checkedAt:day,richCheckedAt:day};
+    if(monitor&&!trackedId&&s.episodes?.[0]?.bvid)next[id].firstBvid=s.episodes[0].bvid;
     if(previews.length)next[id].previews=previews;else delete next[id].previews;
     if(Array.isArray(s.episodes)){
      next[id].mainEpisodeIds=episodeIds(s.episodes);
@@ -133,7 +139,7 @@ export async function collectChinese({cache,discovery,catalog,metadata={},seeds=
      const change=addedContent(previous,next[id]);
      if(trackedId&&(change.episodes||change.previews))changes.push({id,...change});
     }
-    if(lookahead.has(id)&&[1,4].includes(s.type)&&(previews.length||s.episodes?.length)&&pendingNames.has(nameKey(s.title))){
+    if(lookahead.has(id)&&[1,4].includes(s.type)&&(previews.length||s.episodes?.length)&&(monitor||pendingNames.has(nameKey(s.title)))){
      for(let distance=1;distance<=128;distance++)for(const neighbour of [id-distance,id+distance]){
       if(ids.length>=candidateBudget||seen.has(neighbour)||next[neighbour]?.available)continue;
       seen.add(neighbour);ids.push(neighbour);neighboursChecked++;
@@ -163,7 +169,13 @@ export async function collectChinese({cache,discovery,catalog,metadata={},seeds=
  }
 }
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){
- const result=await collectChinese({cache:await readJson('data/cn-metadata.json',{}),discovery:await readJson('data/cn-discovery.json',{}),catalog:await readJson('dist/catalog.json'),metadata:await readJson('data/intl-metadata.json',{}),seeds:await readJson('data/user-links.json',[]),links:await readJson('data/linked-candidates.json',{})});
+ const cache=await readJson('data/cn-metadata.json',{}),catalog=await readJson('dist/catalog.json');
+ mergePublisherSeeds(cache,await readJson('data/sea-publisher-seeds.json'));
+ const result=await collectChinese({cache,monitor:true,discovery:await readJson('data/cn-discovery.json',{}),catalog,metadata:await readJson('data/intl-metadata.json',{}),seeds:await readJson('data/user-links.json',[]),links:await readJson('data/linked-candidates.json',{})});
+ if(result.discovery.refreshStatus==='updated'){
+  result.discovery.publisher=await collectPublisher({cache:result.cache,known:new Set(catalog.items.map(x=>x.cnId))});
+  console.log(JSON.stringify({phase:'sea-publisher',...result.discovery.publisher}));
+ }else delete result.discovery.publisher;
  await writeJson('data/cn-metadata.json',result.cache);await writeJson('data/cn-discovery.json',result.discovery);
  console.log(JSON.stringify({phase:'chinese-candidates-complete',added:result.discovery.added,validCandidates:result.discovery.validCandidates,range:result.discovery.range,publicationRange:result.discovery.publicationRange,dubRanges:result.discovery.dubRanges,recentRecheck:result.discovery.recentRecheck,recentRecheckChecked:result.discovery.recentRecheckChecked,backfillRange:result.discovery.backfillRange}));
 }

@@ -1,4 +1,5 @@
 import OpenCC from 'opencc-js';
+import {mergePublisherSeeds} from './sea-publisher.mjs';
 import SeaFilters from '../dist/sea-filters.js';
 import {classifyOrigin} from './origin.mjs';
 import {classifyRelease,normalizePremiereDate,internationalUpcoming} from './release.mjs';
@@ -19,6 +20,7 @@ for(const seed of Object.values(recovery.cn)){
  if(recovery.proof[id]&&record.available!==false&&record.firstEpisode===seed.firstEpisode&&record.episodeCount===seed.episodeCount)
   episodeEvidence.cn[id]??=recovery.proof[id];
 }
+mergePublisherSeeds(cn,await readJson('data/sea-publisher-seeds.json'));
 for(const {en,zh:local,episodes} of Object.values(recovery.intl)){
  const id=en.id;
  if(excluded.has(id))continue;
@@ -54,7 +56,7 @@ const contentOverrides=await readJson('data/content-overrides.json',{});
 const releaseOverrides=await readJson('data/release-overrides.json',{});
 const countries=await readJson('data/bangumi-countries.json',{}),originOverrides=await readJson('data/origin-overrides.json',{});
 const forced=await readJson('data/bangumi-matches.json',{});const selected={};let bgmCount=0,apiLookups=0;
-for(const item of c.items){const meta=intl[item.intlId],local=zh[item.intlId];let subject=(forced[item.intlId]?(saved[item.intlId]?.id===forced[item.intlId]?saved[item.intlId]:subjects.find(s=>s.id===forced[item.intlId])):saved[item.intlId])||findSubject(item,meta,local);
+for(const item of c.items){if(item.publisherOnly)continue;const meta=intl[item.intlId],local=zh[item.intlId];let subject=(forced[item.intlId]?(saved[item.intlId]?.id===forced[item.intlId]?saved[item.intlId]:subjects.find(s=>s.id===forced[item.intlId])):saved[item.intlId])||findSubject(item,meta,local);
  if(!subject&&!process.argv.includes('--offline')&&(!meta?.originName||!/[\p{Script=Han}]/u.test(item.title)||item.release?.status==='unknown'&&/[\u3040-\u30ff]/.test(meta?.originName||''))){
   const keyword=meta?.originName||base(item.title);if(keyword){const response=await getJson('https://api.bgm.tv/v0/search/subjects?limit=5',{method:'POST',headers:{'User-Agent':'SEA-Bangumi-Index/1.0 (https://sea-bangumi-index.qmqy.chatgpt.site)','Content-Type':'application/json'},body:JSON.stringify({keyword,sort:'match',filter:{type:[2]}})});apiLookups++;const found=(response.data||[]).filter(s=>[s.name,s.name_cn].some(x=>key(x)===key(keyword)));if(found.length===1){const detail=await getJson('https://api.bgm.tv/v0/subjects/'+found[0].id,{headers:{'User-Agent':'SEA-Bangumi-Index/1.0 (https://sea-bangumi-index.qmqy.chatgpt.site)'}});subject={id:detail.id,name:detail.name,name_cn:detail.name_cn,date:detail.date,aliases:(detail.infobox||[]).filter(x=>x.key==='别名').flatMap(x=>Array.isArray(x.value)?x.value.map(v=>v.v):[x.value])};}await delay(1000);}
  }

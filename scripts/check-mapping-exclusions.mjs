@@ -7,7 +7,7 @@ import {candidatesFor,verifiedOriginalMapping} from './mapping.mjs';
 const root=new URL('../',import.meta.url),temp=await mkdtemp(join(tmpdir(),'bangumi-mapping-exclusions-'));
 try{
  for(const name of ['scripts','dist','data'])await mkdir(join(temp,name));
- for(const path of ['scripts/diagnose.mjs','scripts/mapping.mjs','scripts/content-recheck.mjs','scripts/shared.mjs','scripts/release.mjs','scripts/update.mjs','dist/catalog.js','dist/sea-filters.js'])await copyFile(new URL(path,root),join(temp,path));
+ for(const path of ['scripts/diagnose.mjs','scripts/sea-publisher.mjs','scripts/mapping.mjs','scripts/content-recheck.mjs','scripts/shared.mjs','scripts/release.mjs','scripts/update.mjs','dist/catalog.js','dist/sea-filters.js'])await copyFile(new URL(path,root),join(temp,path));
  const save=(path,value)=>writeFile(join(temp,path),JSON.stringify(value));
  const synopsis='Two companions explore an ancient city together, seeking its lost maps and the truth behind a forgotten promise.';
  const candidate={season_id:10,title:'示例动画',type:4,available:true,areas:[{id:1,name:'中国大陆'}],evaluate:synopsis};
@@ -76,6 +76,16 @@ try{
  await save('data/cn-metadata.json',{33:pvPage,34:aired});
  const matchedPv=await run();
  assert.equal(matchedPv.cnId,33);assert.equal(matchedPv.mappingStatus.preview,true);assert.match(matchedPv.mappingEvidence.method,/PV cover asset/);
+ // A previously unknown international season must replace its provisional uploader row, without a duplicate.
+ const publisherPage={...pvPage,seaUpload:{mid:2108362413,bvid:'BV1abcdefghj',epId:123456,verifiedAt:'2026-12-30'}};
+ await save('data/cn-metadata.json',{33:publisherPage});
+ await save('dist/catalog.json',{meta:{},items:[]});
+ const provisional=await run();
+ assert.equal(provisional.cnId,33);assert.equal(provisional.intlId,null);
+ await save('dist/catalog.json',{meta:{},items:[provisional,previewItem]});
+ const merged=await run();
+ assert.equal(merged.intlId,1);assert.equal(merged.cnId,33);
+ assert.equal(JSON.parse(await readFile(join(temp,'dist/catalog.json'),'utf8')).items.length,1);
  const alternatePage={...preview,season_id:40,type:4,title:metadata.title};
  await save('dist/catalog.json',{meta:{},items:[{...item,cnId:null,release:previewItem.release}]});
  await save('data/cn-metadata.json',{10:candidate,40:alternatePage});

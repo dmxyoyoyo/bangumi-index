@@ -66,6 +66,7 @@ assert.equal(classifyOrigin({}).category,'other');
 await import('./check-sea-filters.mjs');
 await import('./check-gamer-filters.mjs');
 await import('./check-cn.mjs');
+await import('./check-sea-publisher.mjs');
 await import('./check-mapping-exclusions.mjs');
 await import('./check-update-failure.mjs');
 await import('./check-stability.mjs');

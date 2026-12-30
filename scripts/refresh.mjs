@@ -52,6 +52,8 @@ if(!offline){
   summary+='- 哔哩哔哩国区目录（'+domestic.records+' 条）'+(domestic.refreshStatus==='cached'?'沿用上次数据':'已同步')+'，最近成功日期 '+domestic.lastSuccessfulRefresh.slice(0,10)+'\n';
   summary+='- 巴哈姆特动画疯（'+gamer.records+' 条）已同步，最近成功日期 '+new Date(gamer.lastSuccessfulRefresh).toLocaleDateString('sv-SE',{timeZone:'Asia/Shanghai'})+'\n';
   summary+='- Bilibili 东南亚目录'+(skipInternational?'部分沿用上次数据':'已同步')+'，国区季号'+(skipChinese?'沿用上次数据':'已检查')+'，国际版分集'+(skipInternational||episodeEvidence.intlContentReview?.warning?'部分沿用上次数据':'已检查')+'。\n';
+  const publisher=cnDiscovery.publisher;
+  if(publisher)summary+='- 东南亚投稿账号 2108362413：'+(publisher.listed===null?'未读取到投稿列表':'读取最近 '+publisher.listed+' 条投稿')+'，检查 '+publisher.checked+' 个视频，核实 '+publisher.added+' 条。'+(publisher.warning?publisher.warning+'，下次更新继续检查。':'')+'\n';
   const summaryTitle=value=>value?.replace(/\s+/g,' ').replace(/[\\[\]<>]/g,'\\$&')||'番剧';
   const matched=c.items.filter(item=>item.intlId&&item.cnId&&previousMappings.get(item.intlId)!==item.cnId);
   const pending=c.items.filter(item=>item.intlId&&!item.cnId).sort((a,b)=>
@@ -61,6 +63,9 @@ if(!offline){
   if(!skipChinese)summary+='本轮复查 '+(cnDiscovery.recentRecheckChecked||0)+' 个近期未返回的季号。\n\n';
   summary+='本轮新确认或修正 '+matched.length+' 条，待匹配 '+pending.length+' 条。\n';
   for(const item of matched.slice(0,20))summary+='- '+summaryTitle(item.title)+' → ss'+item.cnId+'\n';
+  const waitingIntl=c.items.filter(item=>item.publisherOnly);
+  if(waitingIntl.length)summary+='\n已核实国区季页，待补国际版 ID 的作品共 '+waitingIntl.length+' 部。\n';
+  for(const item of waitingIntl.slice(-20))summary+='- '+summaryTitle(item.title)+'（ss'+item.cnId+'）\n';
   if(matched.length>20)summary+='- 另有 '+(matched.length-20)+' 条已更新至目录。\n';
   if(pending.length)summary+='\n仍待匹配的国际版条目（显示最近 '+Math.min(20,pending.length)+' 条）\n\n';
   for(const item of pending.slice(0,20))summary+='- '+summaryTitle(item.title)+'（'+item.intlId+'）\n';

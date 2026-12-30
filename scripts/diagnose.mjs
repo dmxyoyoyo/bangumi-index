@@ -1,8 +1,10 @@
+import {publisherRows} from './sea-publisher.mjs';
 import {readJson,saveCatalog,today} from './shared.mjs';import {candidatesFor,selectMapping,editionVersion,matchesReleaseDate,nameKey,verifiedOriginalMapping,matchesEpisodes,unavailableAssociatedCandidate,isPreviewPage,matchesPreviews,clearRejectedMappings} from './mapping.mjs';import {internationalUpcoming,normalizePremiereDate} from './release.mjs';import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url),Catalog=require('../dist/catalog.js');const c=await readJson('dist/catalog.json'),en=await readJson('data/intl-metadata.json',{}),zh=await readJson('data/localized-metadata.json',{}),cn=Object.values(await readJson('data/cn-metadata.json',{})),day=today();
 const episodes=await readJson('data/mapping-episodes.json',{intl:{},cn:{}}),verifications=await readJson('data/mapping-verifications.json',{}),links=await readJson('data/linked-candidates.json',{});
 const exclusions=await readJson('data/mapping-exclusions.json'),excludedIds=item=>exclusions[item.intlId]?.cnIds||[];
 const cnById=new Map(cn.map(candidate=>[candidate.season_id,candidate]));
+c.items=c.items.filter(x=>!x.publisherOnly);
 clearRejectedMappings(c.items,exclusions);
  for(const candidate of cn)candidate.episodeEvidence=episodes.cn[candidate.season_id];
  const metadata=id=>({...en[id],episodeEvidence:episodes.intl[id]});
@@ -45,8 +47,10 @@ for(const [id,items]of selected){
  const method=samePreview(item,candidate)?'Official title and synopsis with matching PV cover asset and publication time':'Official title with complete synopsis or matching episode count and exact publication time; ambiguous editions checked using episode sections, season/SP labels and platform dates';
  item.mappingEvidence={method,checkedAt:day,checkedCandidateCount:cn.length,cnApi:'https://api.bilibili.com/pgc/view/web/season?season_id='+id,intlApi:'https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id='+item.intlId};
 }
+const blocked=new Set([...used.keys(),...Object.values(exclusions).flatMap(x=>x.cnIds)]);
+c.items.push(...publisherRows(cn,blocked,day));
 for(const item of c.items){const candidates=matches.get(item.intlId)||[],officialNames=[en[item.intlId]?.title,zh[item.intlId]?.title,item.seaTitle].map(nameKey).filter(Boolean),sameName=!item.cnId?cn.filter(x=>x.available!==false&&!excludedIds(item).includes(x.season_id)&&officialNames.includes(nameKey(x.title))):[];const associated=unavailableAssociatedCandidate(links[item.intlId],cn),preview=isPreviewPage(cnById.get(item.cnId));let code,reason;
- if(item.cnId){code='confirmed';reason=preview?'国区待播页已核实，正片尚未开播':'官方元数据已匹配；实际播放权限另行确认';}
+ if(item.cnId){code='confirmed';reason=item.publisherOnly?'已核对投稿账号、视频和国区季页，国际版 ID 及授权地区待核实':preview?'国区待播页已核实，正片尚未开播':'官方元数据已匹配；实际播放权限另行确认';}
  else if(excludedIds(item).length){code='domestic-edition';reason=excludedIds(item).map(id=>'ss'+id).join('、')+' 已排除：'+exclusions[item.intlId].reason+'东南亚对应 ID 仍待核实，将继续检查其他候选。'+(candidates.length?'另有标题与简介匹配的候选，但尚缺两端正片结构与发布时间等版本证据，不自动确认为东南亚片源。':'');}
  else if(awaitingEdition.has(item.intlId)){code='not-found';reason='标题和简介相符，但分集、首集发布时间、封面或预告信息不足以确认东南亚版本，将继续核查。';}
  else if(item.release.status==='upcoming'){code='upcoming';reason=(item.release.confirmed?'官方页面标为未开播':'公开计划播出日期在未来，平台当前开播状态仍待核实')+'；当前未找到唯一中国版对应项，将继续检查。';}
@@ -60,7 +64,7 @@ for(const item of c.items){const candidates=matches.get(item.intlId)||[],officia
  const episodesOnPage=cnById.get(item.cnId)?.mainEpisodeIds;
  if(episodesOnPage?.length)item.mappingStatus.episodeIds=episodesOnPage;
  // A sequel trailer may be attached to an existing season with full episodes.
- const pvs=(cnById.get(item.cnId)?.previews||[]).filter(p=>p.id&&matchesPreviews([p],episodes.intl[item.intlId]?.previews)).sort((a,b)=>b.publishedAt-a.publishedAt);
+ const pvs=(cnById.get(item.cnId)?.previews||[]).filter(p=>p.id&&(item.publisherOnly||matchesPreviews([p],episodes.intl[item.intlId]?.previews))).sort((a,b)=>b.publishedAt-a.publishedAt);
  if(pvs.length)item.mappingStatus.previewEpisodes=pvs.map(({id,bvid})=>bvid?{id,bvid}:{id});
  if(excludedIds(item).length)item.mappingStatus.excludedCnIds=excludedIds(item);
 }
