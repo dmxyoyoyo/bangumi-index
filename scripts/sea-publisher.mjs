@@ -1,6 +1,6 @@
 import {setTimeout as delay} from 'node:timers/promises';
 import {getJson,SourceError,today} from './shared.mjs';
-import {previewAssets,isPreviewPage} from './mapping.mjs';
+import {previewAssets,isPreviewPage,nameKey,synopsisKey,coverAsset,matchesReleaseDate,editionVersion} from './mapping.mjs';
 import {episodeIds} from './content-recheck.mjs';
 import {normalizePremiereDate,classifyRelease} from './release.mjs';
 import SeaFilters from '../dist/sea-filters.js';
@@ -19,8 +19,13 @@ export function mergePublisherSeeds(cache,seeds){
 // A space entry is only a lead. Check the uploader, redirect and the exact episode on the season.
 export async function collectPublisher({cache,known,day=today(),request=getJson,pause=delay}){
  const report={checked:0,added:0,listed:null},updated=new Set(),seen=new Set(Object.values(cache).map(s=>s.seaUpload?.bvid).filter(Boolean));
+ let stage,code;
  async function fetchPublic(url){
+  stage=url.startsWith('x/space/')?'投稿列表':url.startsWith('pgc/')?'季页':'视频详情';
+  code=null;
   const j=await request('https://api.bilibili.com/'+url);
+  if(Number.isInteger(j?.code)&&j.code!==0)code=j.code;
+  if(code===-101)throw new SourceError('未登录');
   if([-352,-412,-429].includes(j?.code))throw new SourceError('投稿接口暂时受限',{rateLimited:true});
   await pause(1500);
   return j?.code===0?j:null;
@@ -67,9 +72,31 @@ export async function collectPublisher({cache,known,day=today(),request=getJson,
   for(const row of rows.slice(0,postLimit))if(Number(row.mid)===mid)await verify(row.bvid);
  }catch(error){
   if(!(error instanceof SourceError))throw error;
-  report.warning=error.rateLimited?'投稿接口受限':'投稿检查未完成';
+  const status=code?'code '+code:error.message.match(/\bHTTP \d{3}\b/)?.[0];
+  report.warning=stage+(error.rateLimited?'受限':code===-101?'提示未登录':'检查未完成')+(status?'（'+status+'）':'');
  }
  return report;
+}
+
+// A publisher PV can precede the international listing, which sometimes adds a subtitle.
+export function publisherPreviewMatches(official,candidate,release){
+ const upload=candidate.seaUpload,evidence=official.episodeEvidence;
+ if(upload?.mid!==mid||!validBV(upload.bvid)||!Number.isSafeInteger(upload.epId)||upload.epId<=0||candidate.available===false||official.available===false||
+    !evidence?.available||!Number.isInteger(evidence.mainCount)||evidence.mainCount!==candidate.episodeCount||
+    ![1,4].includes(candidate.type)||Number(official.type)!==candidate.type||!matchesReleaseDate(candidate,release))return false;
+ const poster=coverAsset(official.cover),description=synopsisKey(official.description);
+ if(!poster||poster!==coverAsset(candidate.cover)||description.length<25||description!==synopsisKey(candidate.evaluate))return false;
+ const label=candidate.seasons?.find(s=>s.id===candidate.season_id)?.title||'';
+ const [a,b]=[official.title,candidate.title].map(t=>String(t||'').normalize('NFKC'));
+ if(!a||!b||SeaFilters.classify({title:a}).dub!==SeaFilters.classify({title:b+' '+label}).dub)return false;
+ const version=editionVersion({title:a}),other=editionVersion({title:b+' '+label});
+ if(version?.special!==other?.special||(version?.season||1)!==(other?.season||1)||/drama|真人|电视剧/i.test(label))return false;
+ if(nameKey(a)!==nameKey(b)){
+  const [short,long]=a.length<b.length?[a,b]:[b,a],colon=long.indexOf(':');
+  if(colon<=0||nameKey(short)!==nameKey(long.slice(0,colon))||
+     /\b(?:s\d+|season|part|special|sp|ova|movie|dub(?:bed)?|ii+|iv|\d+)\b|第.+[季期]|剧场版|特别篇|配音/i.test(long.slice(colon+1)))return false;
+ }
+ return candidate.previews?.some(p=>p.id===upload.epId&&p.bvid===upload.bvid&&p.asset&&evidence.previews?.some(q=>q.asset===p.asset))||false;
 }
 
 // Rebuild these rows after normal matching so the verified international record takes over automatically.

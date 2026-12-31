@@ -86,6 +86,45 @@ try{
  const merged=await run();
  assert.equal(merged.intlId,1);assert.equal(merged.cnId,33);
  assert.equal(JSON.parse(await readFile(join(temp,'dist/catalog.json'),'utf8')).items.length,1);
+ // A later international listing can add a subtitle and schedule the very same PV at a different hour.
+ const poster='https://example.org/'+'b'.repeat(32)+'.jpg',upload=publisherPage.seaUpload;
+ const trailer={...pv,id:upload.epId,bvid:upload.bvid,publishedAt:pv.publishedAt+6*3600_000};
+ const shortPage={...publisherPage,title:'Example Anime',cover:poster,publish:preview.publish,previews:[trailer]};
+ const fullTitle='Example Anime: A New Adventure';
+ const full={...metadata,title:fullTitle,type:1,cover:poster,indexShow:'Coming Soon',airDate:'Dec 17, 2026'};
+ const fresh={...previewItem,seaTitle:fullTitle};
+ const cachedPV={available:true,mainCount:0,previews:[pv]};
+ await save('data/mapping-episodes.json',{intl:{1:cachedPV,2:cachedPV},cn:{}});
+ await save('data/intl-metadata.json',{1:full,2:full});
+ await save('data/cn-metadata.json',{33:shortPage});
+ await save('dist/catalog.json',{meta:{},items:[provisional,fresh]});
+ const combined=await run();
+ assert.equal(combined.cnId,33,'The verified uploader PV must survive a subtitle and a scheduling difference');
+ assert.equal(combined.intlId,1);
+ assert.deepEqual(combined.regions,['TH']);
+ assert.deepEqual(combined.mappingStatus.previewEpisodes,[{id:upload.epId,bvid:upload.bvid}]);
+ assert.deepEqual((await run()).mappingStatus.previewEpisodes,combined.mappingStatus.previewEpisodes);
+ assert.equal(JSON.parse(await readFile(join(temp,'dist/catalog.json'),'utf8')).items.length,1);
+ // Missing timestamps only affect lookup within an established pair, not the strict time-based matcher.
+ const undated={...trailer,publishedAt:null};
+ await save('data/cn-metadata.json',{33:{...shortPage,seaUpload:null,previews:[undated]}});
+ assert.deepEqual((await run()).mappingStatus.previewEpisodes,combined.mappingStatus.previewEpisodes);
+ await save('data/cn-metadata.json',{33:{...shortPage,previews:[undated]},34:{...shortPage,season_id:34,seaUpload:null}});
+ assert.equal((await run()).mappingStatus.previewEpisodes,undefined,'Do not use shared PV art across seasons without a timestamp');
+ for(const change of [{title:'Example Anime (Thai Dub)'},{title:'Example Anime: Season 2'},{seasons:[{id:33,title:'S2'}]},{title:'Example Anime: Special'},{evaluate:'Different synopsis'},{cover:null},{publish:{pub_time:'2026-12-24'}},{seaUpload:{...upload,mid:5}},{previews:[{...trailer,bvid:'BV1AAAAAAAAA'}]},{previews:[{...trailer,asset:'c'.repeat(32)}]}]){
+  await save('dist/catalog.json',{meta:{},items:[fresh]});
+  await save('data/cn-metadata.json',{33:{...shortPage,...change}});
+  assert.equal((await run()).cnId,null,'Conflicting or incomplete edition evidence must stay unresolved');
+ }
+ await save('data/cn-metadata.json',{33:shortPage,34:{...shortPage,season_id:34}});
+ assert.equal((await run()).cnId,null,'Two seasons cannot claim a single international listing');
+ await save('data/cn-metadata.json',{33:shortPage});
+ await save('dist/catalog.json',{meta:{},items:[fresh,{...fresh,intlId:2}]});
+ assert.equal((await run()).cnId,null,'Two international listings cannot claim the same season');
+ await save('data/mapping-exclusions.json',{1:{cnIds:[33],reason:'已排除的版本'}});
+ await save('dist/catalog.json',{meta:{},items:[fresh]});
+ assert.equal((await run()).cnId,null);
+ await save('data/mapping-episodes.json',{intl:{1:cachedPV},cn:{}});
  const alternatePage={...preview,season_id:40,type:4,title:metadata.title};
  await save('dist/catalog.json',{meta:{},items:[{...item,cnId:null,release:previewItem.release}]});
  await save('data/cn-metadata.json',{10:candidate,40:alternatePage});

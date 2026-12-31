@@ -1,4 +1,4 @@
-import {publisherRows} from './sea-publisher.mjs';
+import {publisherRows,publisherPreviewMatches} from './sea-publisher.mjs';
 import {readJson,saveCatalog,today} from './shared.mjs';import {candidatesFor,selectMapping,editionVersion,matchesReleaseDate,nameKey,verifiedOriginalMapping,matchesEpisodes,unavailableAssociatedCandidate,isPreviewPage,matchesPreviews,clearRejectedMappings} from './mapping.mjs';import {internationalUpcoming,normalizePremiereDate} from './release.mjs';import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url),Catalog=require('../dist/catalog.js');const c=await readJson('dist/catalog.json'),en=await readJson('data/intl-metadata.json',{}),zh=await readJson('data/localized-metadata.json',{}),cn=Object.values(await readJson('data/cn-metadata.json',{})),day=today();
 const episodes=await readJson('data/mapping-episodes.json',{intl:{},cn:{}}),verifications=await readJson('data/mapping-verifications.json',{}),links=await readJson('data/linked-candidates.json',{});
@@ -11,7 +11,12 @@ clearRejectedMappings(c.items,exclusions);
 const platformRelease=item=>normalizePremiereDate(en[item.intlId]?.airDate)?{source:'B站国际版',date:en[item.intlId].airDate}:item.release;
 const samePreview=(item,candidate)=>isPreviewPage(candidate)&&matchesPreviews(candidate.previews,episodes.intl[item.intlId]?.previews);
 const matches=new Map(),selected=new Map(),used=new Map(c.items.filter(x=>x.cnId).map(x=>[x.cnId,x.intlId]));let added=0;
-const awaitingEdition=new Set();
+const awaitingEdition=new Set(),publisherMatches=new Set(),publisherPages=cn.filter(x=>x.seaUpload&&x.previews?.length);
+const excludedSeasons=new Set(Object.values(exclusions).flatMap(x=>x.cnIds));
+const pvOwner=new Map();
+for(const {season_id,previews}of cn)for(const {asset}of previews||[]){
+ if(asset)pvOwner.set(asset,!pvOwner.has(asset)||pvOwner.get(asset)===season_id?season_id:null);
+}
 for(const item of c.items){const verification=verifications[item.intlId],candidate=verification&&cnById.get(verification.cnId);if(!item.cnId&&!used.has(verification?.cnId)&&verification?.edition==='international'&&verifiedOriginalMapping(item,en[item.intlId],candidate,verification,excludedIds(item))){
  item.cnId=candidate.season_id;used.set(item.cnId,item.intlId);added++;item.mappingEvidence={method:verification.reason,checkedAt:day,verifiedAt:verification.checkedAt,cnApi:'https://api.bilibili.com/pgc/view/web/season?season_id='+item.cnId,intlApi:'https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id='+item.intlId};
 }}
@@ -34,20 +39,30 @@ for(const item of c.items){
  });
  if(candidates.length&&!verified.length)awaitingEdition.add(item.intlId);
  const previews=verified.filter(candidateHasPreview);
- const chosen=previews.length===1?previews[0]:previews.length?null:selectMapping(verified,release,editionVersion(item,en[item.intlId]),official.episodeEvidence);
+ let chosen=previews.length===1?previews[0]:previews.length?null:selectMapping(verified,release,editionVersion(item,en[item.intlId]),official.episodeEvidence);
+ if(!verified.length){
+  const alternative=publisherPages.filter(x=>!excludedSeasons.has(x.season_id)&&publisherPreviewMatches(official,x,release));
+  if(alternative.length>1)matches.set(item.intlId,alternative);
+  if(alternative.length===1){chosen=alternative[0];publisherMatches.add(item.intlId);}
+ }
  if(chosen){const list=selected.get(chosen.season_id)||[];list.push(item);selected.set(chosen.season_id,list);}
 }
 for(const [id,items]of selected){
- if(used.has(id))continue;
+ if(used.has(id)||items.length>1&&items.some(x=>publisherMatches.has(x.intlId)))continue;
  const candidate=cnById.get(id),previews=items.filter(item=>samePreview(item,candidate));
  const sameEpisodes=items.filter(item=>matchesEpisodes(candidate.episodeEvidence,episodes.intl[item.intlId])),dated=items.filter(item=>matchesReleaseDate(candidate,platformRelease(item)));
  const item=items.length===1?items[0]:previews.length===1?previews[0]:previews.length>1?null:sameEpisodes.length===1?sameEpisodes[0]:dated.length===1?dated[0]:null;
  if(!item)continue;
  item.cnId=id;used.set(id,item.intlId);added++;
- const method=samePreview(item,candidate)?'Official title and synopsis with matching PV cover asset and publication time':'Official title with complete synopsis or matching episode count and exact publication time; ambiguous editions checked using episode sections, season/SP labels and platform dates';
- item.mappingEvidence={method,checkedAt:day,checkedCandidateCount:cn.length,cnApi:'https://api.bilibili.com/pgc/view/web/season?season_id='+id,intlApi:'https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id='+item.intlId};
+ const viaPublisher=publisherMatches.has(item.intlId);
+ if(viaPublisher){
+  item.aliases=[...new Set([...(item.aliases||[]),candidate.title,candidate.seaUpload.title,candidate.seaUpload.original].filter(Boolean))];
+  if(candidate.seaUpload.verifiedAt<item.firstSeenAt)item.firstSeenAt=candidate.seaUpload.verifiedAt;
+ }
+ const method=viaPublisher?'Verified publisher EP/BV, official title with optional subtitle, synopsis, series cover, premiere date and PV cover asset':samePreview(item,candidate)?'Official title and synopsis with matching PV cover asset and publication time':'Official title with complete synopsis or matching episode count and exact publication time; ambiguous editions checked using episode sections, season/SP labels and platform dates';
+ item.mappingEvidence={method,...(viaPublisher?{publisherId:candidate.seaUpload.mid,epId:candidate.seaUpload.epId,bvid:candidate.seaUpload.bvid}:{}),checkedAt:day,checkedCandidateCount:cn.length,cnApi:'https://api.bilibili.com/pgc/view/web/season?season_id='+id,intlApi:'https://api.bilibili.tv/intl/gateway/web/v2/ogv/play/season_info?season_id='+item.intlId};
 }
-const blocked=new Set([...used.keys(),...Object.values(exclusions).flatMap(x=>x.cnIds)]);
+const blocked=new Set([...used.keys(),...excludedSeasons]);
 c.items.push(...publisherRows(cn,blocked,day));
 for(const item of c.items){const candidates=matches.get(item.intlId)||[],officialNames=[en[item.intlId]?.title,zh[item.intlId]?.title,item.seaTitle].map(nameKey).filter(Boolean),sameName=!item.cnId?cn.filter(x=>x.available!==false&&!excludedIds(item).includes(x.season_id)&&officialNames.includes(nameKey(x.title))):[];const associated=unavailableAssociatedCandidate(links[item.intlId],cn),preview=isPreviewPage(cnById.get(item.cnId));let code,reason;
  if(item.cnId){code='confirmed';reason=item.publisherOnly?'已核对投稿账号、视频和国区季页，国际版 ID 及授权地区待核实':preview?'国区待播页已核实，正片尚未开播':'官方元数据已匹配；实际播放权限另行确认';}
@@ -63,8 +78,10 @@ for(const item of c.items){const candidates=matches.get(item.intlId)||[],officia
  if(preview)item.mappingStatus.preview=true;
  const episodesOnPage=cnById.get(item.cnId)?.mainEpisodeIds;
  if(episodesOnPage?.length)item.mappingStatus.episodeIds=episodesOnPage;
- // A sequel trailer may be attached to an existing season with full episodes.
- const pvs=(cnById.get(item.cnId)?.previews||[]).filter(p=>p.id&&(item.publisherOnly||matchesPreviews([p],episodes.intl[item.intlId]?.previews))).sort((a,b)=>b.publishedAt-a.publishedAt);
+ // Once the seasons are paired, an EP/BV with shared PV artwork is searchable even if its timestamps differ.
+ const intlPvs=episodes.intl[item.intlId]?.previews;
+ const pvs=(cnById.get(item.cnId)?.previews||[]).filter(p=>p.id&&(item.publisherOnly||matchesPreviews([p],intlPvs)||
+  p.bvid&&pvOwner.get(p.asset)===item.cnId&&intlPvs?.some(q=>q.asset===p.asset))).sort((a,b)=>b.publishedAt-a.publishedAt);
  if(pvs.length)item.mappingStatus.previewEpisodes=pvs.map(({id,bvid})=>bvid?{id,bvid}:{id});
  if(excludedIds(item).length)item.mappingStatus.excludedCnIds=excludedIds(item);
 }
