@@ -1,10 +1,10 @@
 {
   "meta": {
     "checkedAt": "2026-12-31",
-    "checked": 60,
+    "checked": 2,
     "partial": true,
     "rateLimited": false,
-    "pending": 36
+    "pending": 35
   },
   "checks": {
     "ep:279699": {
@@ -3398,7 +3398,7 @@
       "seasonId": 391664
     },
     "ss:396371": {
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-31",
       "status": "verified",
       "seasonId": 396371
     },
@@ -3436,6 +3436,11 @@
       "checkedAt": "2026-12-31",
       "status": "verified",
       "seasonId": 383563
+    },
+    "ss:386637": {
+      "checkedAt": "2026-12-31",
+      "status": "verified",
+      "seasonId": 386637
     }
   },
   "items": [
@@ -17261,7 +17266,7 @@
       "indexShow": "已完结, 全2话",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=396371",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-31",
       "verification": "official-simple-season",
       "episodeIds": [],
       "seasons": [
@@ -17758,6 +17763,78 @@
       "indexShow": "连载中",
       "historical": true,
       "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=383563",
+      "checkedAt": "2026-12-31",
+      "verification": "official-simple-season",
+      "episodeIds": [],
+      "seasons": [
+        {
+          "id": 107767,
+          "title": "第一季"
+        },
+        {
+          "id": 107766,
+          "title": "第一季 中文配音"
+        },
+        {
+          "id": 107770,
+          "title": "第二季"
+        },
+        {
+          "id": 107768,
+          "title": "第二季 中文配音"
+        },
+        {
+          "id": 107775,
+          "title": "第三季"
+        },
+        {
+          "id": 107774,
+          "title": "第三季 中文配音"
+        },
+        {
+          "id": 107777,
+          "title": "第四季"
+        },
+        {
+          "id": 107778,
+          "title": "第四季 中文配音"
+        },
+        {
+          "id": 107779,
+          "title": "第五季"
+        },
+        {
+          "id": 107780,
+          "title": "第五季 中文配音"
+        },
+        {
+          "id": 383563,
+          "title": "和我一起找找看"
+        },
+        {
+          "id": 386637,
+          "title": "和我一起找找看 中文配音"
+        }
+      ]
+    },
+    {
+      "id": 386637,
+      "mediaId": 551590186,
+      "title": "Yakka Dee 开口说英语：和我一起找找看 中文配音",
+      "cover": "https://i0.hdslb.com/bfs/bangumi/image/f65a5ef9790a2bbc89a0cb020cfded66eae59206.jpg",
+      "type": 1,
+      "areas": [
+        {
+          "id": 4,
+          "name": "英国"
+        }
+      ],
+      "japaneseTitle": "",
+      "date": "2026-06-01",
+      "releaseDate": "2026-06-01",
+      "indexShow": "连载中",
+      "historical": true,
+      "sourceUrl": "https://api.bilibili.com/pgc/view/web/simple/season?season_id=386637",
       "checkedAt": "2026-12-31",
       "verification": "official-simple-season",
       "episodeIds": [],

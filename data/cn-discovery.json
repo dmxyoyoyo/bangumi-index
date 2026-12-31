@@ -1,18 +1,18 @@
 {
   "checkedAt": "2026-12-31",
   "range": [
-    415971,
-    416471
+    416472,
+    416972
   ],
   "backfillRange": [
     313416,
-    313415
+    313476
   ],
-  "backfillNext": 313416,
-  "validCandidates": 9711,
-  "added": 8,
-  "missing": 2510,
-  "forwardNext": 416472,
+  "backfillNext": 313477,
+  "validCandidates": 9751,
+  "added": 40,
+  "missing": 3535,
+  "forwardNext": 416973,
   "indexCandidates": 15,
   "requestBudget": 3970,
   "backfillLimit": 2000,
@@ -36,18 +36,18 @@
   "recentRecheck": {
     "oldest": 402468,
     "newest": 414467,
-    "offset": 5050
+    "offset": 6252
   },
-  "recentRecheckChecked": 1112,
+  "recentRecheckChecked": 1200,
   "backfillThrough": 388592,
-  "requested": 3698,
-  "lookaheadOffset": 11,
-  "lookaheadChecked": 748,
+  "requested": 3692,
+  "lookaheadOffset": 12,
+  "lookaheadChecked": 749,
   "neighboursChecked": 0,
   "publisher": {
     "checked": 1,
     "added": 0,
     "listed": null,
-    "warning": "投稿接口受限"
+    "warning": "视频详情受限（HTTP 412）"
   }
 }

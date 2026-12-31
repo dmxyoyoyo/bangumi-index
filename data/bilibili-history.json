@@ -193809,6 +193809,21 @@
       "sourceUrl": "https://api.bilibili.com/pgc/season/index/result",
       "checkedAt": "2026-12-25",
       "verification": "official-index-history"
+    },
+    {
+      "id": 360070,
+      "title": "新大头儿子和小头爸爸之天眼系列：失控的第七天",
+      "cover": "https://i0.hdslb.com/bfs/bangumi/image/6e6a009535f9b61a8b427c6710d3acff5a701812.png",
+      "type": 2,
+      "sourceType": 4,
+      "mediaId": 524511991,
+      "indexShow": "2026年10月1日上映",
+      "firstEpisode": 9749780,
+      "isFinish": false,
+      "historical": true,
+      "sourceUrl": "https://api.bilibili.com/pgc/season/index/result",
+      "checkedAt": "2026-12-31",
+      "verification": "official-index-history"
     }
   ]
 }
