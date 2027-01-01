@@ -1,0 +1,656 @@
+/* 番剧索引 · Shared palette and navigation */
+:root {
+  --ink: #17233e;
+  --navy: #172542;
+  --muted: #65738d;
+  --blue: #355fdc;
+  --line: #e5eaf3;
+  --bg: #f6f8fc;
+  --soft: #edf2ff;
+  --side: 232px;
+  --pad: clamp(18px, 2.5vw, 38px);
+  --bar: 76px;
+  --home: 1080px;
+  --edge: clamp(18px, 5vw, 62px);
+  --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 10h14m-6-6 6 6-6 6'/%3E%3C/svg%3E");
+  --external: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12 12 4M4.5 4H12v7.5'/%3E%3C/svg%3E");
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2365758f' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 6 4.5 4.5L12.5 6'/%3E%3C/svg%3E");
+}
+body {
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+:is(button,a,input,select,summary):focus-visible { outline: 3px solid #6992fe; outline-offset: 3px }
+:where(a,button,summary,select) { -webkit-tap-highlight-color: transparent }
+.platform-home .home-header,.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 18px;
+  height: var(--bar);
+  padding: 0 var(--pad);
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+.brand, .platform-home .brand {
+  flex-shrink: 0;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: 750;
+  letter-spacing: .035em;
+  line-height: 1.2;
+  color: var(--ink);
+}
+.brand img { width: 40px; height: 40px; display: block }
+.brand-edition {
+  font: 700 10px/1.5 "Segoe UI",sans-serif;
+  letter-spacing: .04em;
+  padding: 2px 5px;
+  border-radius: 5px;
+  color: var(--blue);
+  background: var(--soft);
+}
+.header-links { display: flex; align-items: center; gap: 18px; margin: 0 }
+.project-link,.platform-home .project-link {
+  border: none;
+  color: #394661;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  gap: 8px;
+  padding: 8px 0;
+}
+.project-link:hover, .platform-home .project-link:hover { background: transparent; color: var(--blue) }
+.project-link .link-icon { width: 20px; height: 20px }
+.platform-home .github-link .link-icon { filter: none }
+.link-arrow,.official::after,.open-link::after {
+  display: inline-block;
+  content: "";
+  width: 14px;
+  height: 14px;
+  background: currentColor;
+  mask: var(--external) center/contain no-repeat;
+}
+.link-arrow { margin-left: -4px; color: #8794a9 }
+.project-link:hover .link-arrow { color: currentColor }
+.bilibili-link::before { content: ""; height: 16px; margin-right: 10px; border-left: 1px solid #dce3ee }
+footer { align-items: center; color: var(--muted); font-size: 13px }
+#today-visits { display: inline-flex; align-items: center; gap: 6px }
+#today-visits::before {
+  content: ""; width: 16px; height: 16px; background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7'%3E%3Cpath d='M2 12S5 5 12 5s10 7 10 7-3 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+
+/* Platform chooser. The perforation separates the artwork from each platform name. */
+.platform-home { background: #f7f9fd; --bg: #f7f9fd }
+.platform-home .home-header { padding-inline: max(var(--edge), (100% - var(--home))/2) }
+.platform-home .home-content {
+  max-width: calc(var(--home) + 2 * var(--edge));
+  min-height: calc(100vh - var(--bar));
+  min-height: calc(100svh - var(--bar));
+  padding: 0 var(--edge);
+  display: flex;
+  flex-direction: column;
+}
+.platform-picker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: auto 0;
+  padding: clamp(42px,7vh,88px) 0 clamp(70px,12vh,150px);
+}
+.eyebrow {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  font: 700 12px/1.4 "Segoe UI",sans-serif;
+  color: #4266dc;
+  letter-spacing: .21em;
+  padding-left: .21em;
+}
+.eyebrow::before,.eyebrow::after { content: ""; width: 25px; height: 2px; border-radius: 2px; background: #a9c0fa }
+.platform-home h1 {
+  position: relative;
+  font-size: clamp(32px,3.4vw,46px);
+  letter-spacing: .045em;
+  line-height: 1.35;
+  margin: 12px 0 clamp(36px,6vh,62px);
+  font-weight: 750;
+  text-align: center;
+}
+.platform-home h1::after {
+  content: "";
+  position: absolute;
+  top: -.05em; right: -.65em; width: .62em; height: .62em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='%235b83fb' stroke-linecap='round' stroke-width='3.2' viewBox='0 0 27 27'%3E%3Cpath d='m5 10 3-7m4 12 9-9m-4 16 8-2'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.platform-choices { width: 100%; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(18px,2.2vw,30px) }
+.bilibili-choice { --tint: #fff5f8; --accent: #f26893 }
+.sea-choice { --tint: #eff9ff; --accent: #1698ed }
+.gamer-choice { --tint: #effaf9; --accent: #298686 }
+.platform-card {
+  --stub: 80px;
+  --rim: #dfe6f1;
+  position: relative;
+  min-height: 0;
+  padding: 0;
+  background: white;
+  border: 1px solid var(--rim);
+  border-radius: 20px;
+  box-shadow: 0 6px 20px #21395808,0 2px 5px #21395805;
+  overflow: hidden;
+  isolation: isolate;
+}
+.platform-card::before,.platform-card::after {
+  content: "";
+  position: absolute;
+  bottom: calc(var(--stub) - 10px);
+  width: 18px;
+  height: 18px;
+  border: 1px solid var(--rim);
+  border-radius: 50%;
+  background: var(--bg);
+  z-index: 1;
+}
+.platform-card::before { left: -11px }
+.platform-card::after { right: -11px }
+.platform-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: clamp(178px,16vw,215px);
+  background: linear-gradient(180deg,var(--tint),white 105%);
+}
+.platform-logo {
+  width: clamp(92px,8.6vw,116px);
+  height: auto;
+  aspect-ratio: 1;
+  filter: drop-shadow(0 7px 9px color-mix(in srgb,var(--accent) 16%,transparent));
+}
+.bilibili-choice .platform-art::before {
+  content: "";
+  position: absolute;
+  width: clamp(92px,8.6vw,116px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: linear-gradient(150deg,#ff93b0,#f45b89);
+  box-shadow: 0 7px 18px #f966922c;
+}
+.bilibili-cn-logo { width: clamp(60px,5.65vw,76px); padding: 0; background: none; filter: brightness(0) invert(1); border-radius: 0 }
+.platform-card h2 {
+  position: relative;
+  margin: 0 9px;
+  width: calc(100% - 18px);
+  height: var(--stub);
+  border-top: 1.5px dashed #dae1ec;
+  display: grid;
+  place-items: center;
+  font-size: clamp(18px,1.6vw,22px);
+  letter-spacing: .015em;
+  font-weight: 650;
+  color: var(--ink);
+}
+.platform-card h2::after {
+  position: absolute;
+  right: 6%;
+  content: "";
+  background: currentColor;
+  mask: var(--arrow) center/contain no-repeat;
+  width: 19px; height: 19px;
+  opacity: 0;
+  transform: translateX(-5px);
+}
+.platform-card:is(:hover,:focus-visible) {
+  --rim: color-mix(in srgb,var(--accent) 55%,white);
+  border-color: var(--rim);
+  box-shadow: 0 10px 28px color-mix(in srgb,var(--accent) 13%,transparent);
+  transform: translateY(-4px);
+}
+.platform-card:is(:hover,:focus-visible) h2::after { opacity: 1; transform: translateX(0); color: var(--accent) }
+.platform-home footer { margin: 0; border-top: 1px solid var(--line); padding: 24px 0 28px; gap: 20px }
+footer>span:last-child { margin-left: auto }
+@media(prefers-reduced-motion:no-preference){
+  .platform-card,.platform-card h2::after { transition: transform .2s ease, box-shadow .2s, opacity .2s, border-color .2s }
+}
+
+/* Directory layout */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  width: var(--side);
+  padding: 0 16px 24px;
+  background: #fff;
+  border-right: 1px solid var(--line);
+  color: var(--ink);
+  scrollbar-width: thin;
+}
+.sidebar>* { flex-shrink: 0 }
+.sidebar .brand { height: var(--bar); padding: 0 7px; font-size: 20px; gap: 8px }
+.sidebar .brand img { width: 36px; height: 36px }
+.platform-back,.official {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
+  font-weight: 500;
+  margin: 0;
+  padding: 10px;
+  font-size: 13px;
+  color: #566680;
+}
+.platform-back { margin-top: 12px }
+.platform-back::before {
+  content: ""; width: 16px; height: 16px;
+  background: currentColor; mask: var(--arrow) center/contain no-repeat; transform: rotate(180deg);
+}
+.platform-back:hover,.official:hover,.small-button:hover,.reason summary:hover { color: var(--blue) }
+.region-heading { margin: 20px 10px 10px; font-size: 13px; font-weight: 600; color: #687895 }
+.region-heading span { font-size: 11px; color: #75829a; font-weight: 400 }
+#regions,.platform-nav { display: grid; gap: 4px; padding-bottom: 18px }
+.platform-nav a,.region-button {
+  display: flex;
+  border: 1px solid transparent;
+  align-items: center;
+  background: transparent;
+  color: #40516c;
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 10px;
+}
+.region-button { padding-block: clamp(5px, 4vh - 27px, 10px) }
+.side-note br { display: none }
+.platform-nav a { gap: 10px; padding-block: 13px }
+.platform-nav a::before,.region-button[data-region=""] .region-label::before {
+  display: block;
+  flex: none;
+  content: "";
+  width: 20px;
+  height: 20px;
+  background: var(--platform-icon) center/contain no-repeat;
+}
+.platform-nav a[href="./bilibili.html"] { --platform-icon: url("./assets/bilibili-mark.svg") }
+.platform-nav a[href="./sea.html"] { --platform-icon: url("./assets/bilibili.png") }
+.platform-nav a[href="./gamer.html"] { --platform-icon: url("./assets/anigamer.png") }
+.region-button[data-region=""] .region-label::before {
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='black' stroke-width='1.7' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9.5'/%3E%3Cellipse cx='12' cy='12' rx='4' ry='9.5'/%3E%3Cpath d='M3 12h18'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.region-label { gap: 10px }
+.region-flag { width: 20px; height: 15px; border-radius: 2px }
+.region-button .region-count { font-family: inherit; opacity: .86; font-size: 12px }
+.region-button:hover,.platform-nav a:hover { background: var(--bg); color: var(--ink) }
+.region-button[aria-pressed=true],.platform-nav a[aria-current=page] {
+  color: var(--blue);
+  background: var(--soft);
+  font-weight: 600;
+  box-shadow: none;
+}
+.side-note {
+  margin-top: auto;
+  padding: 17px 10px 5px;
+  color: var(--muted);
+  border-color: var(--line);
+}
+.official { color: #4365c0; padding-bottom: 0 }
+.official::after { width: 13px; height: 13px }
+.sidebar+main { margin-left: var(--side) }
+.topbar h1 { color: var(--ink); font-size: 22px; letter-spacing: .01em }
+.topbar-platform { font-size: 14px; color: var(--blue); margin-right: 10px; letter-spacing: .015em }
+:is(.sea-page,.bilibili-page,.gamer-page) .content { padding: 26px var(--pad) 24px; max-width: 1490px }
+.catalog {
+  --inset: clamp(18px,1.8vw,28px);
+  background: #fff;
+  border-radius: 17px;
+  box-shadow: 0 3px 16px #32466a06;
+  scroll-margin-top: 16px;
+}
+.controls { padding: var(--inset) var(--inset) 18px; gap: 18px; flex-wrap: nowrap }
+.search, .sort select,.status-filter select,.page-jump input {
+  border: 1px solid #dce3ef;
+  background: #fff;
+  border-radius: 10px;
+  color: var(--ink);
+  font-size: 14px;
+}
+.search { flex: 1; min-width: 0; background: #f8faff }
+.search input { height: 46px; color: var(--ink); font-size: 15px }
+.search input::placeholder { color: #73839a }
+.search:focus-within { background: #fff; border-color: #698bfa; box-shadow: 0 0 0 3px var(--soft) }
+.search .search-icon {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin: 0 11px 0 15px;
+  background: var(--muted);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='7.5'/%3E%3Cpath d='m16 16 5 5'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.search:focus-within .search-icon { background: var(--blue) }
+.sort,.check,.status-filter { color: #53647f; font-size: 13px }
+.sort select,.status-filter select {
+  height: 48px;
+  min-width: 178px;
+  padding: 0 35px 0 13px;
+  appearance: none;
+  cursor: pointer;
+  background: white var(--chevron) no-repeat right 12px center/15px;
+}
+.status-filter select { height: 35px; border-radius: 8px; font-size: 13px; width: 182px }
+.check input { width: 16px; height: 16px; cursor: pointer; margin: 0; accent-color: var(--blue) }
+.classification-filters { background: transparent; border: 0; border-radius: 0; margin: 0 var(--inset) 14px }
+.classification-filters>summary { padding: 0; gap: 6px; color: #3f5271 }
+.classification-filters[open]>summary { border: none }
+.category-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 11px;
+  font-size: 13px;
+  line-height: 19px;
+  font-weight: 500;
+  color: #41536f;
+  border-radius: 8px;
+  background: #f5f7fc;
+}
+.category-toggle::before {
+  content: "";
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' stroke='black' stroke-width='1.55' stroke-linecap='round'%3E%3Cpath d='M1 4.5h3m5 0h6M1 11.5h6m5 0h3'/%3E%3Cg fill='none'%3E%3Ccircle cx='6.5' cy='4.5' r='2'/%3E%3Ccircle cx='9.5' cy='11.5' r='2'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;
+}
+.classification-filters[open] .category-toggle::before { content: "" }
+
+.category-toggle::after { content: ""; width: 13px; height: 13px; background: var(--chevron) center/contain no-repeat }
+.classification-filters[open] .category-toggle::after { transform: rotate(180deg) }
+.category-toggle:hover,.classification-filters[open] .category-toggle { color: var(--blue); background: var(--soft) }
+.inline-counts { color: var(--muted); font-size: 13px; gap: 9px }
+.inline-counts b { color: #263c65 }
+.inline-counts>span:nth-child(2) { color: #bdc6d6 }
+.category-options { padding: 18px 0 6px }
+.category-row+.category-row { margin-top: 12px }
+.category-label { color: var(--muted); font-weight: 500 }
+.category-choices { gap: 5px }
+.category-button { color: #364664; border-radius: 7px; padding: 5px 11px; line-height: 1.45 }
+.category-button:hover { background: var(--bg); color: var(--blue) }
+.category-button[aria-pressed=true] { border-color: transparent; color: var(--blue); background: var(--soft); font-weight: 600 }
+.filter-row { flex-direction: row; align-items: center; padding: 0 var(--inset) 17px; gap: 12px 18px }
+.filter-row>div { gap: 10px }
+.filter-row h2 { font-size: 17px }
+.filter-row #result-count { font-size: 13px; color: var(--muted) }
+:is(.bilibili-page,.gamer-page) .catalog { display: grid; grid-template-columns: minmax(0,1fr) }
+:is(.bilibili-page,.gamer-page) .classification-filters,
+:is(.bilibili-page,.gamer-page) .filter-row { grid-area: 2 / 1; align-self: start }
+:is(.bilibili-page,.gamer-page) .classification-filters { margin-bottom: 17px }
+:is(.bilibili-page,.gamer-page) .classification-filters>summary { margin-left: auto; width: fit-content }
+:is(.bilibili-page,.gamer-page) .filter-row { justify-self: start; padding-right: 0; padding-bottom: 0; min-height: 31px; max-width: calc(100% - 136px) }
+
+/* Results */
+th {
+  color: #677891;
+  background: #f7f9fd;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0;
+  padding: 12px 16px;
+}
+td { padding: 19px 16px; vertical-align: middle; color: #34435d }
+th:first-child,td:first-child { padding-left: var(--inset) }
+th:last-child,td:last-child { padding-right: var(--inset) }
+.sea-page th:first-child { width: 38% }
+.sea-page th:nth-child(2) { width: 15% }
+.sea-page th:nth-child(3) { width: 24% }
+.sea-page th:last-child { width: 23% }
+.sea-page td { vertical-align: top }
+tbody tr:hover { background: #fafcff }
+.anime-summary { align-items: center; gap: 16px }
+.sea-page .anime-summary { align-items: flex-start }
+.anime-cover {
+  border-radius: 8px;
+  background: #f0f4fa;
+  color: var(--muted);
+  text-align: center;
+  box-shadow: inset 0 0 0 1px #15284f09,0 2px 6px #14294c0d;
+}
+.anime-title { font-size: 16px; line-height: 1.55; color: var(--ink) }
+.bilibili-page .anime-title { color: #111822; text-decoration: none }
+.gamer-title:hover { text-decoration: none; color: var(--blue) }
+.alternate,.original-title { color: var(--muted); font-size: 13px; line-height: 1.55 }
+.original-title { color: #748199 }
+.region-tags { color: #49607c; gap: 3px 9px; line-height: 1.75 }
+.release-line,.data-source,.small-button,.reason summary,.unmapped { color: var(--muted) }
+.release-tag,.status-tag { border-radius: 5px; padding: 2px 7px }
+.release-tag.aired { background: #eaf8f3; color: #16735a }
+.release-tag.upcoming { background: #fff4df; color: #925812 }
+.status-tag { background: var(--soft); color: #3e5db5 }
+.cn-id,.intl-link {
+  font-family: "Cascadia Mono",Consolas,monospace;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--blue);
+}
+.intl-link { color: #2e4568 }
+.cn-actions { gap: 6px; margin-top: 6px }
+.copy-link,.open-link,.gamer-table .open-link,.empty button,dialog button,.pagination button {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  color: #354c72;
+  border: 1px solid #dce4f0;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 7px 12px;
+  line-height: 1.5;
+}
+.open-link::after { width: 13px; height: 13px }
+.bili-video .open-link { text-align: left; justify-content: start; font-size: 12px; padding: 5px 8px }
+.bili-video .open-link::after { display: none }
+.sea-page :is(.copy-link,.open-link) { font-size: 12px; padding: 5px 9px; border-radius: 7px }
+.open-link:hover,.pagination button:enabled:hover { background: var(--soft); border-color: #c9d9fd; color: var(--blue) }
+.copy-link,.empty button,dialog button { background: var(--blue); color: #fff; border-color: var(--blue) }
+.copy-link:hover,.empty button:hover,dialog button:hover { background: #244ec8; border-color: #244ec8 }
+.pagination { color: var(--muted); font-size: 13px; padding: 19px var(--inset); flex-wrap: wrap }
+.pagination>div { gap: 12px }
+.page-jump input { height: 35px; border-radius: 8px }
+.coverage { font-size: 13px; padding-top: 0; border: 0; line-height: 1.85 }
+.coverage summary { color: #495a76; font-weight: 500 }
+.coverage-body { max-width: 80em }
+.content footer { padding: 20px 0 0; border-top: 1px solid var(--line); font-size: 12px }
+.toast { background: #162742; border-radius: 12px }
+
+/* Compact screens */
+@media (max-width:1180px) {
+  :root { --side: 202px; --pad: 20px; --bar: 68px }
+  .sidebar { padding-inline: 11px }
+  .sidebar .brand { font-size: 18px; gap: 7px }
+  .sidebar .brand img { width: 33px; height: 33px }
+  td,th { padding-inline: 11px }
+  .sea-page th:first-child { width: 37% }
+  .sea-page th:nth-child(3) { width: 23% }
+  .sea-page th:last-child { width: 25% }
+  .anime-summary { gap: 12px }
+  .sea-page .anime-cover { width: 63px; height: 90px }
+  .sort,.controls { gap: 10px }
+  .filter-row { gap: 10px }
+}
+@media (min-width:761px) and (max-width:1000px) {
+  .sidebar { position: static; width: auto; padding: 0 var(--pad) 10px; display: grid; grid-template-columns: 1fr auto; border: none; border-bottom: 1px solid var(--line) }
+  .sidebar .brand { padding-left: 0 }
+  .platform-back { margin: 0 }
+  .region-heading,.side-note,.official { display: none }
+  .sidebar+main { margin: 0 }
+  .platform-nav,#regions { display: flex; gap: 8px; grid-column: 1/-1; overflow-x: auto; padding-bottom: 4px }
+  .platform-nav a,.region-button { width: auto; white-space: nowrap; padding-block: 8px; gap: 8px }
+  .topbar { border: 0; margin-top: 4px; background: transparent }
+  :is(.sea-page,.bilibili-page,.gamer-page) .content { padding-top: 0 }
+}
+@media (max-width:760px) {
+  :root { --bar: 64px; --pad: 15px; --edge: 20px }
+  .brand,.platform-home .brand,.sidebar .brand { font-size: 19px; gap: 7px; padding: 0; letter-spacing: 0 }
+  .brand img,.sidebar .brand img { width: 34px; height: 34px }
+  .header-links { gap: 13px }
+  .bilibili-link::before { margin-right: 5px }
+  .topbar-platform { font-size: 13px; margin: 0 }
+  .platform-home .home-header { padding: 0 var(--edge); gap: 8px }
+  .project-link,.platform-home .project-link { gap: 5px; font-size: 12px }
+  .link-arrow { display: none }
+  .platform-picker { padding: 42px 0 58px }
+  .platform-home h1 { margin: 10px 0 31px; font-size: 32px }
+  .eyebrow { font-size: 11px; gap: 10px }
+  .platform-choices { gap: 14px }
+  .platform-card { --stub: 60px; border-radius: 16px }
+  .platform-card h2 { font-size: 16px }
+  .platform-art { height: 145px }
+  .platform-logo,.bilibili-choice .platform-art::before { width: 82px; height: auto; aspect-ratio: 1 }
+  .bilibili-cn-logo { width: 54px }
+  .platform-card h2::after { display: none }
+  .platform-home footer,.content footer { font-size: 12px; gap: 5px; flex-direction: row; justify-content: center; flex-wrap: wrap; padding-block: 17px }
+  footer>span:last-child { margin: 0; flex-basis: 100%; text-align: center }
+  .sidebar {
+    position: static;
+    display: grid;
+    grid-template-columns: minmax(0,1fr) auto;
+    width: auto;
+    padding: 0 var(--pad) 7px;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .sidebar .brand { justify-self: start }
+  .platform-back { margin: 0; padding: 6px 2px; font-size: 12px }
+  .region-heading,.side-note,.official { display: none }
+  #regions,.platform-nav,.gamer-page .platform-nav {
+    grid-column: 1/-1;
+    display: flex;
+    gap: 6px;
+    padding: 2px 0 5px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+  .region-button,.platform-nav a {
+    flex: none;
+    width: auto;
+    border-radius: 8px;
+    background: var(--bg);
+    padding: 7px 10px;
+    gap: 7px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .region-label { gap: 7px }
+  .platform-nav a::before,.region-button[data-region=""] .region-label::before { width: 17px; height: 17px }
+  .region-flag { width: 17px; height: 13px }
+  .sidebar+main { margin: 0 }
+  .topbar { gap: 9px; background: transparent; border: 0 }
+  .topbar h1 { font-size: 19px; white-space: nowrap }
+  .topbar .header-links { display: flex; gap: 13px }
+  :is(.sea-page,.bilibili-page,.gamer-page) .content { padding: 0 12px 12px }
+  .catalog { --inset: 15px; border-radius: 14px }
+  .controls { padding-bottom: 13px; flex-wrap: wrap; align-items: center }
+  .search { flex-basis: 100%; width: 100% }
+  .search .search-icon { margin-inline: 11px 8px; width: 17px; height: 17px }
+  .search input { font-size: 16px; height: 42px }
+  .search input::placeholder { font-size: 13px }
+  .sort { width: auto; margin: 0; justify-content: flex-start; font-size: 12px }
+  .sort select,.status-filter select { font-size: 12px; height: 34px; border-radius: 8px; padding: 0 25px 0 9px; background-position: right 7px center }
+  .classification-filters { margin: 0 var(--inset) 13px }
+  .category-toggle { font-size: 12px; gap: 6px; padding-inline: 9px }
+  .inline-counts { font-size: 11px; gap: 5px; margin-left: auto }
+  .category-options { padding: 14px 0 4px }
+  .category-row,.gamer-page .category-row { grid-template-columns: 1fr; gap: 6px }
+  .category-button { padding: 5px 9px }
+  .filter-row { flex-direction: row; gap: 9px; padding: 0 var(--inset) 13px }
+  .filter-row h2 { font-size: 15px }
+  .filter-row>div { gap: 6px }
+  .filter-row #result-count { font-size: 12px }
+  .sort select { min-width: 157px; max-width: none }
+  .search input { text-overflow: ellipsis }
+  .status-filter { justify-content: flex-start; width: auto }
+  .status-filter select { min-width: 0; width: 158px }
+  .status-filter,.check { font-size: 12px }
+  .check { gap: 6px }
+  .check input { width: 15px; height: 15px }
+  .table-wrap tr { padding: 18px var(--inset); gap: 14px 9px; grid-template-columns: repeat(2,minmax(0,1fr)) }
+  .table-wrap td { width: auto; padding: 0; font-size: 13px }
+  .anime-title { font-size: 16px }
+  .anime-summary { gap: 13px; align-items: flex-start }
+  .anime-cover { width: 65px; height: 92px }
+  .alternate,.original-title { font-size: 12px }
+  .release-line { gap: 4px 6px; margin-top: 7px }
+  .sea-page .table-wrap td:nth-child(3)::before { content: attr(data-label); color: var(--muted); font-size: 12px; margin-bottom: 3px; display: block }
+  .cn-id,.intl-link { font-size: 15px }
+  .sea-page :is(.open-link,.copy-link) { padding-inline: 7px }
+  .gamer-table td:last-child { display: flex; align-items: center; flex-wrap: wrap; gap: 10px }
+  .gamer-table td:last-child .data-source { margin: 0 }
+  .pagination { flex-direction: column; align-items: flex-start; padding: 15px var(--inset); gap: 12px }
+  .pagination>div { width: 100%; gap: 10px; justify-content: space-between }
+  .page-jump { margin-left: auto }
+  .page-jump input { width: 60px }
+}
+
+@media (max-width:620px) {
+  .topbar .project-link { font-size: 0; width: 32px; height: 36px; padding: 0; justify-content: center; gap: 0 }
+  .topbar .bilibili-link::before { display: none }
+  .topbar .header-links { gap: 6px }
+  .topbar-platform { margin-right: 4px }
+  .platform-choices { max-width: 440px; grid-template-columns: minmax(0,1fr) }
+  .platform-card { flex-direction: row; height: clamp(98px,15svh,128px); --stub: auto; border-radius: 15px }
+  .platform-art { height: 100%; width: 34%; background: linear-gradient(90deg,var(--tint),white 110%) }
+  .platform-logo,.bilibili-choice .platform-art::before { width: clamp(59px,17vw,78px) }
+  .bilibili-cn-logo { width: clamp(39px,11.2vw,51px) }
+  .platform-card::before,.platform-card::after { left: calc(34% - 9px); width: 16px; height: 16px }
+  .platform-card::before { top: -10px }
+  .platform-card::after { bottom: -10px }
+  .platform-card h2 {
+    width: 66%;
+    height: calc(100% - 16px);
+    border: 0;
+    border-left: 1px dashed #d4dded;
+    margin: 0;
+    font-size: clamp(16px,4.3vw,19px);
+    padding-left: 10%;
+    justify-items: start;
+  }
+  .platform-card h2::after { display: block; opacity: 1; color: #8191ac; right: 8%; transform: none }
+}
+@media (max-width:480px) {
+  .platform-home .header-links { gap: 8px }
+  .platform-home .project-link { font-size: 0; gap: 0; width: 34px; height: 40px; padding: 0; justify-content: center }
+  .platform-home .bilibili-link::before { display: none }
+  .platform-home .project-link .link-icon { width: 22px; height: 22px }
+  .platform-picker { padding: 36px 0 48px }
+  .platform-home h1 { font-size: 29px; margin-bottom: 30px }
+  .platform-card h2 { padding-left: 6% }
+  .platform-card h2::after { width: 16px; height: 16px }
+  .brand-edition { display: none }
+  .sidebar .platform-nav { gap: 4px }
+  .platform-nav a { font-size: 12px; padding-inline: 7px; gap: 5px }
+  .filter-row>div { max-width: 100% }
+  .sea-page .filter-row>div { flex-basis: 100% }
+  .sea-page .status-filter { flex-basis: 100%; justify-content: space-between }
+  .inline-counts { margin-left: 0; font-size: 11px }
+  .classification-filters>summary { row-gap: 11px }
+  .table-wrap .cn-actions { gap: 5px }
+}
+@media (max-width:370px) {
+  .platform-home .home-header { padding-inline: 16px }
+
+  .platform-card h2::after { display: none }
+  .topbar h1 { font-size: 17px }
+  .topbar-platform { font-size: 11px }
+  .platform-nav a { padding-inline: 5px }
+  .sidebar .platform-nav a::before { display: none }
+  .table-wrap .cn-actions .open-link::after { display: none }
+  .catalog { --inset: 12px }
+  .filter-row>div { gap: 2px }
+  .filter-row h2 { font-size: 14px }
+  .filter-row #result-count { font-size: 11px }
+  .inline-counts { gap: 3px }
+}
+
