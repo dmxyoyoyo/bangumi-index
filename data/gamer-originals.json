@@ -20750,7 +20750,7 @@
     "premiereRegion": "東南亞",
     "source": "巴哈姆特 ACG 作品资料",
     "sourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=155661",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2027-01-02"
   },
   "114253": {
     "acgId": 155662,
@@ -20763,7 +20763,7 @@
     "premiereRegion": "北美",
     "source": "巴哈姆特 ACG 作品资料",
     "sourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=155662",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2027-01-02"
   },
   "114254": {
     "acgId": 155663,
@@ -20934,6 +20934,19 @@
     "sourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=32239",
     "checkedAt": "2026-12-22"
   },
+  "114267": {
+    "acgId": 145716,
+    "title": "劇場版 Love Live! 蓮之空女學院學園偶像俱樂部 Bloom Garden Party​​​​",
+    "candidateOriginalTitle": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ Bloom Garden Party",
+    "englishTitle": "HASU NO SORA JOGAKUIN SCHOOL IDOL CLUB Bloom Garden Party",
+    "japaneseTitle": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ Bloom Garden Party",
+    "originalTitle": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ Bloom Garden Party",
+    "originalStatus": "japanese",
+    "premiereRegion": "日本",
+    "source": "巴哈姆特 ACG 作品资料",
+    "sourceUrl": "https://acg.gamer.com.tw/acgDetail.php?s=145716",
+    "checkedAt": "2027-01-02"
+  },
   "114286": {
     "acgId": 152722,
     "japaneseTitle": "すだちの魔王城",
@@ -20943,5 +20956,15 @@
     "sourceUrl": "https://bgm.tv/subject/663525",
     "bangumiId": 663525,
     "checkedAt": "2027-01-01"
+  },
+  "114294": {
+    "acgId": 152717,
+    "japaneseTitle": "ゾンビのあふれた世界で俺だけが襲われない",
+    "originalTitle": "ゾンビのあふれた世界で俺だけが襲われない",
+    "originalStatus": "japanese",
+    "source": "Bangumi 精确名称匹配",
+    "sourceUrl": "https://bgm.tv/subject/478555",
+    "bangumiId": 478555,
+    "checkedAt": "2027-01-02"
   }
 }

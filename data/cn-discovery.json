@@ -1,37 +1,67 @@
 {
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "range": [
-    417474,
-    417974
+    417975,
+    418475
   ],
   "backfillRange": [
     313477,
-    313476
+    313477
   ],
-  "backfillNext": 313477,
-  "validCandidates": 9759,
-  "added": 4,
-  "missing": 2515,
-  "forwardNext": 417975,
+  "backfillNext": 313478,
+  "validCandidates": 9765,
+  "added": 6,
+  "missing": 2738,
+  "forwardNext": 418476,
   "indexCandidates": 15,
   "requestBudget": 3970,
   "backfillLimit": 2000,
   "recheckQueued": 0,
   "refreshStatus": "updated",
   "refreshWarning": null,
-  "lastAttemptAt": "2027-01-01",
+  "lastAttemptAt": "2027-01-02",
   "publicationRange": [
     423536,
     424760
   ],
   "contentReview": {
-    "day": "2027-01-01",
+    "day": "2027-01-02",
     "total": 2271,
-    "attempted": 2271,
-    "verified": 2258,
+    "attempted": 1198,
+    "verified": 1191,
     "changes": [
       {
-        "id": 370570,
+        "id": 350617,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 362634,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 381208,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 292531,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 292532,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 369663,
+        "episodes": 1,
+        "previews": 0
+      },
+      {
+        "id": 419350,
         "episodes": 1,
         "previews": 0
       }
@@ -42,14 +72,14 @@
   "recentRecheck": {
     "oldest": 402468,
     "newest": 414467,
-    "offset": 8477
+    "offset": 9685
   },
-  "recentRecheckChecked": 1117,
+  "recentRecheckChecked": 1172,
   "backfillThrough": 388592,
-  "requested": 3698,
-  "lookaheadOffset": 14,
-  "lookaheadChecked": 744,
-  "neighboursChecked": 0,
+  "requested": 3954,
+  "lookaheadOffset": 15,
+  "lookaheadChecked": 743,
+  "neighboursChecked": 240,
   "publisher": {
     "checked": 1,
     "added": 0,
