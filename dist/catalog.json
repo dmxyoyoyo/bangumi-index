@@ -33,16 +33,16 @@
           "complete": true
         }
       ],
-      "uniqueIds": 395,
+      "uniqueIds": 397,
       "sitemapIds": 5309,
       "lateIds": 0,
-      "metadataChecked": 162,
-      "metadataRequests": 161,
+      "metadataChecked": 5151,
+      "metadataRequests": 320,
       "localizedRequests": 100,
       "unavailable": 1,
-      "refreshStatus": "partial",
+      "refreshStatus": "updated",
       "lastAttemptAt": "2027-01-02",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     "titleNote": "中文标题优先使用官方简体中文与 Bangumi 名称；简繁转换仅用于中文标题，日文原名保留来源写法。拉丁字母品牌名称可能保留官方名称。",
     "diagnosis": {
@@ -52,13 +52,10 @@
       "domestic-edition": 9,
       "upcoming": 1
     },
-    "lastSuccessfulRefresh": "2026-12-31T12:35:34.897Z",
-    "lastRefreshAttempt": "2027-01-01T20:01:43.726Z",
-    "refreshStatus": "partial",
-    "cachedSources": [
-      "东南亚国际版目录",
-      "东南亚国际版分集检查"
-    ]
+    "lastSuccessfulRefresh": "2027-01-02T04:15:19.755Z",
+    "lastRefreshAttempt": "2027-01-02T04:15:19.755Z",
+    "refreshStatus": "updated",
+    "cachedSources": []
   },
   "items": [
     {
@@ -1322,8 +1319,8 @@
         "期待在地下城邂逅有错吗 -俄里翁之矢-",
         "期待在地下城邂逅有错吗 -猎户座之箭-"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -1701,8 +1698,8 @@
         "机械化航空步兵",
         "STRIKE WITCHES"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -1883,8 +1880,8 @@
         "Is the Order a Rabbit?? ～Dear My Sister～",
         "ご注文はうさぎですか？？～Dear My Sister～"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -2194,8 +2191,8 @@
         "地獄少女",
         "地狱少女 一道"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -6441,8 +6438,8 @@
         "Shingeki no Kyojin Season 3",
         "Attack on Titan Season 3"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -9730,8 +9727,8 @@
         "阿尔蒂",
         "ARTE"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -11770,8 +11767,8 @@
         "东京喰种:re 第二季",
         "东京食尸鬼re 第二季"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -16332,8 +16329,8 @@
         "天使的 three pieces!",
         "天使的three pieces!"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -16686,8 +16683,8 @@
         "Nagato Yuki-chan no Shoushitsu",
         "The Disappearance of Nagato Yuki-chan"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -18311,8 +18308,8 @@
         "校园迷糊大王第二季",
         "School Rumble 2nd Semester"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -18495,8 +18492,8 @@
         "Kaze ga Tsuyoku Fuite Iru",
         "強風吹拂"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -20168,8 +20165,8 @@
         "バンドリ！FILM LIVE",
         "BanG Dream! 电影演唱会"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -20920,8 +20917,8 @@
         "ReLIFE 重返17歲",
         "重生计划"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -22626,8 +22623,8 @@
         "URAHARA",
         "うらはら"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -24839,8 +24836,8 @@
         "Thieves Angel Twins~KYUNKYUN☆Heartbeat Paradise! ! ~",
         "快盗天使双胞胎~心跳不已☆甜蜜天堂!!~"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -26662,8 +26659,8 @@
         "Coluboccoro",
         "柯鲁布克罗"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -29111,8 +29108,8 @@
         "Houkago Saikoro Club",
         "After School Dice Club"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -29198,8 +29195,8 @@
         "青春豬頭少年不會夢到兔女郎學姐",
         "青春笨蛋少年不做兔女郎学姐的梦"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -30487,8 +30484,8 @@
         "苍翼默示录",
         "ブレイブルー オルターメモリー"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -31901,8 +31898,8 @@
         "Tiny little life in the woods",
         "Hakumei & Mikochi"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -33483,8 +33480,8 @@
         "terror! Zombie cat",
         "复活！小猫咪"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -36370,8 +36367,8 @@
         "异度侵入",
         "异度入侵 ID:INVADED"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -37900,8 +37897,8 @@
         "The Seven Deadly Sins: Signs of Holy War",
         "七つの大罪 聖戦の予兆"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -41106,8 +41103,8 @@
         "ダイヤのA act2",
         "Ace of Diamond actⅡ"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -42864,8 +42861,8 @@
         "雨色Convention",
         "雨色ココア あめこん!!"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -43772,8 +43769,8 @@
         "NAZOTOKINE",
         "解谜之音"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -44239,8 +44236,8 @@
         "白猫计划 零之纪元",
         "白猫Project ZERO CHRONICLE"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -46205,8 +46202,8 @@
         "Baku Tech! Bakugan Gachi",
         "爆TECH!爆丸 激撞"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -47528,8 +47525,8 @@
         "Onyankopon～Please Meow God～",
         "Onyankopon"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -47604,8 +47601,8 @@
         "pop子和pipi美的日常",
         "POP TEAM EPIC"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -49929,8 +49926,8 @@
         "猫神八百万",
         "Nekogami Yaoyorozu"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -51910,8 +51907,8 @@
         "夢喰いメリー",
         "食梦者玛利"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -52767,8 +52764,8 @@
         "Angel SWAT 2",
         "KIDDY GiRL-AND"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -56344,8 +56341,8 @@
         "瓶装妖精",
         "Binzume Yousei"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -56503,8 +56500,8 @@
         "七色星露",
         "Seven Color Star Dew"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -57359,8 +57356,8 @@
         "神劍好小子",
         "道場4+1"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -57665,8 +57662,8 @@
         "真マジンガー 衝撃！Z編",
         "真マジンガー 衝撃！Z編 on television"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -58561,8 +58558,8 @@
         "Full Metal Panic!",
         "惊爆危机"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -60982,8 +60979,8 @@
         "hni s3, hni3",
         "第一神拳 第三季"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -62145,8 +62142,8 @@
         "约会大作战 万由里裁决",
         "Date A Live Movie: Mayuri Judgment"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -62694,8 +62691,8 @@
         "Ro-Kyu-Bu: Fast Break!",
         "萝球部！"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -64807,8 +64804,8 @@
         "轻音 第2季",
         "K-ON!!"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -65770,8 +65767,8 @@
         "Eiga Koe no Katachi",
         "the shape of voice"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -66479,8 +66476,8 @@
         "Maoyuu Maou Yuusha",
         "Maoyu: Archenemy & Hero"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -67564,8 +67561,8 @@
         "「K」",
         "『K』"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -68876,8 +68873,8 @@
         "Kuroshitsuji 2",
         "Black Butler 2"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -69690,8 +69687,8 @@
         "ポケモン・ザ・ムービー エックスワイ リングのちょうまじん フーパ",
         "Pokemon Za Mūbī Ekkusu Wai: Ringu no Chōmajin Fūpa"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -70546,8 +70543,8 @@
         "フルメタル・パニック! IV",
         "Full Metal Panic! IV"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -70957,8 +70954,8 @@
         "げきじょうばんポケットモンスター ダイヤモンド＆パール げんえいのはしゃ ゾロアーク",
         "Gekijō-ban Pokettomonsutā Daiyamondo Pāru: Gen'ei no Hasha Zoroāku"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -74683,8 +74680,8 @@
         "Homecoming Department Activity Record",
         "Chronicles of the Going Home Club"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -75826,8 +75823,8 @@
         "Yakusoku no Neverland (2021)",
         "The Promised Neverland Season 2"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -76532,8 +76529,8 @@
         "文豪ストレイドッグス わん！",
         "文豪野犬 汪！"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -76948,8 +76945,8 @@
         "ポケモン・ザ・ムービー エックスワイ リングのちょうまじん フーパ",
         "Pokemon Za Mūbī Ekkusu Wai: Ringu no Chōmajin Fūpa"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -80409,8 +80406,8 @@
         "剧场版 妄想学生会",
         "Theatrical version of Delusional Student Union"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -80668,8 +80665,8 @@
         "自风平浪静的未来",
         "自风平浪静的明日"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -83060,8 +83057,8 @@
         "玉子市场 剧场版",
         "玉子愛情故事"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -84010,8 +84007,8 @@
         "咏歌王子 真爱2000%",
         "歌王子2"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -87494,8 +87491,8 @@
         "Neo Tokyo",
         "Manie-Manie: Meikyuu Monogatari"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -87575,8 +87572,8 @@
         "兔兔水果糖",
         "usagi drop"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -90285,8 +90282,8 @@
         "蜡笔小新：爆发！温泉激烈大决战",
         "蜡笔小新剧场版 爆发！温泉火热大决战"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -90441,8 +90438,8 @@
         "High School Fleet (2017)",
         "青春波纹 OVA"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -91043,8 +91040,8 @@
         "Armor Shop for Ladies & Gentlemen S2",
         "おとなの防具屋さんII"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -94417,8 +94414,8 @@
         "歌之☆王子殿下♪ 真爱 REVOLUTIONS",
         "歌之王子殿下 真爱革命"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -95941,8 +95938,8 @@
         "Hayate no Gotoku！",
         "Hayate no Gotoku!"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -96070,8 +96067,8 @@
         "ハヤテのごとく!! 2nd Season",
         "旋风管家！！"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -97833,8 +97830,8 @@
         "航海王",
         "ワンピース"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "User-provided Chinese link; official title and full synopsis match",
         "checkedAt": "2026-10-06",
@@ -100061,8 +100058,8 @@
         "舞伎家的料理人",
         "Kiyo in Kyoto: From the Maiko House"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -100413,8 +100410,8 @@
         "おしえて北斎! -THE ANIMATION-",
         "Oshiete Hokusai! The Animation"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -101053,8 +101050,8 @@
         "这爱情有点奇怪",
         "It's Too Sick to Call this Love, Koikimo"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -102222,8 +102219,8 @@
         "Tensura Nikki: Tensei shitara Slime Datta Ken",
         "The Slime Diaries: That Time I Got Reincarnated as a Slime"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -104588,8 +104585,8 @@
         "Naruto Shippuden",
         "鸣人疾风传"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -108773,8 +108770,8 @@
         "魔鬼恋人",
         "ディアボリックラヴァーズ"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -111872,8 +111869,8 @@
         "Vanitas no Karte",
         "Les Mémoires de Vanitas"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -119045,8 +119042,8 @@
         "周一桃夭夭",
         "Getsuyoubi no Tawawa"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -119411,8 +119408,8 @@
         "真の仲間",
         "Shinnonakama"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -121450,8 +121447,8 @@
         "鬼灭之刃 无限列车篇",
         "Demon Slayer: Kimetsu no Yaiba Mugen Train Arc"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -122301,8 +122298,8 @@
         "やくもの放課後 二番窯",
         "烧陶的放学后 第二季"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -124101,8 +124098,8 @@
         "Strike the Blood",
         "STRIKE THE BLOOD"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "User-provided Chinese link; official title and full synopsis match",
         "checkedAt": "2026-10-06",
@@ -126949,8 +126946,8 @@
         "Saiyuuki Reload: Zeroin",
         "Saiyuuki RELOAD: ZEROIN"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -127873,8 +127870,8 @@
         "オリエント 第1クール",
         "オリエント 安芸旅立ち編"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -129367,8 +129364,8 @@
         "Kimetsu no Yaiba: Yuukaku-hen",
         "鬼灭之刃 游郭篇（越南语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -133241,8 +133238,8 @@
         "Paripi Koumei",
         "派对咖孔明"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -134021,8 +134018,8 @@
         "Otomege Sekai wa Mob ni Kibishii Sekai desu",
         "mobseka"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -135322,8 +135319,8 @@
         "Love After World Domination",
         "Koi wa Sekai Seifuku no Ato de"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -135591,8 +135588,8 @@
         "羽球青春",
         "Love All Play"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -135691,8 +135688,8 @@
         "BIRDIE WING -Golf Girls’ Story-",
         "BIRDIE WING -Golf Girls' Story-"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -136278,8 +136275,8 @@
         "Kaguya-sama: Love is War OVA",
         "Кагуя: В любви как на войне OVA"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -137073,8 +137070,8 @@
         "因为不是命中注定的同伴而被赶出了勇者的队伍、从此以后过上了悠闲的隐居生活（泰语配音版）",
         "因为不是命中注定的伙伴而被逐出勇者队伍,从此到边境过上了悠闲的隐居生活（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -139063,8 +139060,8 @@
         "Seirei Gensouki: Spirit Chronicles",
         "精灵幻想记（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -140092,8 +140089,8 @@
         "极限之心",
         "极限之众心"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -141106,8 +141103,8 @@
         "OVERLORD 第四季",
         "不死者之王 第四季"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -141198,8 +141195,8 @@
         "在地下城寻求邂逅是否搞错了什幺 第四季 新章 迷宫篇",
         "在地下城寻求邂逅是否搞错了什幺 第四季"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -141378,8 +141375,8 @@
         "Mamahaha no Tsurego ga Motokano Datta",
         "Tsurekano"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -141461,8 +141458,8 @@
         "My Isekai Life: I Gained a Second Character Class and Became the Strongest Sage in the World!",
         "Tensei Kenja no Isekai Life: Daini no Shokugyou o Ete, Sekai Saikyou ni Narimashita"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -142176,8 +142173,8 @@
         "音乐魔女",
         "强袭魔女 音乐队魔女"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -146709,8 +146706,8 @@
         "邪神ちゃんドロップキック X",
         "邪神与厨二病少女 第三季"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -146788,8 +146785,8 @@
         "Made in Abyss: The Golden City of the Scorching Sun",
         "来自深渊 烈日的黄金乡（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -147698,8 +147695,8 @@
         "忍的一时",
         "忍之一刻"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -147774,8 +147771,8 @@
         "秋叶原冥途战争",
         "Akiba Meido Sensou"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -149146,8 +149143,8 @@
         "灵能百分百 第三季",
         "路人超能100 Ⅲ"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -151378,8 +151375,8 @@
         "剑风传奇 黄金时代篇 MEMORIAL EDITION",
         "烙印勇士 黄金时代篇 MEMORIAL EDITION"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -154253,8 +154250,8 @@
         "辉夜姬想让人告白～天才们的恋爱头脑战～",
         "辉夜大小姐想让我告白～天才们的恋爱头脑战～（印尼语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -156480,8 +156477,8 @@
         "怕痛的我，把防御力点满就对了。2",
         "盾娘 2"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -159396,8 +159393,8 @@
         "吾乃食草龙",
         "食草老龙被冠以恶龙之名（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -159634,8 +159631,8 @@
         "链锯人（泰语配音版）",
         "电锯人（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -159985,8 +159982,8 @@
         "仙王的日常生活 第二季",
         "仙王的日常生活 第二季（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -160710,8 +160707,8 @@
         "转生贵族的异世界冒险录 〜不知自重的众神使徒〜",
         "Tensei Kizoku no Isekai Boukenroku: Jichou wo Shiranai Kamigami no Shito"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -161612,8 +161609,8 @@
         "Sacrificial Princess and The King of Beasts",
         "Niehime to Kemono no Ou"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -161702,8 +161699,8 @@
         "A Galaxy Next Door",
         "Otonari ni Ginga"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -164123,8 +164120,8 @@
         "Sword Art Online: Progressive – Hoshinaki Yoru no Aria",
         "Sword Art Online Progressive The Movie: Aria of the Starless Night"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -165132,8 +165129,8 @@
         "Lv1 Demon Lord and One Room Hero",
         "Lv1 Maou to One Room Yuusha"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -165222,8 +165219,8 @@
         "咒术回战 第二季",
         "JUJUTSU KAISEN Season 2"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -167317,8 +167314,8 @@
         "Bungou Stray Dogs (Dai 5 Season)",
         "Bungo Stray Dogs 5"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -167879,8 +167876,8 @@
         "The Duke of Death and His Maid",
         "Shinigami Bocchan to Kuro Maid"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -168343,8 +168340,8 @@
         "AI no Idenshi",
         "AI的遗电子"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -169604,8 +169601,8 @@
         "Code Geass: Hangyaku no Lelouch II - Handou",
         "Code Geass 反叛的鲁路修 Ⅱ 叛道"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -170632,8 +170629,8 @@
         "A Returner`s Magic Should Be Special",
         "귀환자의 마법은 특별해야 합니다"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -170803,8 +170800,8 @@
         "ラグナクリムゾン",
         "狩龙人拉格纳"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -171256,8 +171253,8 @@
         "堤亚穆帝国物语～从断头台开始，公主重生后的逆转人生～",
         "Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -171428,8 +171425,8 @@
         "Hyakkano",
         "百人女友"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "User-provided Chinese link; official title and full synopsis match",
         "checkedAt": "2026-10-06",
@@ -174749,8 +174746,8 @@
         "鬼灭之刃 特别编集版：浅草篇",
         "Demon Slayer: Asakusa Arc"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -175770,8 +175767,8 @@
         "ONE PIECE 3D! Trap Coaster",
         "航海王3D：激走！陷阱过山车"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -176322,8 +176319,8 @@
         "JOJO5",
         "JOJO的奇妙冒险 黄金之风（印尼语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -176613,8 +176610,8 @@
         "My Instant Death Ability Is Overpowered",
         "秒杀外挂太强了，异世界的家伙们根本就不是对手"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -178059,8 +178056,8 @@
         "女王的手术刀",
         "외과의사 엘리제"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -178139,8 +178136,8 @@
         "The Demon Prince of Momochi House",
         "Momochi-san Chi no Ayakashi Ouji"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -178482,8 +178479,8 @@
         "Tsuki ga Michibiku Isekai Douchuu Dai Ni Maku",
         "Tsuki ga Michibiku Isekai Douchuu 2nd Season"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "seaTitle": "TSUKIMICHI -Moonlit Fantasy- Season 2",
       "seaTitleSource": "官方国际版",
       "japaneseTitle": "月が導く異世界道中 第二幕",
@@ -181503,8 +181500,8 @@
         "Tensei Shitara Dai Nana Ouji Datta no de, Kimamani Majutsu o Kiwamemasu",
         "I Was Reincarnated as the 7th Prince So I Can Take My Time Perfecting My Magical Ability"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -182270,8 +182267,8 @@
         "声优广播的幕前幕后",
         "Seiyuu Radio no Uraomote"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -183956,8 +183953,8 @@
         "蜻蛉高球",
         "Hey! Tonbo"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -184122,8 +184119,8 @@
         "Kono Subarashii Sekai ni Shukufuku o! 3",
         "Konosuba: God`s Blessing on This Wonderful World! 3"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -184633,8 +184630,8 @@
         "Tensei Kizoku, Kantei Skill de Nariagaru",
         "As a Reincarnated Aristocrat, I`ll Use My Appraisal Skill to Rise in the World"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -185243,8 +185240,8 @@
         "2.5次元的诱惑",
         "2.5 Jigen no Ririsa"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -185342,8 +185339,8 @@
         "昏行者 & 炫目篝火",
         "昏行者"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -185413,8 +185410,8 @@
         "JOJO5",
         "JOJO的奇妙冒险 黄金之风（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -186433,8 +186430,8 @@
         "That Time I Got Reincarnated as a Slime Season 3",
         "关于我转生变成史莱姆这档事 第三季（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -187203,8 +187200,8 @@
         "Demon Slayer: Hashira Training Arc",
         "鬼灭之刃 柱训练篇（印尼语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -187528,8 +187525,8 @@
         "A Nobody's Way Up to an Exploration Hero",
         "Mob kara Hajimaru Tansaku Eiyuutan"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -187693,8 +187690,8 @@
         "时不时说一句俄罗斯语来掩饰害羞的邻桌艾莉同学",
         "不时用俄语小声说真心话的邻桌艾莉同学"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -187860,8 +187857,8 @@
         "新人大叔冒險者，被最強隊伍操到死成無敵。",
         "Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru."
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -188450,8 +188447,8 @@
         "Quality Assurance in Another World",
         "Kono Sekai wa Fukanzen Sugiru"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -188985,8 +188982,8 @@
         "Katsute Mahou Shoujo to Aku wa Tekitai Shite Ita.",
         "The Magical Girl and the Evil Lieutenant Used to Be Archenemies"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -189562,8 +189559,8 @@
         "依靠被嫌弃的【状态异常技能】而成为最强的我最终蹂躏一切（印尼语配音版）",
         "靠废柴技能【状态异常】成为最强的我将蹂躏一切（印尼语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -189724,8 +189721,8 @@
         "异世界悠闲纪行 ～边养娃边当冒险者～（印尼语配音版）",
         "异世界悠闲纪行～边养娃边当冒险者～（印尼语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -190200,8 +190197,8 @@
         "Go-Toubun no Hanayome *",
         "五等分的新娘 新婚旅行篇"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -190354,8 +190351,8 @@
         "Wistoria: Wand and Sword",
         "杖与剑的魔剑谭（印尼语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -191074,8 +191071,8 @@
         "Tensei Kizoku, Kantei Skill de Nariagaru Season 2",
         "As a Reincarnated Aristocrat, I`ll Use My Appraisal Skill to Rise in the World Season 2"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -191241,8 +191238,8 @@
         "嘆氣的亡靈想隱退",
         "Nageki no Bourei wa Intai shitai"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -191688,8 +191685,8 @@
         "Sword Art Online Alternative: Gun Gale Online II",
         "刀剑神域外传GGO 第二季"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -194965,8 +194962,8 @@
         "胆大党（印尼语配音版）",
         "超自然武装当哒当（印尼语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -195316,8 +195313,8 @@
         "香格里拉边境 第二季（印尼语配音版）",
         "香格里拉·开拓异境～粪作猎手挑战神作～ 第二季（印尼语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -195491,8 +195488,8 @@
         "To Be Hero X",
         "TO BE HERO X"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -196946,8 +196943,8 @@
         "桃源暗鬼",
         "Tougen Anki"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -197414,8 +197411,8 @@
         "Reincarnated as the Daughter of the Legendary Hero and the Queen of Spirits",
         "转生后的我成了英雄爸爸和精灵妈妈的女儿。"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -197708,8 +197705,8 @@
         "醜男真戰士、丑男真战士",
         "Busamen Gachi Fighter"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -199239,8 +199236,8 @@
         "Dorohedoro Season 2",
         "异兽魔都第二季"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -199510,8 +199507,8 @@
         "凸变英雄X",
         "TO BE HERO X"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -200487,8 +200484,8 @@
         "Link Click: Mùa 3",
         "时光代理人 第三季"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -200854,7 +200851,8 @@
         "episodeIds": [
           6426231,
           6426232,
-          6426233
+          6426233,
+          6426234
         ],
         "previewEpisodes": [
           {
@@ -202268,8 +202266,8 @@
         "多彩田园曲 ～来自百慕大三角△～",
         "Colorful·Pastrale ～from Bermuda△～"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -202674,8 +202672,8 @@
         "中国奇谭",
         "Yao-Chinese Folktales"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -202824,8 +202822,8 @@
         "I Left My A-Rank Party to Help My Former Students Reach the Dungeon Depths!",
         "脱离了A级队伍的我，和从前的徒弟们前往迷宫深处"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -203090,8 +203088,8 @@
         "Nihon e Youkoso Elf-san.",
         "欢迎来到日本，精灵小姐"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -203281,8 +203279,8 @@
         "脱离了A级队伍的我，和从前的徒弟们前往迷宫深处。（印尼语配音版）",
         "脱离了A级队伍的我，和从前的徒弟们前往迷宫深处（印尼语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -203454,8 +203452,8 @@
         "九龙大众浪漫",
         "九龙泛型浪漫"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -203536,8 +203534,8 @@
         "防风少年 第二季",
         "防风铃 第二季"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -203618,8 +203616,8 @@
         "Shirohiyo - Reincarnated as a Neglected Noble: Raising My Baby Brother With Memories From My Past Life",
         "轉生為白豬貴族的我，運用前世記憶養育雛鳥般的弟弟"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "seaTitle": "SHIROHIYO - Reincarnated as a Neglected Noble: Raising My Baby Brother With Memories From My Past Life",
       "seaTitleSource": "官方国际版",
       "japaneseTitle": "白豚貴族ですが前世の記憶が生えたのでひよこな弟育てます",
@@ -203798,8 +203796,8 @@
         "Can a Boy and Girl Friendship Hold Up? (No, It Can't!!)",
         "男女之间真的存在友情吗？（不，不存在!!）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -204127,8 +204125,8 @@
         "The Beginning After the End",
         "最强王者的第二人生（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -204287,8 +204285,8 @@
         "Sono Bisque Doll wa Koi wo Suru Season 2",
         "更衣人偶坠入爱河2"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -204368,8 +204366,8 @@
         "Koujo Denka no Kateikyoushi",
         "Private Tutor to the Duke's Daughter"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -204447,8 +204445,8 @@
         "防风铃 第二季",
         "防风少年 第二季（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -204532,8 +204530,8 @@
         "Yuusha Party wo Tsuihousareta Shiro Madoushi, S Rank Boukensha ni Hirowareru - Kono Shiro Madoushi ga Kikakugai sugiru",
         "被驱逐开勇者派对的白魔导师，被S级冒险者捡到 ～这个白魔导师超规格～"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -204701,8 +204699,8 @@
         "Kaijuu 8 Gou (2025)",
         "Kaiju No. 8 Staffel 2"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -204783,8 +204781,8 @@
         "帝乃三姊妹意外地容易相處。",
         "Mikadono Sanshimai wa Angai, Choroi."
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -205029,8 +205027,8 @@
         "婚戒物语 第二季",
         "Kekkon Yubiwa Monogatari Season 2"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -205376,8 +205374,8 @@
         "不擅吸血的吸血鬼",
         "超萌吸血鬼不能好好吸血"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -205961,8 +205959,8 @@
         "Campfire Cooking in Another World with My Absurd Skill Season 2（泰语配音版）",
         "拥有超常技能的奇幻世界流浪美食家 第二季（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -206888,8 +206886,8 @@
         "ようこそ実力至上主義の教室へ 2年生編1学期",
         "欢迎来到实力至上主义教室 第四季"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -207167,8 +207165,8 @@
         "一脸嫌弃表情的妹子给你看胖次4",
         "嫌な顔されながらおパンツ見せてもらいたい4"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "User-provided Chinese link; official title and full synopsis match",
         "checkedAt": "2026-10-06",
@@ -207495,8 +207493,8 @@
         "黄泉使者（泰语配音版）",
         "黄泉的使者（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -207851,8 +207849,8 @@
         "底牌很多的维多利亚",
         "Tefuda ga Oome no Victoria"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -208216,8 +208214,8 @@
         "骸骨骑士大人异世界冒险中 第二季（泰语配音版）",
         "骸骨骑士大人奇幻世界冒险中 第二季（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "seaTitle": "Skeleton Knight in Another World Season 2（Thai Dub）",
       "seaTitleSource": "官方国际版",
       "japaneseTitle": "骸骨騎士様、只今異世界へお出掛け中Ⅱ",
@@ -208540,8 +208538,8 @@
         "世界最强的后卫 ～迷宫国的新人探索者～",
         "Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "seaTitle": "The World’s Strongest Rearguard",
       "seaTitleSource": "官方国际版",
       "japaneseTitle": "世界最強の後衛 ～迷宮国の新人探索者～",
@@ -208802,8 +208800,8 @@
         "转生贵族靠着鉴定技能一飞冲天 第三季",
         "贵族凭鉴定技能扭转人生 第三季"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "seaTitle": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
       "seaTitleSource": "官方国际版",
       "japaneseTitle": "転生貴族、鑑定スキルで成り上がる 第3期",
@@ -209554,8 +209552,8 @@
         "脱离了A级队伍的我，和从前的徒弟们前往迷宫深处。（泰语配音版）",
         "脱离了A级队伍的我，和从前的徒弟们前往迷宫深处（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -209908,8 +209906,8 @@
         "Ore wa Seikan Kokka no Akutoku Ryoushu",
         "我在星际国家的恶德领主"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -210146,8 +210144,8 @@
         "牧神记（泰配）（泰语配音版）",
         "牧神记（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -210752,8 +210750,8 @@
         "盾之勇者成名录 第四季",
         "Tate no Yuusha no Nariagari Season 4"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -210832,8 +210830,8 @@
         "为你着迷",
         "Muchuu sa, Kimi ni."
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -210909,8 +210907,8 @@
         "為丑女獻上花束。",
         "为丑女献上花束"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -211164,8 +211162,8 @@
         "Saigo ni Hitotsu dake Onegai shitemo Yoroshii deshou ka",
         "最后再拜托您一件事可以吗"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -211944,8 +211942,8 @@
         "DARK MOON: 月之神坛",
         "DARK MOON: 달의 제단"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -212025,8 +212023,8 @@
         "深夜的心之曲",
         "Mayonaka Heart Tune"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -212190,8 +212188,8 @@
         "一拳超人 第三季（泰语配音版）",
         "一拳超人  第三季（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -212796,8 +212794,8 @@
         "Wistoria: Wand and Sword Season 2",
         "杖与剑的魔剑谭 第二季（印尼语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -212877,8 +212875,8 @@
         "That Time I Got Reincarnated as a Slime Season 4",
         "关于我转生变成史莱姆这档事 第四季（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "seaTitle": "That Time I Got Reincarnated as a Slime Season 4 (Thai Dub)",
       "seaTitleSource": "官方国际版",
       "japaneseTitle": "転生したらスライムだった件 第4期",
@@ -213670,8 +213668,8 @@
         "被流放的开挂魔术师讴歌随心所欲第二人生",
         "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "seaTitle": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "seaTitleSource": "官方国际版",
       "japaneseTitle": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
@@ -213732,7 +213730,7 @@
           "Supernatural"
         ],
         "dub": null,
-        "paid": null,
+        "paid": "premium",
         "year": 2026,
         "quarter": "autumn"
       },
@@ -213759,8 +213757,8 @@
         "A Returner`s Magic Should Be Special Season 2",
         "重生者的魔法一定要特别 第二季"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "seaTitle": "A Returner's Magic Should Be Special Season2",
       "seaTitleSource": "官方国际版",
       "japaneseTitle": "帰還者の魔法は特別です 第2期",
@@ -214360,8 +214358,8 @@
         "Class no Daikirai na Joshi to Kekkon Suru Koto ni Natta.",
         "我和班上最讨厌的女生结婚了"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -214442,8 +214440,8 @@
         "Even Given the Worthless \"Appraiser\" Class, I’m Actually the Strongest",
         "不幸职业【鉴定士】实则最强（印尼语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -214606,8 +214604,8 @@
         "Isshun de Chiryou shiteita noni Yakutatazu to Tsuihou sareta Tensai Chiyushi, Yami Healer toshite Tanoshiku Ikiru",
         "治疗师退队作为无照治疗师快乐过活"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -214959,8 +214957,8 @@
         "九龙珠",
         "真･武士传YAIBA"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -215727,8 +215725,8 @@
         "去K歌吧！",
         "去唱卡拉OK吧"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -215962,8 +215960,8 @@
         "沉默的魔女",
         "Silent Witch: Chinmoku no Majo no Kakushigoto"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -216047,8 +216045,8 @@
         "膽大黨 第二季",
         "胆大党 第二季（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -216221,8 +216219,8 @@
         "Campfire Cooking in Another World with My Absurd Skills Season 2",
         "拥有超常技能的奇幻世界流浪美食家 第二季"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -216395,8 +216393,8 @@
         "One Punch Man 3",
         "One-Punch Man Season 3"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -216561,8 +216559,8 @@
         "GINTAMA - Mr. Ginpachi's Zany Class",
         "3年Z组银八老师"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -216737,8 +216735,8 @@
         "機械女僕·瑪麗",
         "Kikaijikake no Marie"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -217423,8 +217421,8 @@
         "呪术廻戦 第3期",
         "咒术回战 第三季"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -217510,8 +217508,8 @@
         "勇者处刑 惩罚勇者9004队服刑记录",
         "勇者处刑：惩罚勇者9004队服刑记录"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -217673,8 +217671,8 @@
         "Goumon Baito-kun no Nichijou",
         "The Daily Life of a Part-time Torturer"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -219244,8 +219242,8 @@
         "无职转生 第三季 ～在异世界认真地活下去～",
         "无职转生 Ⅲ ～到了异世界就拿出真本事～"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "User-provided Chinese link; official title and full synopsis match",
         "checkedAt": "2026-10-06",
@@ -219778,8 +219776,8 @@
         "才女的侍从 在满是高岭之花的贵族学校暗中照顾（毫无生活自理能力的）学院第一大小姐",
         "Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojou-sama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -220173,8 +220171,8 @@
         "无职转生 第三季 ～到了异世界就拿出真本事～（泰语配音版）",
         "无职转生 Ⅲ ～到了异世界就拿出真本事～（泰语配音版）"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "mappingEvidence": {
         "method": "Unique official title and full synopsis match within checked candidates",
         "checkedAt": "2026-10-06",
@@ -220608,8 +220606,8 @@
         "黑色五叶草 第二季",
         "黑色四叶草 第二季"
       ],
-      "catalogCheckedAt": "2026-12-26",
-      "regionCheckedAt": "2026-12-26",
+      "catalogCheckedAt": "2027-01-02",
+      "regionCheckedAt": "2027-01-02",
       "seaTitle": "Black Clover Season 2",
       "seaTitleSource": "官方国际版",
       "japaneseTitle": "ブラッククローバー 2nd Season",

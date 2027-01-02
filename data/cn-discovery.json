@@ -1,18 +1,18 @@
 {
   "checkedAt": "2027-01-02",
   "range": [
-    417975,
-    418475
+    418476,
+    418976
   ],
   "backfillRange": [
-    313477,
+    313478,
     313477
   ],
   "backfillNext": 313478,
-  "validCandidates": 9765,
+  "validCandidates": 9771,
   "added": 6,
-  "missing": 2738,
-  "forwardNext": 418476,
+  "missing": 2514,
+  "forwardNext": 418977,
   "indexCandidates": 15,
   "requestBudget": 3970,
   "backfillLimit": 2000,
@@ -27,41 +27,11 @@
   "contentReview": {
     "day": "2027-01-02",
     "total": 2271,
-    "attempted": 1198,
-    "verified": 1191,
+    "attempted": 2271,
+    "verified": 2257,
     "changes": [
       {
-        "id": 350617,
-        "episodes": 1,
-        "previews": 0
-      },
-      {
-        "id": 362634,
-        "episodes": 1,
-        "previews": 0
-      },
-      {
-        "id": 381208,
-        "episodes": 1,
-        "previews": 0
-      },
-      {
-        "id": 292531,
-        "episodes": 1,
-        "previews": 0
-      },
-      {
-        "id": 292532,
-        "episodes": 1,
-        "previews": 0
-      },
-      {
-        "id": 369663,
-        "episodes": 1,
-        "previews": 0
-      },
-      {
-        "id": 419350,
+        "id": 319896,
         "episodes": 1,
         "previews": 0
       }
@@ -72,14 +42,14 @@
   "recentRecheck": {
     "oldest": 402468,
     "newest": 414467,
-    "offset": 9685
+    "offset": 10863
   },
-  "recentRecheckChecked": 1172,
+  "recentRecheckChecked": 1175,
   "backfillThrough": 388592,
-  "requested": 3954,
-  "lookaheadOffset": 15,
-  "lookaheadChecked": 743,
-  "neighboursChecked": 240,
+  "requested": 3698,
+  "lookaheadOffset": 0,
+  "lookaheadChecked": 746,
+  "neighboursChecked": 0,
   "publisher": {
     "checked": 1,
     "added": 0,
